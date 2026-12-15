@@ -378,7 +378,8 @@ header+.join-bar{display:none!important}.join-btn{box-shadow:0 4px 0 rgba(0,0,0,
 @media(max-width:640px){.post-card{padding:18px 16px}.post-title{font-size:22px}}
 
 /* Single-page views */
-.post-view[hidden],#homeView[hidden]{display:none!important}
+.post-view[hidden],.category-view[hidden],#homeView[hidden]{display:none!important}
+.u-date,.u-cat{display:block;font-size:12.5px;color:#5b6b7f;font-weight:600;margin-top:2px}
 .back-home-bottom{display:inline-block;margin:22px 0 10px;background:#1A3A6B;color:#fff!important;padding:11px 24px;border-radius:8px}
 </style>
 </head>
@@ -421,12 +422,12 @@ header+.join-bar{display:none!important}.join-btn{box-shadow:0 4px 0 rgba(0,0,0,
     <button aria-label="Menu" class="nav-toggle" id="navToggle">&#9776;</button>
     <ul class="nav-list" id="navList">
       <li><a href="#home">Home</a></li>
-      <li><a href="#jobs">Latest Jobs</a></li>
-      <li><a href="#yojana">Sarkari Yojana</a></li>
-      <li><a href="#admit">Admit Card</a></li>
-      <li><a href="#results">Results</a></li>
-      <li><a href="#answerkey">Answer Key</a></li>
-      <li><a href="#syllabus">Syllabus</a></li>
+      <li><a href="#category-latest-jobs">Latest Jobs</a></li>
+      <li><a href="#category-sarkari-yojana">Sarkari Yojana</a></li>
+      <li><a href="#category-admit-card">Admit Card</a></li>
+      <li><a href="#category-results">Results</a></li>
+      <li><a href="#category-answer-key">Answer Key</a></li>
+      <li><a href="#category-syllabus">Syllabus</a></li>
     </ul>
   </div>
 </nav>
@@ -442,20 +443,20 @@ header+.join-bar{display:none!important}.join-btn{box-shadow:0 4px 0 rgba(0,0,0,
 
 <!-- Colorful quick boxes -->
 <div class="quick-jobs-wrap container">
-  <div class="quick-jobs-grid" id="quickJobsGrid"><a class="quick-job-box" style="background:#1565C0" href="#cm-kamal-yojana">CM Kamal Yojana 2026 — ₹20,000 की सहायता, आवेदन शुरू</a><a class="quick-job-box" style="background:#2E7D32" href="#pm-kisan-samman-nidhi">PM Kisan Samman Nidhi — अगली किस्त की तारीख और स्टेटस</a><a class="quick-job-box" style="background:#C62828" href="#ayushman-card">Ayushman Card — ₹5 लाख तक मुफ़्त इलाज, ऐसे बनवाएँ</a><a class="quick-job-box" style="background:#6A1B9A" href="#ssc-gd-constable">SSC GD Constable भर्ती — आवेदन, योग्यता और परीक्षा तिथि</a><a class="quick-job-box" style="background:#00838F" href="#rrb-ntpc">RRB NTPC भर्ती — पद, योग्यता और अंतिम तिथि</a><a class="quick-job-box" style="background:#C2410C" href="#ladli-behna-yojana">Ladli Behna Yojana — हर महीने ₹1,250, पात्रता देखें</a><a class="quick-job-box" style="background:#3E6B22" href="#jobs">सरकारी नौकरी — ताज़ा भर्ती अपडेट</a><a class="quick-job-box" style="background:#1A3A6B" href="#admit">एडमिट कार्ड व रिज़ल्ट — सबसे पहले</a></div>
+  <div class="quick-jobs-grid" id="quickJobsGrid"><a class="quick-job-box" style="background:#1565C0" href="#cm-kamal-yojana">CM Kamal Yojana 2026 — ₹20,000 की सहायता, आवेदन शुरू</a><a class="quick-job-box" style="background:#2E7D32" href="#pm-kisan-samman-nidhi">PM Kisan Samman Nidhi — अगली किस्त की तारीख और स्टेटस</a><a class="quick-job-box" style="background:#C62828" href="#ayushman-card">Ayushman Card — ₹5 लाख तक मुफ़्त इलाज, ऐसे बनवाएँ</a><a class="quick-job-box" style="background:#6A1B9A" href="#ssc-gd-constable">SSC GD Constable भर्ती — आवेदन, योग्यता और परीक्षा तिथि</a><a class="quick-job-box" style="background:#00838F" href="#rrb-ntpc">RRB NTPC भर्ती — पद, योग्यता और अंतिम तिथि</a><a class="quick-job-box" style="background:#C2410C" href="#ladli-behna-yojana">Ladli Behna Yojana — हर महीने ₹1,250, पात्रता देखें</a><a class="quick-job-box" style="background:#3E6B22" href="#category-latest-jobs">सरकारी नौकरी — ताज़ा भर्ती अपडेट</a><a class="quick-job-box" style="background:#1A3A6B" href="#category-admit-card">एडमिट कार्ड व रिज़ल्ट — सबसे पहले</a></div>
 </div>
 
 <!-- Job columns (homepage) -->
 <div class="job-columns container" role="main">
   <div class="col-grid" id="results">
-    <div class="job-col"><h2 class="col-head col-results">📊 Results</h2><ul class="col-list"><li><a href="#ssc-gd-constable"><span>SSC GD Result — स्कोरकार्ड डाउनलोड करें</span></a></li><li><a href="#rrb-ntpc"><span>RRB NTPC Result — मेरिट लिस्ट देखें</span></a></li><li><a href="#results"><span>UP Police Result — कट-ऑफ जारी</span></a></li><li><a href="#results"><span>Board Result 2026 — रोल नंबर से देखें</span></a></li><li><a href="#results"><span>CTET Result — सर्टिफिकेट डाउनलोड</span></a></li></ul><a class="col-more" href="#results">View All Results &#8594;</a></div>
-    <div id="admit" style="display:contents"><div class="job-col"><h2 class="col-head col-admit">🎫 Admit Card</h2><ul class="col-list"><li><a href="#ssc-gd-constable"><span>SSC GD Admit Card — डाउनलोड लिंक</span></a></li><li><a href="#rrb-ntpc"><span>RRB NTPC Admit Card — परीक्षा शहर देखें</span></a></li><li><a href="#admit"><span>UP Police Admit Card जारी</span></a></li><li><a href="#admit"><span>CTET Admit Card — हॉल टिकट</span></a></li><li><a href="#admit"><span>Army Agniveer Admit Card</span></a></li></ul><a class="col-more" href="#admit">View All Admit Cards &#8594;</a></div></div>
-    <div id="jobs" style="display:contents"><div class="job-col"><h2 class="col-head col-jobs">💼 Latest Jobs</h2><ul class="col-list"><li><a href="#ssc-gd-constable"><span>SSC GD Constable भर्ती 2026</span></a></li><li><a href="#rrb-ntpc"><span>RRB NTPC भर्ती — ऑनलाइन आवेदन</span></a></li><li><a href="#jobs"><span>UP Police Constable भर्ती</span></a></li><li><a href="#jobs"><span>Army Agniveer Rally भर्ती</span></a></li><li><a href="#jobs"><span>Bank Clerk भर्ती — आवेदन शुरू</span></a></li></ul><a class="col-more" href="#jobs">View All Jobs &#8594;</a><h2 class="col-head col-admission" id="yojana">🏠 Sarkari Yojana</h2><ul class="col-list"><li><a href="#cm-kamal-yojana"><span>CM Kamal Yojana 2026 — ₹20,000 की सहायता, आवेदन शुरू</span></a></li><li><a href="#pm-kisan-samman-nidhi"><span>PM Kisan Samman Nidhi — अगली किस्त की तारीख और स्टेटस</span></a></li><li><a href="#ayushman-card"><span>Ayushman Card — ₹5 लाख तक मुफ़्त इलाज, ऐसे बनवाएँ</span></a></li><li><a href="#ladli-behna-yojana"><span>Ladli Behna Yojana — हर महीने ₹1,250, पात्रता देखें</span></a></li><li><a href="#yojana"><span>PM Awas Yojana — लिस्ट में नाम देखें</span></a></li></ul><a class="col-more" href="#yojana">View All Yojana &#8594;</a></div></div>
+    <div class="job-col"><h2 class="col-head col-results">📊 Results</h2><ul class="col-list"><li><a href="#ssc-gd-result"><span>SSC GD Result — स्कोरकार्ड डाउनलोड करें</span></a></li><li><a href="#rrb-ntpc-result"><span>RRB NTPC Result — मेरिट लिस्ट देखें</span></a></li><li><a href="#category-results"><span>UP Police Result — कट-ऑफ जारी</span></a></li><li><a href="#category-results"><span>Board Result 2026 — रोल नंबर से देखें</span></a></li><li><a href="#category-results"><span>CTET Result — सर्टिफिकेट डाउनलोड</span></a></li></ul><a class="col-more" href="#category-results">View All Results &#8594;</a></div>
+    <div id="admit" style="display:contents"><div class="job-col"><h2 class="col-head col-admit">🎫 Admit Card</h2><ul class="col-list"><li><a href="#ssc-gd-admit-card"><span>SSC GD Admit Card — डाउनलोड लिंक</span></a></li><li><a href="#rrb-ntpc-admit-card"><span>RRB NTPC Admit Card — परीक्षा शहर देखें</span></a></li><li><a href="#category-admit-card"><span>UP Police Admit Card जारी</span></a></li><li><a href="#category-admit-card"><span>CTET Admit Card — हॉल टिकट</span></a></li><li><a href="#category-admit-card"><span>Army Agniveer Admit Card</span></a></li></ul><a class="col-more" href="#category-admit-card">View All Admit Cards &#8594;</a></div></div>
+    <div id="jobs" style="display:contents"><div class="job-col"><h2 class="col-head col-jobs">💼 Latest Jobs</h2><ul class="col-list"><li><a href="#ssc-gd-constable"><span>SSC GD Constable भर्ती 2026</span></a></li><li><a href="#rrb-ntpc"><span>RRB NTPC भर्ती — ऑनलाइन आवेदन</span></a></li><li><a href="#category-latest-jobs"><span>UP Police Constable भर्ती</span></a></li><li><a href="#category-latest-jobs"><span>Army Agniveer Rally भर्ती</span></a></li><li><a href="#category-latest-jobs"><span>Bank Clerk भर्ती — आवेदन शुरू</span></a></li></ul><a class="col-more" href="#category-latest-jobs">View All Jobs &#8594;</a><h2 class="col-head col-admission" id="yojana">🏠 Sarkari Yojana</h2><ul class="col-list"><li><a href="#cm-kamal-yojana"><span>CM Kamal Yojana 2026 — ₹20,000 की सहायता, आवेदन शुरू</span></a></li><li><a href="#pm-kisan-samman-nidhi"><span>PM Kisan Samman Nidhi — अगली किस्त की तारीख और स्टेटस</span></a></li><li><a href="#ayushman-card"><span>Ayushman Card — ₹5 लाख तक मुफ़्त इलाज, ऐसे बनवाएँ</span></a></li><li><a href="#ladli-behna-yojana"><span>Ladli Behna Yojana — हर महीने ₹1,250, पात्रता देखें</span></a></li><li><a href="#category-sarkari-yojana"><span>PM Awas Yojana — लिस्ट में नाम देखें</span></a></li></ul><a class="col-more" href="#category-sarkari-yojana">View All Yojana &#8594;</a></div></div>
   </div>
   <div class="col-grid" id="answerkey">
-    <div class="job-col"><h2 class="col-head col-answerkey">🔑 Answer Key</h2><ul class="col-list"><li><a href="#ssc-gd-constable"><span>SSC GD Answer Key जारी</span></a></li><li><a href="#rrb-ntpc"><span>RRB NTPC Answer Key — आपत्ति दर्ज करें</span></a></li><li><a href="#answerkey"><span>UP Police Answer Key PDF</span></a></li><li><a href="#answerkey"><span>CTET Answer Key — पेपर 1 व 2</span></a></li></ul><a class="col-more" href="#answerkey">View All Answer Keys &#8594;</a></div>
-    <div id="syllabus" style="display:contents"><div class="job-col"><h2 class="col-head col-syllabus">📚 Syllabus</h2><ul class="col-list"><li><a href="#ssc-gd-constable"><span>SSC GD Syllabus — विषयवार अंक</span></a></li><li><a href="#rrb-ntpc"><span>RRB NTPC Syllabus PDF</span></a></li><li><a href="#syllabus"><span>UP Police Syllabus 2026</span></a></li><li><a href="#syllabus"><span>CTET Syllabus — पेपर पैटर्न</span></a></li></ul><a class="col-more" href="#syllabus">View All Syllabus</a></div></div>
-    <div class="job-col"><h2 class="col-head col-admission" id="admission">🎓 Admission</h2><ul class="col-list"><li><a href="#admission"><span>ITI Admission 2026 — ऑनलाइन फॉर्म</span></a></li><li><a href="#admission"><span>Polytechnic Admission — काउंसलिंग</span></a></li><li><a href="#admission"><span>B.Ed Admission — प्रवेश परीक्षा</span></a></li><li><a href="#admission"><span>Nursing Admission — GNM/ANM</span></a></li></ul><a class="col-more" href="#admission">View All Admissions</a><h2 class="col-head col-diet" id="examdate">📅 Exam Date</h2><ul class="col-list"><li><a href="#ssc-gd-constable"><span>SSC GD परीक्षा तिथि घोषित</span></a></li><li><a href="#rrb-ntpc"><span>RRB NTPC CBT तिथि देखें</span></a></li><li><a href="#examdate"><span>UP Police परीक्षा कैलेंडर</span></a></li><li><a href="#examdate"><span>CTET परीक्षा तिथि 2026</span></a></li></ul><a class="col-more" href="#examdate">View All Exam Dates</a></div>
+    <div class="job-col"><h2 class="col-head col-answerkey">🔑 Answer Key</h2><ul class="col-list"><li><a href="#ssc-gd-answer-key"><span>SSC GD Answer Key जारी</span></a></li><li><a href="#rrb-ntpc-answer-key"><span>RRB NTPC Answer Key — आपत्ति दर्ज करें</span></a></li><li><a href="#category-answer-key"><span>UP Police Answer Key PDF</span></a></li><li><a href="#category-answer-key"><span>CTET Answer Key — पेपर 1 व 2</span></a></li></ul><a class="col-more" href="#category-answer-key">View All Answer Keys &#8594;</a></div>
+    <div id="syllabus" style="display:contents"><div class="job-col"><h2 class="col-head col-syllabus">📚 Syllabus</h2><ul class="col-list"><li><a href="#ssc-gd-syllabus"><span>SSC GD Syllabus — विषयवार अंक</span></a></li><li><a href="#rrb-ntpc-syllabus"><span>RRB NTPC Syllabus PDF</span></a></li><li><a href="#category-syllabus"><span>UP Police Syllabus 2026</span></a></li><li><a href="#category-syllabus"><span>CTET Syllabus — पेपर पैटर्न</span></a></li></ul><a class="col-more" href="#category-syllabus">View All Syllabus</a></div></div>
+    <div class="job-col"><h2 class="col-head col-admission" id="admission">🎓 Admission</h2><ul class="col-list"><li><a href="#iti-admission"><span>ITI Admission 2026 — ऑनलाइन फॉर्म</span></a></li><li><a href="#polytechnic-admission"><span>Polytechnic Admission — काउंसलिंग</span></a></li><li><a href="#category-admission"><span>B.Ed Admission — प्रवेश परीक्षा</span></a></li><li><a href="#category-admission"><span>Nursing Admission — GNM/ANM</span></a></li></ul><a class="col-more" href="#category-admission">View All Admissions</a><h2 class="col-head col-diet" id="examdate">📅 Exam Date</h2><ul class="col-list"><li><a href="#ssc-gd-exam-date"><span>SSC GD परीक्षा तिथि घोषित</span></a></li><li><a href="#rrb-ntpc-exam-date"><span>RRB NTPC CBT तिथि देखें</span></a></li><li><a href="#category-exam-date"><span>UP Police परीक्षा कैलेंडर</span></a></li><li><a href="#category-exam-date"><span>CTET परीक्षा तिथि 2026</span></a></li></ul><a class="col-more" href="#category-exam-date">View All Exam Dates</a></div>
   </div>
 </div>
 
@@ -469,6 +470,33 @@ header+.join-bar{display:none!important}.join-btn{box-shadow:0 4px 0 rgba(0,0,0,
   <main class="main-col" style="width:100%;">
     <h2 class="section-title">Posts</h2>
     <div class="update-list" id="updateList"><a class="update-row" href="#cm-kamal-yojana"><span class="u-bullet">&#9656;</span><span class="u-title">CM Kamal Yojana 2026 — ₹20,000 की सहायता, आवेदन शुरू</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#pm-kisan-samman-nidhi"><span class="u-bullet">&#9656;</span><span class="u-title">PM Kisan Samman Nidhi — अगली किस्त की तारीख और स्टेटस</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#ayushman-card"><span class="u-bullet">&#9656;</span><span class="u-title">Ayushman Card — ₹5 लाख तक मुफ़्त इलाज, ऐसे बनवाएँ</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#ssc-gd-constable"><span class="u-bullet">&#9656;</span><span class="u-title">SSC GD Constable भर्ती — आवेदन, योग्यता और परीक्षा तिथि</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#rrb-ntpc"><span class="u-bullet">&#9656;</span><span class="u-title">RRB NTPC भर्ती — पद, योग्यता और अंतिम तिथि</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#ladli-behna-yojana"><span class="u-bullet">&#9656;</span><span class="u-title">Ladli Behna Yojana — हर महीने ₹1,250, पात्रता देखें</span><span class="row-open">Kholo &#8599;</span></a></div>
+
+    <h2 class="section-title">📚 Purani Posts / Saari Posts</h2>
+    <!-- DAILY POST (roz wali post ke liye): nayi post ka row yahan archiveList ke SABSE UPAR jodein
+         (purani posts neeche rehti hain, kabhi delete na karein). Row ka pattern:
+         <a class="update-row" href="#<slug>"><span class="u-bullet">&#9656;</span><span class="u-title">TITLE<span class="u-date">📅 DATE</span><span class="u-cat">CATEGORY</span></span><span class="row-open">Kholo &#8599;</span></a>
+         Saath mein: nayi post ka <section class="post-view" id="post-<slug>" hidden> jodein, slug ko
+         neeche POSTS + TITLES mein jodein, aur uski category ke category-view list mein bhi row sabse upar jodein. -->
+    <div class="update-list" id="archiveList">
+<a class="update-row" href="#cm-kamal-yojana"><span class="u-bullet">&#9656;</span><span class="u-title">CM Kamal Yojana 2026 — ₹20,000 की सहायता, आवेदन शुरू<span class="u-date">📅 15 December 2026</span><span class="u-cat">Sarkari Yojana</span></span><span class="row-open">Kholo &#8599;</span></a>
+<a class="update-row" href="#pm-kisan-samman-nidhi"><span class="u-bullet">&#9656;</span><span class="u-title">PM Kisan Samman Nidhi — अगली किस्त की तारीख और स्टेटस<span class="u-date">📅 15 December 2026</span><span class="u-cat">Sarkari Yojana</span></span><span class="row-open">Kholo &#8599;</span></a>
+<a class="update-row" href="#ayushman-card"><span class="u-bullet">&#9656;</span><span class="u-title">Ayushman Card — ₹5 लाख तक मुफ़्त इलाज, ऐसे बनवाएँ<span class="u-date">📅 15 December 2026</span><span class="u-cat">Sarkari Yojana</span></span><span class="row-open">Kholo &#8599;</span></a>
+<a class="update-row" href="#ssc-gd-constable"><span class="u-bullet">&#9656;</span><span class="u-title">SSC GD Constable भर्ती — आवेदन, योग्यता और परीक्षा तिथि<span class="u-date">📅 15 December 2026</span><span class="u-cat">Latest Jobs</span></span><span class="row-open">Kholo &#8599;</span></a>
+<a class="update-row" href="#rrb-ntpc"><span class="u-bullet">&#9656;</span><span class="u-title">RRB NTPC भर्ती — पद, योग्यता और अंतिम तिथि<span class="u-date">📅 15 December 2026</span><span class="u-cat">Latest Jobs</span></span><span class="row-open">Kholo &#8599;</span></a>
+<a class="update-row" href="#ladli-behna-yojana"><span class="u-bullet">&#9656;</span><span class="u-title">Ladli Behna Yojana — हर महीने ₹1,250, पात्रता देखें<span class="u-date">📅 15 December 2026</span><span class="u-cat">Sarkari Yojana</span></span><span class="row-open">Kholo &#8599;</span></a>
+<a class="update-row" href="#ssc-gd-admit-card"><span class="u-bullet">&#9656;</span><span class="u-title">SSC GD Admit Card — डाउनलोड लिंक और जानकारी<span class="u-date">📅 15 December 2026</span><span class="u-cat">Admit Card</span></span><span class="row-open">Kholo &#8599;</span></a>
+<a class="update-row" href="#rrb-ntpc-admit-card"><span class="u-bullet">&#9656;</span><span class="u-title">RRB NTPC Admit Card — परीक्षा शहर और डाउनलोड जानकारी<span class="u-date">📅 15 December 2026</span><span class="u-cat">Admit Card</span></span><span class="row-open">Kholo &#8599;</span></a>
+<a class="update-row" href="#ssc-gd-result"><span class="u-bullet">&#9656;</span><span class="u-title">SSC GD Result — स्कोरकार्ड डाउनलोड जानकारी<span class="u-date">📅 15 December 2026</span><span class="u-cat">Results</span></span><span class="row-open">Kholo &#8599;</span></a>
+<a class="update-row" href="#rrb-ntpc-result"><span class="u-bullet">&#9656;</span><span class="u-title">RRB NTPC Result — मेरिट लिस्ट जानकारी<span class="u-date">📅 15 December 2026</span><span class="u-cat">Results</span></span><span class="row-open">Kholo &#8599;</span></a>
+<a class="update-row" href="#ssc-gd-answer-key"><span class="u-bullet">&#9656;</span><span class="u-title">SSC GD Answer Key — आपत्ति दर्ज करने की जानकारी<span class="u-date">📅 15 December 2026</span><span class="u-cat">Answer Key</span></span><span class="row-open">Kholo &#8599;</span></a>
+<a class="update-row" href="#rrb-ntpc-answer-key"><span class="u-bullet">&#9656;</span><span class="u-title">RRB NTPC Answer Key — आपत्ति दर्ज करने की जानकारी<span class="u-date">📅 15 December 2026</span><span class="u-cat">Answer Key</span></span><span class="row-open">Kholo &#8599;</span></a>
+<a class="update-row" href="#ssc-gd-syllabus"><span class="u-bullet">&#9656;</span><span class="u-title">SSC GD Syllabus — विषयवार जानकारी<span class="u-date">📅 15 December 2026</span><span class="u-cat">Syllabus</span></span><span class="row-open">Kholo &#8599;</span></a>
+<a class="update-row" href="#rrb-ntpc-syllabus"><span class="u-bullet">&#9656;</span><span class="u-title">RRB NTPC Syllabus — विषयवार जानकारी<span class="u-date">📅 15 December 2026</span><span class="u-cat">Syllabus</span></span><span class="row-open">Kholo &#8599;</span></a>
+<a class="update-row" href="#ssc-gd-exam-date"><span class="u-bullet">&#9656;</span><span class="u-title">SSC GD परीक्षा तिथि — जानकारी<span class="u-date">📅 15 December 2026</span><span class="u-cat">Exam Date</span></span><span class="row-open">Kholo &#8599;</span></a>
+<a class="update-row" href="#rrb-ntpc-exam-date"><span class="u-bullet">&#9656;</span><span class="u-title">RRB NTPC परीक्षा तिथि — जानकारी<span class="u-date">📅 15 December 2026</span><span class="u-cat">Exam Date</span></span><span class="row-open">Kholo &#8599;</span></a>
+<a class="update-row" href="#iti-admission"><span class="u-bullet">&#9656;</span><span class="u-title">ITI Admission — ऑनलाइन फॉर्म जानकारी<span class="u-date">📅 15 December 2026</span><span class="u-cat">Admission</span></span><span class="row-open">Kholo &#8599;</span></a>
+<a class="update-row" href="#polytechnic-admission"><span class="u-bullet">&#9656;</span><span class="u-title">Polytechnic Admission — काउंसलिंग जानकारी<span class="u-date">📅 15 December 2026</span><span class="u-cat">Admission</span></span><span class="row-open">Kholo &#8599;</span></a>
+    </div>
     <div class="disclaimer" id="disclaimer">⚠️ <b>Disclaimer:</b> यहाँ दी गई जानकारी केवल सूचना के लिए है। आवेदन से पहले हमेशा आधिकारिक नोटिफिकेशन (official notification) ज़रूर पढ़ें और वहीं से सत्यापित करें। किसी भी भर्ती या योजना के नाम पर पैसे माँगने वालों से सावधान रहें — सरकारी आवेदन में कोई दलाल नहीं होता।</div>
   </main>
 </div>
@@ -840,6 +868,610 @@ header+.join-bar{display:none!important}.join-btn{box-shadow:0 4px 0 rgba(0,0,0,
   <a class="back-home back-home-bottom" href="#home">&#8592; Wapas Home</a>
 </div>
 </section>
+<section class="post-view" id="post-ssc-gd-admit-card" hidden>
+<div class="post-wrap">
+  <a class="back-home" href="#home">&#8592; Wapas Home</a>
+  <article class="post-card">
+    <span class="post-cat">Admit Card</span>
+    <h1 class="post-title">SSC GD Admit Card — डाउनलोड लिंक और जानकारी</h1>
+    <div class="post-meta">📅 15 December 2026 &nbsp;|&nbsp; ✍️ Sarkari Nama &nbsp;|&nbsp; 🏷️ Admit Card</div>
+    <div class="post-body">
+
+<p><b>SSC GD Constable Admit Card</b> official website par jaari hote hi yahan update kar diya jayega. Admit card bina pariksha kendra mein pravesh nahi milega, isliye samay par download karke print nikaal lein.</p>
+<h2>Admit Card Kab Aayega?</h2>
+<p>Admit card aam taur par pariksha se kuch din pehle jaari hota hai. Pakki tithi official notification / official website par hi ghoshit hoti hai — jaari hote hi is page par jaankari update ho jayegi.</p>
+<h2>Admit Card Kaise Download Karein? (Step by Step)</h2>
+<ol>
+<li>SSC ki <b>official website</b> par jayein (link neeche diya hai).</li>
+<li>Admit Card / Hall Ticket wale link par click karein.</li>
+<li>Apna <b>Registration Number</b> aur <b>Janm Tithi (Date of Birth)</b> bharein.</li>
+<li>Admit card screen par khul jayega — naam, photo, pariksha tithi aur kendra dhyaan se check karein.</li>
+<li>PDF download karke saaf print nikaal lein.</li>
+</ol>
+<h2>Pariksha Ke Din Kya Le Jayein?</h2>
+<ul>
+<li>Print kiya hua <b>Admit Card</b></li>
+<li>Ek asal <b>Photo ID</b> — Aadhaar Card / Voter ID / Driving Licence</li>
+<li>Admit card par likhe nirdeshon ke anusaar photo aadi</li>
+</ul>
+<p><a class="official-btn" href="https://ssc.gov.in" target="_blank" rel="noopener">Official Website Par Jayein →</a></p>
+<h2>Aksar Poochhe Jaane Wale Sawaal (FAQ)</h2>
+<p class="faq-q">Sawaal: Admit card mein galti ho to kya karoon?</p>
+<p>Jawaab: Turant official website par diye gaye helpline / sampark par jaankari dein. Pariksha ke din galti sudharna mushkil hota hai.</p>
+<p class="faq-q">Sawaal: Registration number bhool gaya, kya karoon?</p>
+<p>Jawaab: Official website par "Forgot Registration Number" ka option hota hai, wahan se mobile number / email se number mil jayega.</p>
+<p class="faq-q">Sawaal: Kya mobile mein admit card dikhana chalega?</p>
+<p>Jawaab: Aam taur par print kiya hua admit card hi maanga jata hai. Risk na lein, print zaroor le jayein.</p>
+<div class="warn-box">⚠️ <b>Scam se savdhaan:</b> Koi bhi sarkari yojana ya bharti ke naam par paise maange to turant samajh jayein ki woh dhokha hai. Aavedan hamesha sirf official website se karein, kisi dalal ko paisa na dein.</div>
+    </div>
+  </article>
+  <div class="more-posts">
+    <h2 class="section-title">Aur Jaankari</h2>
+    <div class="update-list"><a class="update-row" href="#rrb-ntpc-admit-card"><span class="u-bullet">&#9656;</span><span class="u-title">RRB NTPC Admit Card — परीक्षा शहर और डाउनलोड जानकारी</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#cm-kamal-yojana"><span class="u-bullet">&#9656;</span><span class="u-title">CM Kamal Yojana 2026 — ₹20,000 की सहायता, आवेदन शुरू</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#pm-kisan-samman-nidhi"><span class="u-bullet">&#9656;</span><span class="u-title">PM Kisan Samman Nidhi — अगली किस्त की तारीख और स्टेटस</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#ayushman-card"><span class="u-bullet">&#9656;</span><span class="u-title">Ayushman Card — ₹5 लाख तक मुफ़्त इलाज, ऐसे बनवाएँ</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#ssc-gd-constable"><span class="u-bullet">&#9656;</span><span class="u-title">SSC GD Constable भर्ती — आवेदन, योग्यता और परीक्षा तिथि</span><span class="row-open">Kholo &#8599;</span></a></div>
+  </div>
+  <a class="back-home back-home-bottom" href="#home">&#8592; Wapas Home</a>
+</div>
+</section>
+<section class="post-view" id="post-rrb-ntpc-admit-card" hidden>
+<div class="post-wrap">
+  <a class="back-home" href="#home">&#8592; Wapas Home</a>
+  <article class="post-card">
+    <span class="post-cat">Admit Card</span>
+    <h1 class="post-title">RRB NTPC Admit Card — परीक्षा शहर और डाउनलोड जानकारी</h1>
+    <div class="post-meta">📅 15 December 2026 &nbsp;|&nbsp; ✍️ Sarkari Nama &nbsp;|&nbsp; 🏷️ Admit Card</div>
+    <div class="post-body">
+
+<p><b>RRB NTPC Admit Card</b> official website par jaari hote hi yahan update kar diya jayega. Admit card bina pariksha kendra mein pravesh nahi milega, isliye samay par download karke print nikaal lein.</p>
+<h2>Admit Card Kab Aayega?</h2>
+<p>Pehle exam city ki jaankari, phir admit card official website par jaari hota hai. Pakki tithi official notification / official website par hi ghoshit hoti hai — jaari hote hi is page par jaankari update ho jayegi.</p>
+<h2>Admit Card Kaise Download Karein? (Step by Step)</h2>
+<ol>
+<li>Railway (RRB) ki <b>official website</b> par jayein (link neeche diya hai).</li>
+<li>Admit Card / Hall Ticket wale link par click karein.</li>
+<li>Apna <b>Registration Number</b> aur <b>Janm Tithi (Date of Birth)</b> bharein.</li>
+<li>Admit card screen par khul jayega — naam, photo, pariksha tithi aur kendra dhyaan se check karein.</li>
+<li>PDF download karke saaf print nikaal lein.</li>
+</ol>
+<h2>Pariksha Ke Din Kya Le Jayein?</h2>
+<ul>
+<li>Print kiya hua <b>Admit Card</b></li>
+<li>Ek asal <b>Photo ID</b> — Aadhaar Card / Voter ID / Driving Licence</li>
+<li>Admit card par likhe nirdeshon ke anusaar photo aadi</li>
+</ul>
+<p><a class="official-btn" href="https://indianrailways.gov.in" target="_blank" rel="noopener">Official Website Par Jayein →</a></p>
+<h2>Aksar Poochhe Jaane Wale Sawaal (FAQ)</h2>
+<p class="faq-q">Sawaal: Admit card mein galti ho to kya karoon?</p>
+<p>Jawaab: Turant official website par diye gaye helpline / sampark par jaankari dein. Pariksha ke din galti sudharna mushkil hota hai.</p>
+<p class="faq-q">Sawaal: Registration number bhool gaya, kya karoon?</p>
+<p>Jawaab: Official website par "Forgot Registration Number" ka option hota hai, wahan se mobile number / email se number mil jayega.</p>
+<p class="faq-q">Sawaal: Kya mobile mein admit card dikhana chalega?</p>
+<p>Jawaab: Aam taur par print kiya hua admit card hi maanga jata hai. Risk na lein, print zaroor le jayein.</p>
+<div class="warn-box">⚠️ <b>Scam se savdhaan:</b> Koi bhi sarkari yojana ya bharti ke naam par paise maange to turant samajh jayein ki woh dhokha hai. Aavedan hamesha sirf official website se karein, kisi dalal ko paisa na dein.</div>
+    </div>
+  </article>
+  <div class="more-posts">
+    <h2 class="section-title">Aur Jaankari</h2>
+    <div class="update-list"><a class="update-row" href="#ssc-gd-admit-card"><span class="u-bullet">&#9656;</span><span class="u-title">SSC GD Admit Card — डाउनलोड लिंक और जानकारी</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#cm-kamal-yojana"><span class="u-bullet">&#9656;</span><span class="u-title">CM Kamal Yojana 2026 — ₹20,000 की सहायता, आवेदन शुरू</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#pm-kisan-samman-nidhi"><span class="u-bullet">&#9656;</span><span class="u-title">PM Kisan Samman Nidhi — अगली किस्त की तारीख और स्टेटस</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#ayushman-card"><span class="u-bullet">&#9656;</span><span class="u-title">Ayushman Card — ₹5 लाख तक मुफ़्त इलाज, ऐसे बनवाएँ</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#ssc-gd-constable"><span class="u-bullet">&#9656;</span><span class="u-title">SSC GD Constable भर्ती — आवेदन, योग्यता और परीक्षा तिथि</span><span class="row-open">Kholo &#8599;</span></a></div>
+  </div>
+  <a class="back-home back-home-bottom" href="#home">&#8592; Wapas Home</a>
+</div>
+</section>
+<section class="post-view" id="post-ssc-gd-result" hidden>
+<div class="post-wrap">
+  <a class="back-home" href="#home">&#8592; Wapas Home</a>
+  <article class="post-card">
+    <span class="post-cat">Results</span>
+    <h1 class="post-title">SSC GD Result — स्कोरकार्ड डाउनलोड जानकारी</h1>
+    <div class="post-meta">📅 15 December 2026 &nbsp;|&nbsp; ✍️ Sarkari Nama &nbsp;|&nbsp; 🏷️ Results</div>
+    <div class="post-body">
+
+<p><b>SSC GD Constable Result</b> official website par jaari hote hi yahan update kar diya jayega. Result ke saath aam taur par scorecard / marks aur agle charan ki jaankari bhi di jati hai.</p>
+<h2>Result Kab Aayega?</h2>
+<p>Pakki tithi official website par hi ghoshit hoti hai — jaari hote hi is page par jaankari update ho jayegi. Kisi afwaah wali tithi par bharosa na karein.</p>
+<h2>Result Kaise Dekhein? (Step by Step)</h2>
+<ol>
+<li>SSC ki <b>official website</b> par jayein (link neeche diya hai).</li>
+<li>Result wale link par click karein.</li>
+<li>Apna <b>Roll Number / Registration Number</b> aur janm tithi bharein.</li>
+<li>Result / scorecard screen par khul jayega — apne ank aur sthiti check karein.</li>
+<li>PDF download karke surakshit rakh lein, aage ke charan mein kaam aayega.</li>
+</ol>
+<h2>Result Ke Baad Kya?</h2>
+<ul>
+<li>Chayanit ummeedwaron ko agle charan (document verification / medical / agla paper) ki jaankari official website par di jati hai.</li>
+<li>Cut-off aur merit list bhi official website par hi jaari hoti hai.</li>
+<li>Apne sabhi asal documents taiyaar rakhein.</li>
+</ul>
+<p><a class="official-btn" href="https://ssc.gov.in" target="_blank" rel="noopener">Official Website Par Jayein →</a></p>
+<h2>Aksar Poochhe Jaane Wale Sawaal (FAQ)</h2>
+<p class="faq-q">Sawaal: Result dekhne ke liye kya chahiye?</p>
+<p>Jawaab: Aam taur par roll number / registration number aur janm tithi. Ye aapke admit card par likha hota hai.</p>
+<p class="faq-q">Sawaal: Cut-off kitni gayi?</p>
+<p>Jawaab: Cut-off official website par result ke saath hi jaari hoti hai. Yahan koi andaz wali cut-off nahi di jati.</p>
+<p class="faq-q">Sawaal: Naam list mein nahi hai, kya karoon?</p>
+<p>Jawaab: Pehle apna scorecard dekhkar ank check karein. Koi gadbad lage to official website ke helpline par sampark karein.</p>
+<div class="warn-box">⚠️ <b>Scam se savdhaan:</b> Koi bhi sarkari yojana ya bharti ke naam par paise maange to turant samajh jayein ki woh dhokha hai. Aavedan hamesha sirf official website se karein, kisi dalal ko paisa na dein.</div>
+    </div>
+  </article>
+  <div class="more-posts">
+    <h2 class="section-title">Aur Jaankari</h2>
+    <div class="update-list"><a class="update-row" href="#rrb-ntpc-result"><span class="u-bullet">&#9656;</span><span class="u-title">RRB NTPC Result — मेरिट लिस्ट जानकारी</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#cm-kamal-yojana"><span class="u-bullet">&#9656;</span><span class="u-title">CM Kamal Yojana 2026 — ₹20,000 की सहायता, आवेदन शुरू</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#pm-kisan-samman-nidhi"><span class="u-bullet">&#9656;</span><span class="u-title">PM Kisan Samman Nidhi — अगली किस्त की तारीख और स्टेटस</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#ayushman-card"><span class="u-bullet">&#9656;</span><span class="u-title">Ayushman Card — ₹5 लाख तक मुफ़्त इलाज, ऐसे बनवाएँ</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#ssc-gd-constable"><span class="u-bullet">&#9656;</span><span class="u-title">SSC GD Constable भर्ती — आवेदन, योग्यता और परीक्षा तिथि</span><span class="row-open">Kholo &#8599;</span></a></div>
+  </div>
+  <a class="back-home back-home-bottom" href="#home">&#8592; Wapas Home</a>
+</div>
+</section>
+<section class="post-view" id="post-rrb-ntpc-result" hidden>
+<div class="post-wrap">
+  <a class="back-home" href="#home">&#8592; Wapas Home</a>
+  <article class="post-card">
+    <span class="post-cat">Results</span>
+    <h1 class="post-title">RRB NTPC Result — मेरिट लिस्ट जानकारी</h1>
+    <div class="post-meta">📅 15 December 2026 &nbsp;|&nbsp; ✍️ Sarkari Nama &nbsp;|&nbsp; 🏷️ Results</div>
+    <div class="post-body">
+
+<p><b>RRB NTPC Result</b> official website par jaari hote hi yahan update kar diya jayega. Result ke saath aam taur par scorecard / marks aur agle charan ki jaankari bhi di jati hai.</p>
+<h2>Result Kab Aayega?</h2>
+<p>Pakki tithi official website par hi ghoshit hoti hai — jaari hote hi is page par jaankari update ho jayegi. Kisi afwaah wali tithi par bharosa na karein.</p>
+<h2>Result Kaise Dekhein? (Step by Step)</h2>
+<ol>
+<li>Railway (RRB) ki <b>official website</b> par jayein (link neeche diya hai).</li>
+<li>Result wale link par click karein.</li>
+<li>Apna <b>Roll Number / Registration Number</b> aur janm tithi bharein.</li>
+<li>Result / scorecard screen par khul jayega — apne ank aur sthiti check karein.</li>
+<li>PDF download karke surakshit rakh lein, aage ke charan mein kaam aayega.</li>
+</ol>
+<h2>Result Ke Baad Kya?</h2>
+<ul>
+<li>Chayanit ummeedwaron ko agle charan (document verification / medical / agla paper) ki jaankari official website par di jati hai.</li>
+<li>Cut-off aur merit list bhi official website par hi jaari hoti hai.</li>
+<li>Apne sabhi asal documents taiyaar rakhein.</li>
+</ul>
+<p><a class="official-btn" href="https://indianrailways.gov.in" target="_blank" rel="noopener">Official Website Par Jayein →</a></p>
+<h2>Aksar Poochhe Jaane Wale Sawaal (FAQ)</h2>
+<p class="faq-q">Sawaal: Result dekhne ke liye kya chahiye?</p>
+<p>Jawaab: Aam taur par roll number / registration number aur janm tithi. Ye aapke admit card par likha hota hai.</p>
+<p class="faq-q">Sawaal: Cut-off kitni gayi?</p>
+<p>Jawaab: Cut-off official website par result ke saath hi jaari hoti hai. Yahan koi andaz wali cut-off nahi di jati.</p>
+<p class="faq-q">Sawaal: Naam list mein nahi hai, kya karoon?</p>
+<p>Jawaab: Pehle apna scorecard dekhkar ank check karein. Koi gadbad lage to official website ke helpline par sampark karein.</p>
+<div class="warn-box">⚠️ <b>Scam se savdhaan:</b> Koi bhi sarkari yojana ya bharti ke naam par paise maange to turant samajh jayein ki woh dhokha hai. Aavedan hamesha sirf official website se karein, kisi dalal ko paisa na dein.</div>
+    </div>
+  </article>
+  <div class="more-posts">
+    <h2 class="section-title">Aur Jaankari</h2>
+    <div class="update-list"><a class="update-row" href="#ssc-gd-result"><span class="u-bullet">&#9656;</span><span class="u-title">SSC GD Result — स्कोरकार्ड डाउनलोड जानकारी</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#cm-kamal-yojana"><span class="u-bullet">&#9656;</span><span class="u-title">CM Kamal Yojana 2026 — ₹20,000 की सहायता, आवेदन शुरू</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#pm-kisan-samman-nidhi"><span class="u-bullet">&#9656;</span><span class="u-title">PM Kisan Samman Nidhi — अगली किस्त की तारीख और स्टेटस</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#ayushman-card"><span class="u-bullet">&#9656;</span><span class="u-title">Ayushman Card — ₹5 लाख तक मुफ़्त इलाज, ऐसे बनवाएँ</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#ssc-gd-constable"><span class="u-bullet">&#9656;</span><span class="u-title">SSC GD Constable भर्ती — आवेदन, योग्यता और परीक्षा तिथि</span><span class="row-open">Kholo &#8599;</span></a></div>
+  </div>
+  <a class="back-home back-home-bottom" href="#home">&#8592; Wapas Home</a>
+</div>
+</section>
+<section class="post-view" id="post-ssc-gd-answer-key" hidden>
+<div class="post-wrap">
+  <a class="back-home" href="#home">&#8592; Wapas Home</a>
+  <article class="post-card">
+    <span class="post-cat">Answer Key</span>
+    <h1 class="post-title">SSC GD Answer Key — आपत्ति दर्ज करने की जानकारी</h1>
+    <div class="post-meta">📅 15 December 2026 &nbsp;|&nbsp; ✍️ Sarkari Nama &nbsp;|&nbsp; 🏷️ Answer Key</div>
+    <div class="post-body">
+
+<p><b>SSC GD Constable Answer Key</b> official website par jaari hote hi yahan update kar diya jayega. Answer key se aap apne jawaab milakar andaz laga sakte hain ki kitne ank aa sakte hain.</p>
+<h2>Answer Key Kab Aayegi?</h2>
+<p>Pariksha ke baad official website par answer key aur ummeedwar ki response sheet jaari ki jati hai. Pakki tithi official website par hi ghoshit hoti hai — jaari hote hi is page par jaankari update ho jayegi.</p>
+<h2>Answer Key Kaise Dekhein? (Step by Step)</h2>
+<ol>
+<li>SSC ki <b>official website</b> par jayein (link neeche diya hai).</li>
+<li>Answer Key wale link par click karein.</li>
+<li>Apna <b>Roll Number / Registration Number</b> aur janm tithi / password bharein.</li>
+<li>Apni response sheet aur sahi jawaab screen par khul jayenge.</li>
+<li>Har sawaal ke jawaab milakar apne sambhavit ank jod lein.</li>
+</ol>
+<h2>Aapatti (Objection) Kaise Darj Karein?</h2>
+<ul>
+<li>Kisi jawaab par aapatti ho to official website par diye gaye samay ke andar hi online aapatti darj karein.</li>
+<li>Aapatti ke saath sahi jawaab ka praman (kitaab / source) jodna pad sakta hai.</li>
+<li>Aapatti ki fees aur niyam official notice mein diye hote hain — pehle woh padhein.</li>
+</ul>
+<p><a class="official-btn" href="https://ssc.gov.in" target="_blank" rel="noopener">Official Website Par Jayein →</a></p>
+<h2>Aksar Poochhe Jaane Wale Sawaal (FAQ)</h2>
+<p class="faq-q">Sawaal: Answer key dekhne ke liye kya chahiye?</p>
+<p>Jawaab: Roll number / registration number aur janm tithi ya password — ye admit card par hota hai.</p>
+<p class="faq-q">Sawaal: Mere jawaab se answer key alag hai, kya karoon?</p>
+<p>Jawaab: Nirdharit samay mein official website se aapatti darj karein. Samay nikalne ke baad aapatti nahi li jati.</p>
+<p class="faq-q">Sawaal: Final answer key kab aati hai?</p>
+<p>Jawaab: Aapattiyon ki jaanch ke baad final answer key aur result official website par jaari hota hai.</p>
+<div class="warn-box">⚠️ <b>Scam se savdhaan:</b> Koi bhi sarkari yojana ya bharti ke naam par paise maange to turant samajh jayein ki woh dhokha hai. Aavedan hamesha sirf official website se karein, kisi dalal ko paisa na dein.</div>
+    </div>
+  </article>
+  <div class="more-posts">
+    <h2 class="section-title">Aur Jaankari</h2>
+    <div class="update-list"><a class="update-row" href="#rrb-ntpc-answer-key"><span class="u-bullet">&#9656;</span><span class="u-title">RRB NTPC Answer Key — आपत्ति दर्ज करने की जानकारी</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#cm-kamal-yojana"><span class="u-bullet">&#9656;</span><span class="u-title">CM Kamal Yojana 2026 — ₹20,000 की सहायता, आवेदन शुरू</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#pm-kisan-samman-nidhi"><span class="u-bullet">&#9656;</span><span class="u-title">PM Kisan Samman Nidhi — अगली किस्त की तारीख और स्टेटस</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#ayushman-card"><span class="u-bullet">&#9656;</span><span class="u-title">Ayushman Card — ₹5 लाख तक मुफ़्त इलाज, ऐसे बनवाएँ</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#ssc-gd-constable"><span class="u-bullet">&#9656;</span><span class="u-title">SSC GD Constable भर्ती — आवेदन, योग्यता और परीक्षा तिथि</span><span class="row-open">Kholo &#8599;</span></a></div>
+  </div>
+  <a class="back-home back-home-bottom" href="#home">&#8592; Wapas Home</a>
+</div>
+</section>
+<section class="post-view" id="post-rrb-ntpc-answer-key" hidden>
+<div class="post-wrap">
+  <a class="back-home" href="#home">&#8592; Wapas Home</a>
+  <article class="post-card">
+    <span class="post-cat">Answer Key</span>
+    <h1 class="post-title">RRB NTPC Answer Key — आपत्ति दर्ज करने की जानकारी</h1>
+    <div class="post-meta">📅 15 December 2026 &nbsp;|&nbsp; ✍️ Sarkari Nama &nbsp;|&nbsp; 🏷️ Answer Key</div>
+    <div class="post-body">
+
+<p><b>RRB NTPC Answer Key</b> official website par jaari hote hi yahan update kar diya jayega. Answer key se aap apne jawaab milakar andaz laga sakte hain ki kitne ank aa sakte hain.</p>
+<h2>Answer Key Kab Aayegi?</h2>
+<p>Pariksha ke baad official website par answer key aur ummeedwar ki response sheet jaari ki jati hai. Pakki tithi official website par hi ghoshit hoti hai — jaari hote hi is page par jaankari update ho jayegi.</p>
+<h2>Answer Key Kaise Dekhein? (Step by Step)</h2>
+<ol>
+<li>Railway (RRB) ki <b>official website</b> par jayein (link neeche diya hai).</li>
+<li>Answer Key wale link par click karein.</li>
+<li>Apna <b>Roll Number / Registration Number</b> aur janm tithi / password bharein.</li>
+<li>Apni response sheet aur sahi jawaab screen par khul jayenge.</li>
+<li>Har sawaal ke jawaab milakar apne sambhavit ank jod lein.</li>
+</ol>
+<h2>Aapatti (Objection) Kaise Darj Karein?</h2>
+<ul>
+<li>Kisi jawaab par aapatti ho to official website par diye gaye samay ke andar hi online aapatti darj karein.</li>
+<li>Aapatti ke saath sahi jawaab ka praman (kitaab / source) jodna pad sakta hai.</li>
+<li>Aapatti ki fees aur niyam official notice mein diye hote hain — pehle woh padhein.</li>
+</ul>
+<p><a class="official-btn" href="https://indianrailways.gov.in" target="_blank" rel="noopener">Official Website Par Jayein →</a></p>
+<h2>Aksar Poochhe Jaane Wale Sawaal (FAQ)</h2>
+<p class="faq-q">Sawaal: Answer key dekhne ke liye kya chahiye?</p>
+<p>Jawaab: Roll number / registration number aur janm tithi ya password — ye admit card par hota hai.</p>
+<p class="faq-q">Sawaal: Mere jawaab se answer key alag hai, kya karoon?</p>
+<p>Jawaab: Nirdharit samay mein official website se aapatti darj karein. Samay nikalne ke baad aapatti nahi li jati.</p>
+<p class="faq-q">Sawaal: Final answer key kab aati hai?</p>
+<p>Jawaab: Aapattiyon ki jaanch ke baad final answer key aur result official website par jaari hota hai.</p>
+<div class="warn-box">⚠️ <b>Scam se savdhaan:</b> Koi bhi sarkari yojana ya bharti ke naam par paise maange to turant samajh jayein ki woh dhokha hai. Aavedan hamesha sirf official website se karein, kisi dalal ko paisa na dein.</div>
+    </div>
+  </article>
+  <div class="more-posts">
+    <h2 class="section-title">Aur Jaankari</h2>
+    <div class="update-list"><a class="update-row" href="#ssc-gd-answer-key"><span class="u-bullet">&#9656;</span><span class="u-title">SSC GD Answer Key — आपत्ति दर्ज करने की जानकारी</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#cm-kamal-yojana"><span class="u-bullet">&#9656;</span><span class="u-title">CM Kamal Yojana 2026 — ₹20,000 की सहायता, आवेदन शुरू</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#pm-kisan-samman-nidhi"><span class="u-bullet">&#9656;</span><span class="u-title">PM Kisan Samman Nidhi — अगली किस्त की तारीख और स्टेटस</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#ayushman-card"><span class="u-bullet">&#9656;</span><span class="u-title">Ayushman Card — ₹5 लाख तक मुफ़्त इलाज, ऐसे बनवाएँ</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#ssc-gd-constable"><span class="u-bullet">&#9656;</span><span class="u-title">SSC GD Constable भर्ती — आवेदन, योग्यता और परीक्षा तिथि</span><span class="row-open">Kholo &#8599;</span></a></div>
+  </div>
+  <a class="back-home back-home-bottom" href="#home">&#8592; Wapas Home</a>
+</div>
+</section>
+<section class="post-view" id="post-ssc-gd-syllabus" hidden>
+<div class="post-wrap">
+  <a class="back-home" href="#home">&#8592; Wapas Home</a>
+  <article class="post-card">
+    <span class="post-cat">Syllabus</span>
+    <h1 class="post-title">SSC GD Syllabus — विषयवार जानकारी</h1>
+    <div class="post-meta">📅 15 December 2026 &nbsp;|&nbsp; ✍️ Sarkari Nama &nbsp;|&nbsp; 🏷️ Syllabus</div>
+    <div class="post-body">
+
+<p><b>SSC GD Constable</b> pariksha ki taiyaari ke liye syllabus aur exam pattern samajhna sabse pehla kadam hai. Neeche aam jaankari di gayi hai — antim aur pakki jaankari hamesha <b>official notification</b> se hi verify karein, kyunki pattern mein badlaav ho sakta hai.</p>
+<h2>Exam Pattern (Aam Jaankari)</h2>
+<p>Computer Based Pariksha (CBT) mein aam taur par chaar hisse hote hain:</p>
+<table>
+<tr><th>Hissa</th><th>Vishay</th></tr>
+<tr><td>Part A</td><td>General Intelligence &amp; Reasoning</td></tr>
+<tr><td>Part B</td><td>General Knowledge &amp; General Awareness</td></tr>
+<tr><td>Part C</td><td>Elementary Mathematics</td></tr>
+<tr><td>Part D</td><td>English / Hindi</td></tr>
+</table>
+<p>Sawaalon ki sankhya, ank aur negative marking ki pakki jaankari official notification mein di hoti hai.</p>
+<h2>Vishayvaar Syllabus</h2>
+<ul>
+<li><b>Reasoning:</b> analogy, coding-decoding, number series, blood relation, direction, aakritiyon par aadharit sawaal.</li>
+<li><b>General Knowledge:</b> Bharat ka itihaas, bhugol, samvidhan, vigyaan, khel aur vartaman ghatnayein (current affairs).</li>
+<li><b>Mathematics:</b> pratishat, laabh-haani, ausat, anupaat, samay-kaam, kshetrafal aadi (dasvin star tak).</li>
+<li><b>English / Hindi:</b> vyakaran, shabdawali, gadyaansh par aadharit sawaal.</li>
+</ul>
+<h2>Taiyaari Kaise Karein?</h2>
+<ol>
+<li>Roz chaaron vishayon ko samay dein, kamzor vishay par zyada dhyaan dein.</li>
+<li>Pichhle saalon ke paper aur mock test samay bandhkar dein.</li>
+<li>Current affairs ke liye roz ki khabrein padhein.</li>
+<li>Sharirik pariksha (PET/PST) ki taiyaari bhi saath-saath karein.</li>
+</ol>
+<p><a class="official-btn" href="https://ssc.gov.in" target="_blank" rel="noopener">SSC Official Website →</a></p>
+<h2>Aksar Poochhe Jaane Wale Sawaal (FAQ)</h2>
+<p class="faq-q">Sawaal: Syllabus kahan se pakka milega?</p>
+<p>Jawaab: SSC ki official website ssc.gov.in par jaari official notification mein poora syllabus diya hota hai.</p>
+<p class="faq-q">Sawaal: Pariksha Hindi mein de sakte hain?</p>
+<p>Jawaab: Aam taur par paper Hindi aur English dono mein hota hai. Pakki jaankari notification mein dekhein.</p>
+<div class="warn-box">⚠️ <b>Scam se savdhaan:</b> Koi bhi sarkari yojana ya bharti ke naam par paise maange to turant samajh jayein ki woh dhokha hai. Aavedan hamesha sirf official website se karein, kisi dalal ko paisa na dein.</div>
+    </div>
+  </article>
+  <div class="more-posts">
+    <h2 class="section-title">Aur Jaankari</h2>
+    <div class="update-list"><a class="update-row" href="#rrb-ntpc-syllabus"><span class="u-bullet">&#9656;</span><span class="u-title">RRB NTPC Syllabus — विषयवार जानकारी</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#cm-kamal-yojana"><span class="u-bullet">&#9656;</span><span class="u-title">CM Kamal Yojana 2026 — ₹20,000 की सहायता, आवेदन शुरू</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#pm-kisan-samman-nidhi"><span class="u-bullet">&#9656;</span><span class="u-title">PM Kisan Samman Nidhi — अगली किस्त की तारीख और स्टेटस</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#ayushman-card"><span class="u-bullet">&#9656;</span><span class="u-title">Ayushman Card — ₹5 लाख तक मुफ़्त इलाज, ऐसे बनवाएँ</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#ssc-gd-constable"><span class="u-bullet">&#9656;</span><span class="u-title">SSC GD Constable भर्ती — आवेदन, योग्यता और परीक्षा तिथि</span><span class="row-open">Kholo &#8599;</span></a></div>
+  </div>
+  <a class="back-home back-home-bottom" href="#home">&#8592; Wapas Home</a>
+</div>
+</section>
+<section class="post-view" id="post-rrb-ntpc-syllabus" hidden>
+<div class="post-wrap">
+  <a class="back-home" href="#home">&#8592; Wapas Home</a>
+  <article class="post-card">
+    <span class="post-cat">Syllabus</span>
+    <h1 class="post-title">RRB NTPC Syllabus — विषयवार जानकारी</h1>
+    <div class="post-meta">📅 15 December 2026 &nbsp;|&nbsp; ✍️ Sarkari Nama &nbsp;|&nbsp; 🏷️ Syllabus</div>
+    <div class="post-body">
+
+<p><b>RRB NTPC</b> pariksha ki taiyaari ke liye syllabus aur exam pattern samajhna sabse pehla kadam hai. Neeche aam jaankari di gayi hai — antim aur pakki jaankari hamesha <b>official notification</b> se hi verify karein, kyunki pattern mein badlaav ho sakta hai.</p>
+<h2>Exam Pattern (Aam Jaankari)</h2>
+<p>Chayan aam taur par Computer Based Test (CBT) ke charanon se hota hai, jismein mukhya vishay hote hain:</p>
+<table>
+<tr><th>Vishay</th><th>Kya Aata Hai</th></tr>
+<tr><td>Mathematics</td><td>Sankhya pranali, pratishat, laabh-haani, samay-kaam, jyamiti aadi</td></tr>
+<tr><td>General Intelligence &amp; Reasoning</td><td>Coding-decoding, series, analogy, syllogism, direction aadi</td></tr>
+<tr><td>General Awareness</td><td>Vartaman ghatnayein, itihaas, bhugol, vigyaan, railways se judi jaankari</td></tr>
+</table>
+<p>Sawaalon ki sankhya, ank, samay aur negative marking ki pakki jaankari official notification mein di hoti hai. Kuch padon ke liye typing / skill test bhi hota hai.</p>
+<h2>Taiyaari Kaise Karein?</h2>
+<ol>
+<li>Roz teeno vishayon ko samay dein, ganit ke sawaal roz abhyaas karein.</li>
+<li>Pichhle saalon ke paper aur mock test samay bandhkar dein.</li>
+<li>Current affairs aur railway se judi jaankari roz padhein.</li>
+<li>Typing wale pad ke liye typing ka abhyaas pehle se shuru karein.</li>
+</ol>
+<p><a class="official-btn" href="https://indianrailways.gov.in" target="_blank" rel="noopener">Indian Railways Official Website →</a></p>
+<h2>Aksar Poochhe Jaane Wale Sawaal (FAQ)</h2>
+<p class="faq-q">Sawaal: Syllabus kahan se pakka milega?</p>
+<p>Jawaab: Railway ki official website aur RRB ke official notification mein poora syllabus diya hota hai.</p>
+<p class="faq-q">Sawaal: Pariksha Hindi mein de sakte hain?</p>
+<p>Jawaab: Aam taur par paper Hindi, English aur kshetriya bhashaon mein hota hai. Pakki jaankari notification mein dekhein.</p>
+<div class="warn-box">⚠️ <b>Scam se savdhaan:</b> Koi bhi sarkari yojana ya bharti ke naam par paise maange to turant samajh jayein ki woh dhokha hai. Aavedan hamesha sirf official website se karein, kisi dalal ko paisa na dein.</div>
+    </div>
+  </article>
+  <div class="more-posts">
+    <h2 class="section-title">Aur Jaankari</h2>
+    <div class="update-list"><a class="update-row" href="#ssc-gd-syllabus"><span class="u-bullet">&#9656;</span><span class="u-title">SSC GD Syllabus — विषयवार जानकारी</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#cm-kamal-yojana"><span class="u-bullet">&#9656;</span><span class="u-title">CM Kamal Yojana 2026 — ₹20,000 की सहायता, आवेदन शुरू</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#pm-kisan-samman-nidhi"><span class="u-bullet">&#9656;</span><span class="u-title">PM Kisan Samman Nidhi — अगली किस्त की तारीख और स्टेटस</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#ayushman-card"><span class="u-bullet">&#9656;</span><span class="u-title">Ayushman Card — ₹5 लाख तक मुफ़्त इलाज, ऐसे बनवाएँ</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#ssc-gd-constable"><span class="u-bullet">&#9656;</span><span class="u-title">SSC GD Constable भर्ती — आवेदन, योग्यता और परीक्षा तिथि</span><span class="row-open">Kholo &#8599;</span></a></div>
+  </div>
+  <a class="back-home back-home-bottom" href="#home">&#8592; Wapas Home</a>
+</div>
+</section>
+<section class="post-view" id="post-ssc-gd-exam-date" hidden>
+<div class="post-wrap">
+  <a class="back-home" href="#home">&#8592; Wapas Home</a>
+  <article class="post-card">
+    <span class="post-cat">Exam Date</span>
+    <h1 class="post-title">SSC GD परीक्षा तिथि — जानकारी</h1>
+    <div class="post-meta">📅 15 December 2026 &nbsp;|&nbsp; ✍️ Sarkari Nama &nbsp;|&nbsp; 🏷️ Exam Date</div>
+    <div class="post-body">
+
+<p><b>SSC GD Constable Pariksha Tithi</b> official website par ghoshit hote hi yahan update kar diya jayega. Pariksha ki tithi, shahar (exam city) aur admit card ki jaankari hamesha official website se hi verify karein.</p>
+<h2>Tithi Kab Ghoshit Hogi?</h2>
+<p>Pakki tithi official website / official notice mein hi ghoshit hoti hai — ghoshit hote hi is page par jaankari update ho jayegi. Kisi afwaah wali tithi par bharosa na karein.</p>
+<h2>Pariksha Se Pehle Dhyaan Dein</h2>
+<ul>
+<li>Admit card samay par download karke print nikaal lein.</li>
+<li>Pariksha kendra ka pata pehle se dekh lein, samay se pehle pahunchein.</li>
+<li>Asal Photo ID (Aadhaar / Voter ID) saath le jayein.</li>
+<li>Admit card par likhe sabhi nirdesh dhyaan se padhein.</li>
+</ul>
+<p><a class="official-btn" href="https://ssc.gov.in" target="_blank" rel="noopener">Official Website Par Jayein →</a></p>
+<h2>Aksar Poochhe Jaane Wale Sawaal (FAQ)</h2>
+<p class="faq-q">Sawaal: Pariksha shahar (exam city) kab pata chalega?</p>
+<p>Jawaab: Aam taur par admit card se pehle official website par exam city ki jaankari di jati hai.</p>
+<p class="faq-q">Sawaal: Tithi badal sakti hai kya?</p>
+<p>Jawaab: Kabhi-kabhi prashasanik karanon se tithi badal sakti hai. Isliye pariksha se pehle official website zaroor check karein.</p>
+<div class="warn-box">⚠️ <b>Scam se savdhaan:</b> Koi bhi sarkari yojana ya bharti ke naam par paise maange to turant samajh jayein ki woh dhokha hai. Aavedan hamesha sirf official website se karein, kisi dalal ko paisa na dein.</div>
+    </div>
+  </article>
+  <div class="more-posts">
+    <h2 class="section-title">Aur Jaankari</h2>
+    <div class="update-list"><a class="update-row" href="#rrb-ntpc-exam-date"><span class="u-bullet">&#9656;</span><span class="u-title">RRB NTPC परीक्षा तिथि — जानकारी</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#cm-kamal-yojana"><span class="u-bullet">&#9656;</span><span class="u-title">CM Kamal Yojana 2026 — ₹20,000 की सहायता, आवेदन शुरू</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#pm-kisan-samman-nidhi"><span class="u-bullet">&#9656;</span><span class="u-title">PM Kisan Samman Nidhi — अगली किस्त की तारीख और स्टेटस</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#ayushman-card"><span class="u-bullet">&#9656;</span><span class="u-title">Ayushman Card — ₹5 लाख तक मुफ़्त इलाज, ऐसे बनवाएँ</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#ssc-gd-constable"><span class="u-bullet">&#9656;</span><span class="u-title">SSC GD Constable भर्ती — आवेदन, योग्यता और परीक्षा तिथि</span><span class="row-open">Kholo &#8599;</span></a></div>
+  </div>
+  <a class="back-home back-home-bottom" href="#home">&#8592; Wapas Home</a>
+</div>
+</section>
+<section class="post-view" id="post-rrb-ntpc-exam-date" hidden>
+<div class="post-wrap">
+  <a class="back-home" href="#home">&#8592; Wapas Home</a>
+  <article class="post-card">
+    <span class="post-cat">Exam Date</span>
+    <h1 class="post-title">RRB NTPC परीक्षा तिथि — जानकारी</h1>
+    <div class="post-meta">📅 15 December 2026 &nbsp;|&nbsp; ✍️ Sarkari Nama &nbsp;|&nbsp; 🏷️ Exam Date</div>
+    <div class="post-body">
+
+<p><b>RRB NTPC Pariksha Tithi</b> official website par ghoshit hote hi yahan update kar diya jayega. Pariksha ki tithi, shahar (exam city) aur admit card ki jaankari hamesha official website se hi verify karein.</p>
+<h2>Tithi Kab Ghoshit Hogi?</h2>
+<p>Pakki tithi official website / official notice mein hi ghoshit hoti hai — ghoshit hote hi is page par jaankari update ho jayegi. Kisi afwaah wali tithi par bharosa na karein.</p>
+<h2>Pariksha Se Pehle Dhyaan Dein</h2>
+<ul>
+<li>Admit card samay par download karke print nikaal lein.</li>
+<li>Pariksha kendra ka pata pehle se dekh lein, samay se pehle pahunchein.</li>
+<li>Asal Photo ID (Aadhaar / Voter ID) saath le jayein.</li>
+<li>Admit card par likhe sabhi nirdesh dhyaan se padhein.</li>
+</ul>
+<p><a class="official-btn" href="https://indianrailways.gov.in" target="_blank" rel="noopener">Official Website Par Jayein →</a></p>
+<h2>Aksar Poochhe Jaane Wale Sawaal (FAQ)</h2>
+<p class="faq-q">Sawaal: Pariksha shahar (exam city) kab pata chalega?</p>
+<p>Jawaab: Aam taur par admit card se pehle official website par exam city ki jaankari di jati hai.</p>
+<p class="faq-q">Sawaal: Tithi badal sakti hai kya?</p>
+<p>Jawaab: Kabhi-kabhi prashasanik karanon se tithi badal sakti hai. Isliye pariksha se pehle official website zaroor check karein.</p>
+<div class="warn-box">⚠️ <b>Scam se savdhaan:</b> Koi bhi sarkari yojana ya bharti ke naam par paise maange to turant samajh jayein ki woh dhokha hai. Aavedan hamesha sirf official website se karein, kisi dalal ko paisa na dein.</div>
+    </div>
+  </article>
+  <div class="more-posts">
+    <h2 class="section-title">Aur Jaankari</h2>
+    <div class="update-list"><a class="update-row" href="#ssc-gd-exam-date"><span class="u-bullet">&#9656;</span><span class="u-title">SSC GD परीक्षा तिथि — जानकारी</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#cm-kamal-yojana"><span class="u-bullet">&#9656;</span><span class="u-title">CM Kamal Yojana 2026 — ₹20,000 की सहायता, आवेदन शुरू</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#pm-kisan-samman-nidhi"><span class="u-bullet">&#9656;</span><span class="u-title">PM Kisan Samman Nidhi — अगली किस्त की तारीख और स्टेटस</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#ayushman-card"><span class="u-bullet">&#9656;</span><span class="u-title">Ayushman Card — ₹5 लाख तक मुफ़्त इलाज, ऐसे बनवाएँ</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#ssc-gd-constable"><span class="u-bullet">&#9656;</span><span class="u-title">SSC GD Constable भर्ती — आवेदन, योग्यता और परीक्षा तिथि</span><span class="row-open">Kholo &#8599;</span></a></div>
+  </div>
+  <a class="back-home back-home-bottom" href="#home">&#8592; Wapas Home</a>
+</div>
+</section>
+<section class="post-view" id="post-iti-admission" hidden>
+<div class="post-wrap">
+  <a class="back-home" href="#home">&#8592; Wapas Home</a>
+  <article class="post-card">
+    <span class="post-cat">Admission</span>
+    <h1 class="post-title">ITI Admission — ऑनलाइन फॉर्म जानकारी</h1>
+    <div class="post-meta">📅 15 December 2026 &nbsp;|&nbsp; ✍️ Sarkari Nama &nbsp;|&nbsp; 🏷️ Admission</div>
+    <div class="post-body">
+
+<p><b>ITI Admission</b> ki jaankari official website par jaari hote hi yahan update kar diya jayega. ITI mein alag-alag trade (electrician, fitter, welder aadi) mein admission hota hai.</p>
+<h2>Admission Kab Shuru Hoga?</h2>
+<p>Pakki tithi aur form bharne ki antim tithi official website / official notice mein hi ghoshit hoti hai — jaari hote hi is page par jaankari update ho jayegi.</p>
+<h2>Form Bharne Se Pehle Taiyaar Rakhein</h2>
+<ul>
+<li>Marksheet aur zaroori shiksha praman patra</li>
+<li>Aadhaar Card aur photo</li>
+<li>Jaati / aay praman patra (agar laagu ho)</li>
+<li>Chalu mobile number aur email</li>
+</ul>
+<h2>Dhyaan Dein</h2>
+<ul>
+<li>Form hamesha sirf official website se bharein.</li>
+<li>Fees ki raseed surakshit rakhein.</li>
+<li>Counselling / merit list ki jaankari official website par hi dekhein.</li>
+</ul>
+<h2>Aksar Poochhe Jaane Wale Sawaal (FAQ)</h2>
+<p class="faq-q">Sawaal: Admission ke liye yogyata kya hai?</p>
+<p>Jawaab: Yogyata course ke anusaar hoti hai. Pakki jaankari official notice mein di hoti hai — form bharne se pehle woh zaroor padhein.</p>
+<p class="faq-q">Sawaal: Koi seat dilane ke naam par paisa maange to?</p>
+<p>Jawaab: Woh dhokha hai. Admission sirf official prakriya se hota hai, kisi ko paisa na dein.</p>
+<div class="warn-box">⚠️ <b>Scam se savdhaan:</b> Koi bhi sarkari yojana ya bharti ke naam par paise maange to turant samajh jayein ki woh dhokha hai. Aavedan hamesha sirf official website se karein, kisi dalal ko paisa na dein.</div>
+    </div>
+  </article>
+  <div class="more-posts">
+    <h2 class="section-title">Aur Jaankari</h2>
+    <div class="update-list"><a class="update-row" href="#polytechnic-admission"><span class="u-bullet">&#9656;</span><span class="u-title">Polytechnic Admission — काउंसलिंग जानकारी</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#cm-kamal-yojana"><span class="u-bullet">&#9656;</span><span class="u-title">CM Kamal Yojana 2026 — ₹20,000 की सहायता, आवेदन शुरू</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#pm-kisan-samman-nidhi"><span class="u-bullet">&#9656;</span><span class="u-title">PM Kisan Samman Nidhi — अगली किस्त की तारीख और स्टेटस</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#ayushman-card"><span class="u-bullet">&#9656;</span><span class="u-title">Ayushman Card — ₹5 लाख तक मुफ़्त इलाज, ऐसे बनवाएँ</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#ssc-gd-constable"><span class="u-bullet">&#9656;</span><span class="u-title">SSC GD Constable भर्ती — आवेदन, योग्यता और परीक्षा तिथि</span><span class="row-open">Kholo &#8599;</span></a></div>
+  </div>
+  <a class="back-home back-home-bottom" href="#home">&#8592; Wapas Home</a>
+</div>
+</section>
+<section class="post-view" id="post-polytechnic-admission" hidden>
+<div class="post-wrap">
+  <a class="back-home" href="#home">&#8592; Wapas Home</a>
+  <article class="post-card">
+    <span class="post-cat">Admission</span>
+    <h1 class="post-title">Polytechnic Admission — काउंसलिंग जानकारी</h1>
+    <div class="post-meta">📅 15 December 2026 &nbsp;|&nbsp; ✍️ Sarkari Nama &nbsp;|&nbsp; 🏷️ Admission</div>
+    <div class="post-body">
+
+<p><b>Polytechnic Admission</b> ki jaankari official website par jaari hote hi yahan update kar diya jayega. Polytechnic mein diploma course mein admission aam taur par pravesh pariksha / merit ke aadhar par hota hai.</p>
+<h2>Admission Kab Shuru Hoga?</h2>
+<p>Pakki tithi aur form bharne ki antim tithi official website / official notice mein hi ghoshit hoti hai — jaari hote hi is page par jaankari update ho jayegi.</p>
+<h2>Form Bharne Se Pehle Taiyaar Rakhein</h2>
+<ul>
+<li>Marksheet aur zaroori shiksha praman patra</li>
+<li>Aadhaar Card aur photo</li>
+<li>Jaati / aay praman patra (agar laagu ho)</li>
+<li>Chalu mobile number aur email</li>
+</ul>
+<h2>Dhyaan Dein</h2>
+<ul>
+<li>Form hamesha sirf official website se bharein.</li>
+<li>Fees ki raseed surakshit rakhein.</li>
+<li>Counselling / merit list ki jaankari official website par hi dekhein.</li>
+</ul>
+<h2>Aksar Poochhe Jaane Wale Sawaal (FAQ)</h2>
+<p class="faq-q">Sawaal: Admission ke liye yogyata kya hai?</p>
+<p>Jawaab: Yogyata course ke anusaar hoti hai. Pakki jaankari official notice mein di hoti hai — form bharne se pehle woh zaroor padhein.</p>
+<p class="faq-q">Sawaal: Koi seat dilane ke naam par paisa maange to?</p>
+<p>Jawaab: Woh dhokha hai. Admission sirf official prakriya se hota hai, kisi ko paisa na dein.</p>
+<div class="warn-box">⚠️ <b>Scam se savdhaan:</b> Koi bhi sarkari yojana ya bharti ke naam par paise maange to turant samajh jayein ki woh dhokha hai. Aavedan hamesha sirf official website se karein, kisi dalal ko paisa na dein.</div>
+    </div>
+  </article>
+  <div class="more-posts">
+    <h2 class="section-title">Aur Jaankari</h2>
+    <div class="update-list"><a class="update-row" href="#iti-admission"><span class="u-bullet">&#9656;</span><span class="u-title">ITI Admission — ऑनलाइन फॉर्म जानकारी</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#cm-kamal-yojana"><span class="u-bullet">&#9656;</span><span class="u-title">CM Kamal Yojana 2026 — ₹20,000 की सहायता, आवेदन शुरू</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#pm-kisan-samman-nidhi"><span class="u-bullet">&#9656;</span><span class="u-title">PM Kisan Samman Nidhi — अगली किस्त की तारीख और स्टेटस</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#ayushman-card"><span class="u-bullet">&#9656;</span><span class="u-title">Ayushman Card — ₹5 लाख तक मुफ़्त इलाज, ऐसे बनवाएँ</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#ssc-gd-constable"><span class="u-bullet">&#9656;</span><span class="u-title">SSC GD Constable भर्ती — आवेदन, योग्यता और परीक्षा तिथि</span><span class="row-open">Kholo &#8599;</span></a></div>
+  </div>
+  <a class="back-home back-home-bottom" href="#home">&#8592; Wapas Home</a>
+</div>
+</section>
+<section class="category-view" id="category-latest-jobs" hidden>
+<div class="post-wrap">
+  <a class="back-home" href="#home">&#8592; Wapas Home</a>
+  <h2 class="section-title">💼 Latest Jobs</h2>
+  <!-- DAILY POST: is category ki nayi post ka row yahan SABSE UPAR jodein, purane row rehne dein. -->
+  <div class="update-list">
+<a class="update-row" href="#ssc-gd-constable"><span class="u-bullet">&#9656;</span><span class="u-title">SSC GD Constable भर्ती — आवेदन, योग्यता और परीक्षा तिथि<span class="u-date">📅 15 December 2026</span></span><span class="row-open">Kholo &#8599;</span></a>
+<a class="update-row" href="#rrb-ntpc"><span class="u-bullet">&#9656;</span><span class="u-title">RRB NTPC भर्ती — पद, योग्यता और अंतिम तिथि<span class="u-date">📅 15 December 2026</span></span><span class="row-open">Kholo &#8599;</span></a>
+  </div>
+  <a class="back-home back-home-bottom" href="#home">&#8592; Wapas Home</a>
+</div>
+</section>
+<section class="category-view" id="category-sarkari-yojana" hidden>
+<div class="post-wrap">
+  <a class="back-home" href="#home">&#8592; Wapas Home</a>
+  <h2 class="section-title">🏠 Sarkari Yojana</h2>
+  <!-- DAILY POST: is category ki nayi post ka row yahan SABSE UPAR jodein, purane row rehne dein. -->
+  <div class="update-list">
+<a class="update-row" href="#cm-kamal-yojana"><span class="u-bullet">&#9656;</span><span class="u-title">CM Kamal Yojana 2026 — ₹20,000 की सहायता, आवेदन शुरू<span class="u-date">📅 15 December 2026</span></span><span class="row-open">Kholo &#8599;</span></a>
+<a class="update-row" href="#pm-kisan-samman-nidhi"><span class="u-bullet">&#9656;</span><span class="u-title">PM Kisan Samman Nidhi — अगली किस्त की तारीख और स्टेटस<span class="u-date">📅 15 December 2026</span></span><span class="row-open">Kholo &#8599;</span></a>
+<a class="update-row" href="#ayushman-card"><span class="u-bullet">&#9656;</span><span class="u-title">Ayushman Card — ₹5 लाख तक मुफ़्त इलाज, ऐसे बनवाएँ<span class="u-date">📅 15 December 2026</span></span><span class="row-open">Kholo &#8599;</span></a>
+<a class="update-row" href="#ladli-behna-yojana"><span class="u-bullet">&#9656;</span><span class="u-title">Ladli Behna Yojana — हर महीने ₹1,250, पात्रता देखें<span class="u-date">📅 15 December 2026</span></span><span class="row-open">Kholo &#8599;</span></a>
+  </div>
+  <a class="back-home back-home-bottom" href="#home">&#8592; Wapas Home</a>
+</div>
+</section>
+<section class="category-view" id="category-admit-card" hidden>
+<div class="post-wrap">
+  <a class="back-home" href="#home">&#8592; Wapas Home</a>
+  <h2 class="section-title">🎫 Admit Card</h2>
+  <!-- DAILY POST: is category ki nayi post ka row yahan SABSE UPAR jodein, purane row rehne dein. -->
+  <div class="update-list">
+<a class="update-row" href="#ssc-gd-admit-card"><span class="u-bullet">&#9656;</span><span class="u-title">SSC GD Admit Card — डाउनलोड लिंक और जानकारी<span class="u-date">📅 15 December 2026</span></span><span class="row-open">Kholo &#8599;</span></a>
+<a class="update-row" href="#rrb-ntpc-admit-card"><span class="u-bullet">&#9656;</span><span class="u-title">RRB NTPC Admit Card — परीक्षा शहर और डाउनलोड जानकारी<span class="u-date">📅 15 December 2026</span></span><span class="row-open">Kholo &#8599;</span></a>
+  </div>
+  <a class="back-home back-home-bottom" href="#home">&#8592; Wapas Home</a>
+</div>
+</section>
+<section class="category-view" id="category-results" hidden>
+<div class="post-wrap">
+  <a class="back-home" href="#home">&#8592; Wapas Home</a>
+  <h2 class="section-title">📊 Results</h2>
+  <!-- DAILY POST: is category ki nayi post ka row yahan SABSE UPAR jodein, purane row rehne dein. -->
+  <div class="update-list">
+<a class="update-row" href="#ssc-gd-result"><span class="u-bullet">&#9656;</span><span class="u-title">SSC GD Result — स्कोरकार्ड डाउनलोड जानकारी<span class="u-date">📅 15 December 2026</span></span><span class="row-open">Kholo &#8599;</span></a>
+<a class="update-row" href="#rrb-ntpc-result"><span class="u-bullet">&#9656;</span><span class="u-title">RRB NTPC Result — मेरिट लिस्ट जानकारी<span class="u-date">📅 15 December 2026</span></span><span class="row-open">Kholo &#8599;</span></a>
+  </div>
+  <a class="back-home back-home-bottom" href="#home">&#8592; Wapas Home</a>
+</div>
+</section>
+<section class="category-view" id="category-answer-key" hidden>
+<div class="post-wrap">
+  <a class="back-home" href="#home">&#8592; Wapas Home</a>
+  <h2 class="section-title">🔑 Answer Key</h2>
+  <!-- DAILY POST: is category ki nayi post ka row yahan SABSE UPAR jodein, purane row rehne dein. -->
+  <div class="update-list">
+<a class="update-row" href="#ssc-gd-answer-key"><span class="u-bullet">&#9656;</span><span class="u-title">SSC GD Answer Key — आपत्ति दर्ज करने की जानकारी<span class="u-date">📅 15 December 2026</span></span><span class="row-open">Kholo &#8599;</span></a>
+<a class="update-row" href="#rrb-ntpc-answer-key"><span class="u-bullet">&#9656;</span><span class="u-title">RRB NTPC Answer Key — आपत्ति दर्ज करने की जानकारी<span class="u-date">📅 15 December 2026</span></span><span class="row-open">Kholo &#8599;</span></a>
+  </div>
+  <a class="back-home back-home-bottom" href="#home">&#8592; Wapas Home</a>
+</div>
+</section>
+<section class="category-view" id="category-syllabus" hidden>
+<div class="post-wrap">
+  <a class="back-home" href="#home">&#8592; Wapas Home</a>
+  <h2 class="section-title">📚 Syllabus</h2>
+  <!-- DAILY POST: is category ki nayi post ka row yahan SABSE UPAR jodein, purane row rehne dein. -->
+  <div class="update-list">
+<a class="update-row" href="#ssc-gd-syllabus"><span class="u-bullet">&#9656;</span><span class="u-title">SSC GD Syllabus — विषयवार जानकारी<span class="u-date">📅 15 December 2026</span></span><span class="row-open">Kholo &#8599;</span></a>
+<a class="update-row" href="#rrb-ntpc-syllabus"><span class="u-bullet">&#9656;</span><span class="u-title">RRB NTPC Syllabus — विषयवार जानकारी<span class="u-date">📅 15 December 2026</span></span><span class="row-open">Kholo &#8599;</span></a>
+  </div>
+  <a class="back-home back-home-bottom" href="#home">&#8592; Wapas Home</a>
+</div>
+</section>
+<section class="category-view" id="category-exam-date" hidden>
+<div class="post-wrap">
+  <a class="back-home" href="#home">&#8592; Wapas Home</a>
+  <h2 class="section-title">📅 Exam Date</h2>
+  <!-- DAILY POST: is category ki nayi post ka row yahan SABSE UPAR jodein, purane row rehne dein. -->
+  <div class="update-list">
+<a class="update-row" href="#ssc-gd-exam-date"><span class="u-bullet">&#9656;</span><span class="u-title">SSC GD परीक्षा तिथि — जानकारी<span class="u-date">📅 15 December 2026</span></span><span class="row-open">Kholo &#8599;</span></a>
+<a class="update-row" href="#rrb-ntpc-exam-date"><span class="u-bullet">&#9656;</span><span class="u-title">RRB NTPC परीक्षा तिथि — जानकारी<span class="u-date">📅 15 December 2026</span></span><span class="row-open">Kholo &#8599;</span></a>
+  </div>
+  <a class="back-home back-home-bottom" href="#home">&#8592; Wapas Home</a>
+</div>
+</section>
+<section class="category-view" id="category-admission" hidden>
+<div class="post-wrap">
+  <a class="back-home" href="#home">&#8592; Wapas Home</a>
+  <h2 class="section-title">🎓 Admission</h2>
+  <!-- DAILY POST: is category ki nayi post ka row yahan SABSE UPAR jodein, purane row rehne dein. -->
+  <div class="update-list">
+<a class="update-row" href="#iti-admission"><span class="u-bullet">&#9656;</span><span class="u-title">ITI Admission — ऑनलाइन फॉर्म जानकारी<span class="u-date">📅 15 December 2026</span></span><span class="row-open">Kholo &#8599;</span></a>
+<a class="update-row" href="#polytechnic-admission"><span class="u-bullet">&#9656;</span><span class="u-title">Polytechnic Admission — काउंसलिंग जानकारी<span class="u-date">📅 15 December 2026</span></span><span class="row-open">Kholo &#8599;</span></a>
+  </div>
+  <a class="back-home back-home-bottom" href="#home">&#8592; Wapas Home</a>
+</div>
+</section>
 <div class="join-bar">
   <div class="container join-inner">
     <span class="join-text">🔔 <b>Sarkari Nama</b> — job alerts sabse tez paayein!</span>
@@ -859,10 +1491,10 @@ header+.join-bar{display:none!important}.join-btn{box-shadow:0 4px 0 rgba(0,0,0,
     <div>
       <h2>Quick Links</h2>
       <ul>
-        <li><a href="#jobs">Latest Jobs</a></li>
-        <li><a href="#yojana">Sarkari Yojana</a></li>
-        <li><a href="#admit">Admit Card</a></li>
-        <li><a href="#results">Results</a></li>
+        <li><a href="#category-latest-jobs">Latest Jobs</a></li>
+        <li><a href="#category-sarkari-yojana">Sarkari Yojana</a></li>
+        <li><a href="#category-admit-card">Admit Card</a></li>
+        <li><a href="#category-results">Results</a></li>
         <li><a href="#tools">Useful Tools</a></li>
       </ul>
     </div>
@@ -914,22 +1546,55 @@ header+.join-bar{display:none!important}.join-btn{box-shadow:0 4px 0 rgba(0,0,0,
 
 <script>
 (function(){
-  var POSTS = ["cm-kamal-yojana", "pm-kisan-samman-nidhi", "ayushman-card", "ssc-gd-constable", "rrb-ntpc", "ladli-behna-yojana"];
+  /* DAILY POST: nayi post ka slug POSTS mein aur title TITLES mein jodein.
+     Category slug CATEGORIES mein pehle se hain; nayi category ho to yahan + category-view section jodein. */
+  var POSTS = ["cm-kamal-yojana", "pm-kisan-samman-nidhi", "ayushman-card", "ssc-gd-constable", "rrb-ntpc", "ladli-behna-yojana", "ssc-gd-admit-card", "rrb-ntpc-admit-card", "ssc-gd-result", "rrb-ntpc-result", "ssc-gd-answer-key", "rrb-ntpc-answer-key", "ssc-gd-syllabus", "rrb-ntpc-syllabus", "ssc-gd-exam-date", "rrb-ntpc-exam-date", "iti-admission", "polytechnic-admission"];
   var TITLES = {
     "cm-kamal-yojana": "CM Kamal Yojana 2026 — ₹20,000 की सहायता, आवेदन शुरू",
     "pm-kisan-samman-nidhi": "PM Kisan Samman Nidhi — अगली किस्त की तारीख और स्टेटस",
     "ayushman-card": "Ayushman Card — ₹5 लाख तक मुफ़्त इलाज, ऐसे बनवाएँ",
     "ssc-gd-constable": "SSC GD Constable भर्ती — आवेदन, योग्यता और परीक्षा तिथि",
     "rrb-ntpc": "RRB NTPC भर्ती — पद, योग्यता और अंतिम तिथि",
-    "ladli-behna-yojana": "Ladli Behna Yojana — हर महीने ₹1,250, पात्रता देखें"
+    "ladli-behna-yojana": "Ladli Behna Yojana — हर महीने ₹1,250, पात्रता देखें",
+    "ssc-gd-admit-card": "SSC GD Admit Card — डाउनलोड लिंक और जानकारी",
+    "rrb-ntpc-admit-card": "RRB NTPC Admit Card — परीक्षा शहर और डाउनलोड जानकारी",
+    "ssc-gd-result": "SSC GD Result — स्कोरकार्ड डाउनलोड जानकारी",
+    "rrb-ntpc-result": "RRB NTPC Result — मेरिट लिस्ट जानकारी",
+    "ssc-gd-answer-key": "SSC GD Answer Key — आपत्ति दर्ज करने की जानकारी",
+    "rrb-ntpc-answer-key": "RRB NTPC Answer Key — आपत्ति दर्ज करने की जानकारी",
+    "ssc-gd-syllabus": "SSC GD Syllabus — विषयवार जानकारी",
+    "rrb-ntpc-syllabus": "RRB NTPC Syllabus — विषयवार जानकारी",
+    "ssc-gd-exam-date": "SSC GD परीक्षा तिथि — जानकारी",
+    "rrb-ntpc-exam-date": "RRB NTPC परीक्षा तिथि — जानकारी",
+    "iti-admission": "ITI Admission — ऑनलाइन फॉर्म जानकारी",
+    "polytechnic-admission": "Polytechnic Admission — काउंसलिंग जानकारी"
   };
+  var CATEGORIES = ["latest-jobs", "sarkari-yojana", "admit-card", "results", "answer-key", "syllabus", "exam-date", "admission"];
+  var CATEGORY_TITLES = {
+    "latest-jobs": "Latest Jobs",
+    "sarkari-yojana": "Sarkari Yojana",
+    "admit-card": "Admit Card",
+    "results": "Results",
+    "answer-key": "Answer Key",
+    "syllabus": "Syllabus",
+    "exam-date": "Exam Date",
+    "admission": "Admission"
+  };
+  /* Purane anchor link bhi category view kholein */
+  var LEGACY = {"jobs":"latest-jobs","yojana":"sarkari-yojana","admit":"admit-card",
+    "results":"results","answerkey":"answer-key","syllabus":"syllabus",
+    "examdate":"exam-date","admission":"admission"};
   var HOME_TITLE = document.title;
   var homeView = document.getElementById('homeView');
 
+  function hideAll(){
+    POSTS.forEach(function(s){ document.getElementById('post-' + s).hidden = true; });
+    CATEGORIES.forEach(function(c){ document.getElementById('category-' + c).hidden = true; });
+    homeView.hidden = true;
+  }
+
   function showHome(anchor){
-    POSTS.forEach(function(s){
-      document.getElementById('post-' + s).hidden = true;
-    });
+    hideAll();
     homeView.hidden = false;
     document.title = HOME_TITLE;
     if(anchor){
@@ -940,17 +1605,24 @@ header+.join-bar{display:none!important}.join-btn{box-shadow:0 4px 0 rgba(0,0,0,
   }
 
   function showPost(slug){
-    homeView.hidden = true;
-    POSTS.forEach(function(s){
-      document.getElementById('post-' + s).hidden = (s !== slug);
-    });
+    hideAll();
+    document.getElementById('post-' + slug).hidden = false;
     if(TITLES[slug]) document.title = TITLES[slug] + ' | Sarkari Nama';
+    window.scrollTo(0, 0);
+  }
+
+  function showCategory(cat){
+    hideAll();
+    document.getElementById('category-' + cat).hidden = false;
+    if(CATEGORY_TITLES[cat]) document.title = CATEGORY_TITLES[cat] + ' | Sarkari Nama';
     window.scrollTo(0, 0);
   }
 
   function route(){
     var h = window.location.hash.replace('#', '');
     if(POSTS.indexOf(h) > -1){ showPost(h); }
+    else if(h.indexOf('category-') === 0 && CATEGORIES.indexOf(h.slice(9)) > -1){ showCategory(h.slice(9)); }
+    else if(LEGACY[h]){ showCategory(LEGACY[h]); }
     else if(h === '' || h === 'home'){ showHome(null); }
     else { showHome(h); }
     var nav = document.getElementById('navList');

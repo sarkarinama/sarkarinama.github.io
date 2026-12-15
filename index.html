@@ -88,6 +88,22 @@ footer.site a{color:#cbd5e1;display:block;padding:3px 0}
 @media(max-width:620px){.cols{grid-template-columns:1fr}.site-name{font-size:25px}.logo-badge{width:50px;height:50px;font-size:23px}
 #navToggle{display:block}nav.main .wrap{flex-wrap:wrap}#navList{display:none;width:100%;flex-direction:column}#navList.show{display:flex}
 .search-bar{margin:0;width:100%;padding:0 0 10px}.search-bar input{flex:1;width:auto}.info-label{width:120px}.post-wrap{padding:14px}}
+
+.post-big-title{color:#a4133c;font-size:26px;line-height:1.35;margin:10px 0 14px}
+.post-join{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}
+.post-join a{flex:1;min-width:140px;text-align:center;color:#fff!important;font-weight:800;padding:11px 8px;border-radius:8px;text-decoration:none}
+.detail-table{width:100%;border-collapse:collapse;margin:0 0 16px;background:#fff}
+.detail-table th,.detail-table td{border:1px solid #b9c4d0;padding:9px 12px;text-align:left;vertical-align:top}
+.detail-table th{background:#a4133c;color:#fff}
+.detail-table tr:nth-child(even) td{background:#f7f9fc}
+.detail-head{background:#a4133c;color:#fff;padding:9px 14px;border-radius:8px 8px 0 0;margin:18px 0 0;font-size:18px}
+.detail-head + .detail-table,.detail-head + .two-col{margin-top:0}
+.detail-band{background:#2e7d32;color:#fff;padding:9px 14px;border-radius:8px 8px 0 0;margin:18px 0 0;font-size:18px}
+.two-col{display:flex;gap:14px;flex-wrap:wrap}
+.two-col-cell{flex:1;min-width:260px}
+.links-table td:last-child{width:130px;text-align:center}
+.links-table a{font-weight:800;color:#1565c0}
+@media(max-width:640px){.post-big-title{font-size:21px}.two-col-cell{min-width:100%}}
 </style>
 </head>
 <body>
@@ -196,7 +212,7 @@ footer.site a{color:#cbd5e1;display:block;padding:3px 0}
   <h2 class="section-head">📚 Purani Posts / Saari Posts</h2>
   <!-- DAILY POST (roz wali post): nayi post ka row archiveList ke SABSE UPAR jodein (purani posts kabhi delete na karein).
        Row pattern: <a class="update-row" href="#<slug>"><span class="u-title">TITLE<span class="u-date">📅 DATE</span><span class="u-cat">CATEGORY</span></span><span class="row-open">Kholo &#8599;</span></a>
-       Saath mein: <section class="post-view" id="post-<slug>" hidden> (info-table + short-box + post-body pattern),
+       Saath mein: <section class="post-view" id="post-<slug>" hidden> reference post-format mein — big title, info-table (Name of Post/Post Date/Category/Short Information), join buttons, short-box, Important Dates | Application Fee two-col tables, Age Limit/Patrata band, Vacancy/Laabh table, eligibility + how-to tables, Some Useful Important Links table (Click Here), FAQ table, warn-box, Aur Jaankari. HAR detail table me ho, paragraph me nahi.
        slug POSTS + TITLES mein, category-view list + category column link-list mein row sabse upar. -->
   <div class="update-list" id="archiveList">
 <a class="update-row" href="#cm-kamal-yojana"><span class="u-title">CM Kamal Yojana 2026 — ₹20,000 की सहायता, आवेदन शुरू<span class="u-date">📅 15 December 2026</span><span class="u-cat">Sarkari Yojana</span></span><span class="row-open">Kholo &#8599;</span></a>
@@ -234,11 +250,18 @@ footer.site a{color:#cbd5e1;display:block;padding:3px 0}
 <section class="post-view" id="post-cm-kamal-yojana" hidden>
 <div class="post-wrap">
   <a class="back-home" href="#home">&#8592; Wapas Home</a>
-  <table class="info-table">
+  <h1 class="post-big-title">CM Kamal Yojana 2026 — ₹20,000 की सहायता, आवेदन शुरू</h1>
+  <table class="info-table detail-table">
     <tr><td class="info-label">Name of Post :</td><td class="post-title-cell">CM Kamal Yojana 2026 — ₹20,000 की सहायता, आवेदन शुरू</td></tr>
     <tr><td class="info-label">Post Date / Update :</td><td>15 December 2026</td></tr>
     <tr><td class="info-label">Category :</td><td>Sarkari Yojana</td></tr>
+    <tr><td class="info-label">Short Information :</td><td>CM Kamal Yojana ke tahat patra parivaron ko kul ₹20,000 ki sahayata do kishton mein di jayegi. Iske saath ₹5 lakh se ₹10 lakh tak ka byaaj-mukt (interest-free) loan lene ki suvidha bhi yojana mein shamil hai, taaki log apna kaam-dhanda shuru ya badha sakein.</td></tr>
   </table>
+  <div class="post-join">
+    <a style="background:#1877f2" href="https://www.facebook.com/SarkariNamaOfficial/" target="_blank" rel="noopener">Facebook Join</a>
+    <a style="background:#c62828" href="https://www.youtube.com/@SarkariNama" target="_blank" rel="noopener">YouTube Join</a>
+    <a style="background:linear-gradient(45deg,#f09433,#e6683c,#dc2743,#cc2366,#bc1888)" href="https://www.instagram.com/sarkarinama/" target="_blank" rel="noopener">Instagram Join</a>
+  </div>
   <div class="short-box">
     <div class="short-org">Sarkari Nama</div>
     <div class="short-title">CM Kamal Yojana 2026 — ₹20,000 की सहायता, आवेदन शुरू</div>
@@ -246,55 +269,45 @@ footer.site a{color:#cbd5e1;display:block;padding:3px 0}
     <div class="short-site">SARKARINAMA.GITHUB.IO</div>
   </div>
   <div class="post-body">
-<p><b>CM Kamal Yojana</b> ke tahat patra parivaron ko kul <b>₹20,000 ki sahayata</b> do kishton mein di jayegi. Iske saath <b>₹5 lakh se ₹10 lakh tak ka byaaj-mukt (interest-free) loan</b> lene ki suvidha bhi yojana mein shamil hai, taaki log apna kaam-dhanda shuru ya badha sakein.</p>
-<h2>Kitna Milega?</h2>
-<table>
-<tr><th>Sahayata</th><th>Vivaran</th></tr>
-<tr><td>Pehli kist</td><td>₹10,000 — 25 December 2026 se pehle</td></tr>
-<tr><td>Dusri kist</td><td>₹10,000 — skill training poori karne ke baad</td></tr>
-<tr><td>Loan</td><td>₹5–10 lakh tak byaaj-mukt loan ki suvidha</td></tr>
-</table>
-<h2>Kis Ko Milega? (Patrata)</h2>
-<ul>
-<li>Aavedak ki umar <b>18 se 60 saal</b> ke beech honi chahiye.</li>
-<li>Aavedak ka naam <b>matdata suchi (voter list)</b> mein hona chahiye.</li>
-<li>Ek parivar se <b>sirf ek sadasya</b> hi yojana ka laabh le sakta hai.</li>
-</ul>
-<h2>Zaroori Documents</h2>
-<ul>
-<li><b>Aadhaar Card</b></li>
-<li><b>Voter ID</b>, ya voter list mein naam judwane ke liye bhare gaye <b>Form-6 ki raseed (receipt)</b></li>
-</ul>
-<p>Sirf yehi do documents chahiye — isse zyada koi kagaz maange to savdhaan ho jayein.</p>
-<h2>Kaise Apply Karein? (Step by Step)</h2>
-<ol>
-<li>Yojana ke <b>official portal</b> par jayein (link neeche diya hai).</li>
-<li>Apna mobile number daalkar registration karein — registration <b>15 December 2026</b> se shuru hai.</li>
-<li>Aadhaar aur Voter ID / Form-6 raseed ki jaankari bharein.</li>
-<li>Form submit karke registration number note kar lein.</li>
-<li>Patrata jaanch ke baad pehli kist seedhe bank khate mein aayegi.</li>
-</ol>
-<h2>Important Dates</h2>
-<table>
+<table class="detail-table"><tr><td><b>CM Kamal Yojana</b> ke tahat patra parivaron ko kul <b>₹20,000 ki sahayata</b> do kishton mein di jayegi. Iske saath <b>₹5 lakh se ₹10 lakh tak ka byaaj-mukt (interest-free) loan</b> lene ki suvidha bhi yojana mein shamil hai, taaki log apna kaam-dhanda shuru ya badha sakein.</td></tr></table>
+<div class="two-col">
+<div class="two-col-cell"><h2 class="detail-head">Important Dates</h2>
+<table class="detail-table">
 <tr><th>Event</th><th>Tithi</th></tr>
 <tr><td>Registration shuru</td><td>15 December 2026</td></tr>
 <tr><td>Pehli kist (₹10,000)</td><td>25 December 2026 se pehle</td></tr>
 <tr><td>Dusri kist (₹10,000)</td><td>Skill training ke baad</td></tr>
 </table>
-<p><a class="official-btn" href="https://www.facebook.com/SarkariNamaOfficial/" target="_blank" rel="noopener">Official Jaankari Yahan Dekhein →</a></p>
-<p><i>Note: Registration ka official portal link Sarkari Nama Page par diya gaya hai. Kisi anya website par apni jaankari na bharein.</i></p>
-<h2>Aksar Poochhe Jaane Wale Sawaal (FAQ)</h2>
-<p class="faq-q">Sawaal: Kya ek parivar ke do log aavedan kar sakte hain?</p>
-<p>Jawaab: Nahi, ek parivar se sirf ek hi sadasya ko laabh milega.</p>
-<p class="faq-q">Sawaal: Dusri kist kab milegi?</p>
-<p>Jawaab: Dusri kist ₹10,000 skill training poori karne ke baad di jayegi.</p>
-<p class="faq-q">Sawaal: Voter ID nahi hai, kya karoon?</p>
-<p>Jawaab: Voter list mein naam judwane ke liye Form-6 bharkar uski raseed se bhi aavedan ho sakta hai.</p>
-<p class="faq-q">Sawaal: Aavedan ke liye kitni fees hai?</p>
-<p>Jawaab: Sarkari yojana mein aavedan ke naam par koi dalal paisa maange to woh galat hai — hamesha official portal se hi aavedan karein.</p>
-
-      <div class="warn-box">⚠️ <b>Scam se savdhaan:</b> Koi bhi sarkari yojana ya bharti ke naam par paise maange to turant samajh jayein ki woh dhokha hai. Aavedan hamesha sirf official website se karein, kisi dalal ko paisa na dein.</div>
-    
+<table class="detail-table"><tr><td><i>Note: Registration ka official portal link Sarkari Nama Page par diya gaya hai. Kisi anya website par apni jaankari na bharein.</i></td></tr></table></div>
+<div class="two-col-cell"><h2 class="detail-head">Aavedan Shulk</h2>
+<table class="detail-table"><tr><td>Sarkari yojana ke aavedan ke naam par kisi dalal ko paisa na dein — aavedan sirf official portal se karein.</td></tr></table></div>
+</div>
+<h2 class="detail-band">Patrata (Eligibility)</h2>
+<table class="detail-table"><tr><th>Vivaran</th></tr><tr><td>Aavedak ki umar <b>18 se 60 saal</b> ke beech honi chahiye.</td></tr><tr><td>Aavedak ka naam <b>matdata suchi (voter list)</b> mein hona chahiye.</td></tr><tr><td>Ek parivar se <b>sirf ek sadasya</b> hi yojana ka laabh le sakta hai.</td></tr></table>
+<h2 class="detail-head">Laabh Details (Kitna Milega?)</h2>
+<table class="detail-table">
+<tr><th>Sahayata</th><th>Vivaran</th></tr>
+<tr><td>Pehli kist</td><td>₹10,000 — 25 December 2026 se pehle</td></tr>
+<tr><td>Dusri kist</td><td>₹10,000 — skill training poori karne ke baad</td></tr>
+<tr><td>Loan</td><td>₹5–10 lakh tak byaaj-mukt loan ki suvidha</td></tr>
+</table>
+<h2 class="detail-head">Zaroori Documents</h2>
+<table class="detail-table"><tr><th>Vivaran</th></tr><tr><td><b>Aadhaar Card</b></td></tr><tr><td><b>Voter ID</b>, ya voter list mein naam judwane ke liye bhare gaye <b>Form-6 ki raseed (receipt)</b></td></tr></table>
+<table class="detail-table"><tr><td>Sirf yehi do documents chahiye — isse zyada koi kagaz maange to savdhaan ho jayein.</td></tr></table>
+<h2 class="detail-head">Kaise Apply Karein? (Step by Step)</h2>
+<table class="detail-table"><tr><th>Vivaran</th></tr><tr><td>Yojana ke <b>official portal</b> par jayein (link neeche diya hai).</td></tr><tr><td>Apna mobile number daalkar registration karein — registration <b>15 December 2026</b> se shuru hai.</td></tr><tr><td>Aadhaar aur Voter ID / Form-6 raseed ki jaankari bharein.</td></tr><tr><td>Form submit karke registration number note kar lein.</td></tr><tr><td>Patrata jaanch ke baad pehli kist seedhe bank khate mein aayegi.</td></tr></table>
+<h2 class="detail-head">Some Useful Important Links</h2>
+<table class="detail-table links-table"><tr><td>Apply Online / Aavedan Karein</td><td><a href="https://www.facebook.com/SarkariNamaOfficial/" target="_blank" rel="noopener">Click Here</a></td></tr><tr><td>Facebook Page (Sarkari Nama)</td><td><a href="https://www.facebook.com/SarkariNamaOfficial/" target="_blank" rel="noopener">Click Here</a></td></tr></table>
+<h2 class="detail-head">Aksar Poochhe Jaane Wale Sawaal (FAQ)</h2>
+<table class="detail-table"><tr><td>Sawaal: Kya ek parivar ke do log aavedan kar sakte hain?</td></tr></table>
+<table class="detail-table"><tr><td>Jawaab: Nahi, ek parivar se sirf ek hi sadasya ko laabh milega.</td></tr></table>
+<table class="detail-table"><tr><td>Sawaal: Dusri kist kab milegi?</td></tr></table>
+<table class="detail-table"><tr><td>Jawaab: Dusri kist ₹10,000 skill training poori karne ke baad di jayegi.</td></tr></table>
+<table class="detail-table"><tr><td>Sawaal: Voter ID nahi hai, kya karoon?</td></tr></table>
+<table class="detail-table"><tr><td>Jawaab: Voter list mein naam judwane ke liye Form-6 bharkar uski raseed se bhi aavedan ho sakta hai.</td></tr></table>
+<table class="detail-table"><tr><td>Sawaal: Aavedan ke liye kitni fees hai?</td></tr></table>
+<table class="detail-table"><tr><td>Jawaab: Sarkari yojana mein aavedan ke naam par koi dalal paisa maange to woh galat hai — hamesha official portal se hi aavedan karein.</td></tr></table>
+<div class="warn-box">⚠️ <b>Scam se savdhaan:</b> Koi bhi sarkari yojana ya bharti ke naam par paise maange to turant samajh jayein ki woh dhokha hai. Aavedan hamesha sirf official website se karein, kisi dalal ko paisa na dein.</div>
   </div>
   <h2 class="section-head" style="border-radius:10px 10px 0 0">Aur Jaankari</h2>
   <div class="update-list"><a class="update-row" href="#pm-kisan-samman-nidhi"><span class="u-title">PM Kisan Samman Nidhi — अगली किस्त की तारीख और स्टेटस</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#ayushman-card"><span class="u-title">Ayushman Card — ₹5 लाख तक मुफ़्त इलाज, ऐसे बनवाएँ</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#ssc-gd-constable"><span class="u-title">SSC GD Constable भर्ती — आवेदन, योग्यता और परीक्षा तिथि</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#rrb-ntpc"><span class="u-title">RRB NTPC भर्ती — पद, योग्यता और अंतिम तिथि</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#ladli-behna-yojana"><span class="u-title">Ladli Behna Yojana — हर महीने ₹1,250, पात्रता देखें</span><span class="row-open">Kholo &#8599;</span></a></div>
@@ -304,11 +317,18 @@ footer.site a{color:#cbd5e1;display:block;padding:3px 0}
 <section class="post-view" id="post-pm-kisan-samman-nidhi" hidden>
 <div class="post-wrap">
   <a class="back-home" href="#home">&#8592; Wapas Home</a>
-  <table class="info-table">
+  <h1 class="post-big-title">PM Kisan Samman Nidhi — अगली किस्त की तारीख और स्टेटस</h1>
+  <table class="info-table detail-table">
     <tr><td class="info-label">Name of Post :</td><td class="post-title-cell">PM Kisan Samman Nidhi — अगली किस्त की तारीख और स्टेटस</td></tr>
     <tr><td class="info-label">Post Date / Update :</td><td>15 December 2026</td></tr>
     <tr><td class="info-label">Category :</td><td>Sarkari Yojana</td></tr>
+    <tr><td class="info-label">Short Information :</td><td>Pradhan Mantri Kisan Samman Nidhi (PM-KISAN) kendra sarkar ki yojana hai jismein patra kisan parivaron ko har saal ₹6,000 ki aarthik sahayata seedhe bank khate mein di jaati hai.</td></tr>
   </table>
+  <div class="post-join">
+    <a style="background:#1877f2" href="https://www.facebook.com/SarkariNamaOfficial/" target="_blank" rel="noopener">Facebook Join</a>
+    <a style="background:#c62828" href="https://www.youtube.com/@SarkariNama" target="_blank" rel="noopener">YouTube Join</a>
+    <a style="background:linear-gradient(45deg,#f09433,#e6683c,#dc2743,#cc2366,#bc1888)" href="https://www.instagram.com/sarkarinama/" target="_blank" rel="noopener">Instagram Join</a>
+  </div>
   <div class="short-box">
     <div class="short-org">Sarkari Nama</div>
     <div class="short-title">PM Kisan Samman Nidhi — अगली किस्त की तारीख और स्टेटस</div>
@@ -316,47 +336,37 @@ footer.site a{color:#cbd5e1;display:block;padding:3px 0}
     <div class="short-site">SARKARINAMA.GITHUB.IO</div>
   </div>
   <div class="post-body">
-<p><b>Pradhan Mantri Kisan Samman Nidhi (PM-KISAN)</b> kendra sarkar ki yojana hai jismein patra kisan parivaron ko har saal <b>₹6,000</b> ki aarthik sahayata seedhe bank khate mein di jaati hai.</p>
-<h2>Kitna Milega?</h2>
-<table>
+<table class="detail-table"><tr><td><b>Pradhan Mantri Kisan Samman Nidhi (PM-KISAN)</b> kendra sarkar ki yojana hai jismein patra kisan parivaron ko har saal <b>₹6,000</b> ki aarthik sahayata seedhe bank khate mein di jaati hai.</td></tr></table>
+<div class="two-col">
+<div class="two-col-cell"><h2 class="detail-head">Important Dates</h2>
+<table class="detail-table"><tr><td>Har kist ki tithi kendra sarkar dwara ghoshit ki jaati hai. Galat tithi wali khabron par bharosa na karein — official website hi sahi strot hai.</td></tr></table></div>
+<div class="two-col-cell"><h2 class="detail-head">Aavedan Shulk</h2>
+<table class="detail-table"><tr><td>Sarkari yojana ke aavedan ke naam par kisi dalal ko paisa na dein — aavedan sirf official portal se karein.</td></tr></table></div>
+</div>
+<h2 class="detail-band">Patrata (Eligibility)</h2>
+<table class="detail-table"><tr><th>Vivaran</th></tr><tr><td>Chhote aur seemant kisan parivar jinke naam par kheti ki zameen hai.</td></tr><tr><td>Zameen ke record mein naam sahi darj hona chahiye.</td></tr><tr><td>Aaykar dene wale, sarkari karmchari aur kuch anya shreniyan yojana se baahar hain — poori suchi official website par hai.</td></tr></table>
+<h2 class="detail-head">Laabh Details (Kitna Milega?)</h2>
+<table class="detail-table">
 <tr><th>Kist</th><th>Rashi</th><th>Samay (aam taur par)</th></tr>
 <tr><td>Pehli kist</td><td>₹2,000</td><td>April – July</td></tr>
 <tr><td>Dusri kist</td><td>₹2,000</td><td>August – November</td></tr>
 <tr><td>Teesri kist</td><td>₹2,000</td><td>December – March</td></tr>
 </table>
-<p>Kist ki asal tithi sarkar ki ghoshna par nirbhar karti hai — sahi jaankari ke liye official website dekhein.</p>
-<h2>Kis Ko Milega? (Patrata)</h2>
-<ul>
-<li>Chhote aur seemant kisan parivar jinke naam par kheti ki zameen hai.</li>
-<li>Zameen ke record mein naam sahi darj hona chahiye.</li>
-<li>Aaykar dene wale, sarkari karmchari aur kuch anya shreniyan yojana se baahar hain — poori suchi official website par hai.</li>
-</ul>
-<h2>Zaroori Documents / Shartein</h2>
-<ul>
-<li>Aadhaar Card (bank khate se juda hua)</li>
-<li>Bank khata — <b>e-KYC</b> poori hona zaroori hai, warna kist ruk sakti hai</li>
-<li>Zameen ke kagaz (khatauni) mein naam sahi ho</li>
-</ul>
-<h2>Status Kaise Dekhein? (Step by Step)</h2>
-<ol>
-<li>Official website <b>pmkisan.gov.in</b> kholein.</li>
-<li>"Know Your Status" par click karein.</li>
-<li>Registration number ya mobile number daalkar OTP se login karein.</li>
-<li>Aapki kist, e-KYC aur zameen seeding ki sthiti dikh jayegi.</li>
-</ol>
-<h2>Important Dates</h2>
-<p>Har kist ki tithi kendra sarkar dwara ghoshit ki jaati hai. Galat tithi wali khabron par bharosa na karein — official website hi sahi strot hai.</p>
-<p><a class="official-btn" href="https://pmkisan.gov.in" target="_blank" rel="noopener">Official Website: pmkisan.gov.in →</a></p>
-<h2>Aksar Poochhe Jaane Wale Sawaal (FAQ)</h2>
-<p class="faq-q">Sawaal: Kist nahi aayi, kya karoon?</p>
-<p>Jawaab: Pehle e-KYC, Aadhaar-bank link aur zameen seeding ka status official website par check karein — adhiktar kist inhi karanon se rukti hai.</p>
-<p class="faq-q">Sawaal: Naya aavedan kaise hoga?</p>
-<p>Jawaab: pmkisan.gov.in par "New Farmer Registration" se, ya najdeeki CSC kendra se aavedan kar sakte hain.</p>
-<p class="faq-q">Sawaal: Saal mein kul kitna milta hai?</p>
-<p>Jawaab: ₹6,000 — teen kishton mein ₹2,000–₹2,000 karke.</p>
-
-      <div class="warn-box">⚠️ <b>Scam se savdhaan:</b> Koi bhi sarkari yojana ya bharti ke naam par paise maange to turant samajh jayein ki woh dhokha hai. Aavedan hamesha sirf official website se karein, kisi dalal ko paisa na dein.</div>
-    
+<table class="detail-table"><tr><td>Kist ki asal tithi sarkar ki ghoshna par nirbhar karti hai — sahi jaankari ke liye official website dekhein.</td></tr></table>
+<h2 class="detail-head">Zaroori Documents / Shartein</h2>
+<table class="detail-table"><tr><th>Vivaran</th></tr><tr><td>Aadhaar Card (bank khate se juda hua)</td></tr><tr><td>Bank khata — <b>e-KYC</b> poori hona zaroori hai, warna kist ruk sakti hai</td></tr><tr><td>Zameen ke kagaz (khatauni) mein naam sahi ho</td></tr></table>
+<h2 class="detail-head">Status Kaise Dekhein? (Step by Step)</h2>
+<table class="detail-table"><tr><th>Vivaran</th></tr><tr><td>Official website <b>pmkisan.gov.in</b> kholein.</td></tr><tr><td>"Know Your Status" par click karein.</td></tr><tr><td>Registration number ya mobile number daalkar OTP se login karein.</td></tr><tr><td>Aapki kist, e-KYC aur zameen seeding ki sthiti dikh jayegi.</td></tr></table>
+<h2 class="detail-head">Some Useful Important Links</h2>
+<table class="detail-table links-table"><tr><td>Apply Online / Aavedan Karein</td><td><a href="https://pmkisan.gov.in" target="_blank" rel="noopener">Click Here</a></td></tr><tr><td>Official Website</td><td><a href="https://pmkisan.gov.in" target="_blank" rel="noopener">Click Here</a></td></tr><tr><td>Sarkari Nama Facebook Page</td><td><a href="https://www.facebook.com/SarkariNamaOfficial/" target="_blank" rel="noopener">Click Here</a></td></tr></table>
+<h2 class="detail-head">Aksar Poochhe Jaane Wale Sawaal (FAQ)</h2>
+<table class="detail-table"><tr><td>Sawaal: Kist nahi aayi, kya karoon?</td></tr></table>
+<table class="detail-table"><tr><td>Jawaab: Pehle e-KYC, Aadhaar-bank link aur zameen seeding ka status official website par check karein — adhiktar kist inhi karanon se rukti hai.</td></tr></table>
+<table class="detail-table"><tr><td>Sawaal: Naya aavedan kaise hoga?</td></tr></table>
+<table class="detail-table"><tr><td>Jawaab: pmkisan.gov.in par "New Farmer Registration" se, ya najdeeki CSC kendra se aavedan kar sakte hain.</td></tr></table>
+<table class="detail-table"><tr><td>Sawaal: Saal mein kul kitna milta hai?</td></tr></table>
+<table class="detail-table"><tr><td>Jawaab: ₹6,000 — teen kishton mein ₹2,000–₹2,000 karke.</td></tr></table>
+<div class="warn-box">⚠️ <b>Scam se savdhaan:</b> Koi bhi sarkari yojana ya bharti ke naam par paise maange to turant samajh jayein ki woh dhokha hai. Aavedan hamesha sirf official website se karein, kisi dalal ko paisa na dein.</div>
   </div>
   <h2 class="section-head" style="border-radius:10px 10px 0 0">Aur Jaankari</h2>
   <div class="update-list"><a class="update-row" href="#cm-kamal-yojana"><span class="u-title">CM Kamal Yojana 2026 — ₹20,000 की सहायता, आवेदन शुरू</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#ayushman-card"><span class="u-title">Ayushman Card — ₹5 लाख तक मुफ़्त इलाज, ऐसे बनवाएँ</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#ssc-gd-constable"><span class="u-title">SSC GD Constable भर्ती — आवेदन, योग्यता और परीक्षा तिथि</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#rrb-ntpc"><span class="u-title">RRB NTPC भर्ती — पद, योग्यता और अंतिम तिथि</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#ladli-behna-yojana"><span class="u-title">Ladli Behna Yojana — हर महीने ₹1,250, पात्रता देखें</span><span class="row-open">Kholo &#8599;</span></a></div>
@@ -366,11 +376,18 @@ footer.site a{color:#cbd5e1;display:block;padding:3px 0}
 <section class="post-view" id="post-ayushman-card" hidden>
 <div class="post-wrap">
   <a class="back-home" href="#home">&#8592; Wapas Home</a>
-  <table class="info-table">
+  <h1 class="post-big-title">Ayushman Card — ₹5 लाख तक मुफ़्त इलाज, ऐसे बनवाएँ</h1>
+  <table class="info-table detail-table">
     <tr><td class="info-label">Name of Post :</td><td class="post-title-cell">Ayushman Card — ₹5 लाख तक मुफ़्त इलाज, ऐसे बनवाएँ</td></tr>
     <tr><td class="info-label">Post Date / Update :</td><td>15 December 2026</td></tr>
     <tr><td class="info-label">Category :</td><td>Sarkari Yojana</td></tr>
+    <tr><td class="info-label">Short Information :</td><td>Ayushman Bharat – Pradhan Mantri Jan Arogya Yojana (PM-JAY) ke tahat patra parivaron ko har saal ₹5 lakh tak ka muft ilaaj sarkari aur suchibaddh niji aspatalon mein milta hai. Iske liye Ayushman Card banta hai.</td></tr>
   </table>
+  <div class="post-join">
+    <a style="background:#1877f2" href="https://www.facebook.com/SarkariNamaOfficial/" target="_blank" rel="noopener">Facebook Join</a>
+    <a style="background:#c62828" href="https://www.youtube.com/@SarkariNama" target="_blank" rel="noopener">YouTube Join</a>
+    <a style="background:linear-gradient(45deg,#f09433,#e6683c,#dc2743,#cc2366,#bc1888)" href="https://www.instagram.com/sarkarinama/" target="_blank" rel="noopener">Instagram Join</a>
+  </div>
   <div class="short-box">
     <div class="short-org">Sarkari Nama</div>
     <div class="short-title">Ayushman Card — ₹5 लाख तक मुफ़्त इलाज, ऐसे बनवाएँ</div>
@@ -378,45 +395,31 @@ footer.site a{color:#cbd5e1;display:block;padding:3px 0}
     <div class="short-site">SARKARINAMA.GITHUB.IO</div>
   </div>
   <div class="post-body">
-<p><b>Ayushman Bharat – Pradhan Mantri Jan Arogya Yojana (PM-JAY)</b> ke tahat patra parivaron ko har saal <b>₹5 lakh tak ka muft ilaaj</b> sarkari aur suchibaddh niji aspatalon mein milta hai. Iske liye <b>Ayushman Card</b> banta hai.</p>
-<h2>Kitna Milega?</h2>
-<ul>
-<li>Prati parivar prati varsh <b>₹5,00,000 tak</b> ka cashless ilaaj.</li>
-<li>70 saal se adhik umar ke sabhi varishth nagrikon ke liye bhi ₹5 lakh ka cover ghoshit hai — apni patraata official website par jaanchein.</li>
-<li>Ilaaj mein bharti, operation, dawaai aur jaanch shamil hoti hai (yojana ke niyamon ke anusaar).</li>
-</ul>
-<h2>Kis Ko Milega? (Patrata)</h2>
-<ul>
-<li>Samajik-aarthik janganna (SECC) suchi mein shamil kamzor parivar.</li>
-<li>Ration card / parivar pehchan se patraata jaanchi ja sakti hai.</li>
-<li>Apna naam official website ya najdeeki CSC / aspatal ke Ayushman mitra se jaanchein.</li>
-</ul>
-<h2>Zaroori Documents</h2>
-<ul>
-<li>Aadhaar Card</li>
-<li>Ration Card / Parivar ID (jo uplabdh ho)</li>
-<li>Mobile number</li>
-</ul>
-<h2>Card Kaise Banwayein? (Step by Step)</h2>
-<ol>
-<li>Official website <b>pmjay.gov.in</b> ya Ayushman app par patraata jaanchein.</li>
-<li>Najdeeki <b>CSC kendra</b> ya suchibaddh aspatal mein Aadhaar lekar jayein.</li>
-<li>e-KYC ke baad card ban jata hai — print wahin se mil sakta hai.</li>
-<li>Ilaaj ke samay card aspatal ke Ayushman counter par dikhayein.</li>
-</ol>
-<h2>Important Dates</h2>
-<p>Yojana saal bhar chalti hai — card kabhi bhi banwaya ja sakta hai. Kisi antim tithi ke naam par paisa maangne walon se savdhaan rahein.</p>
-<p><a class="official-btn" href="https://pmjay.gov.in" target="_blank" rel="noopener">Official Website: pmjay.gov.in →</a></p>
-<h2>Aksar Poochhe Jaane Wale Sawaal (FAQ)</h2>
-<p class="faq-q">Sawaal: Card banwane ki fees kitni hai?</p>
-<p>Jawaab: Card muft banta hai. Koi zyada paisa maange to shikayat karein.</p>
-<p class="faq-q">Sawaal: Ilaaj kin aspatalon mein hoga?</p>
-<p>Jawaab: Yojana se jude (empanelled) sarkari aur niji aspatalon mein — suchi official website par hai.</p>
-<p class="faq-q">Sawaal: Mera naam suchi mein nahi hai, kya karoon?</p>
-<p>Jawaab: Rajya ki apni swasthya yojanaon mein bhi aap patra ho sakte hain — CSC ya jila aspatal se jaankari lein.</p>
-
-      <div class="warn-box">⚠️ <b>Scam se savdhaan:</b> Koi bhi sarkari yojana ya bharti ke naam par paise maange to turant samajh jayein ki woh dhokha hai. Aavedan hamesha sirf official website se karein, kisi dalal ko paisa na dein.</div>
-    
+<table class="detail-table"><tr><td><b>Ayushman Bharat – Pradhan Mantri Jan Arogya Yojana (PM-JAY)</b> ke tahat patra parivaron ko har saal <b>₹5 lakh tak ka muft ilaaj</b> sarkari aur suchibaddh niji aspatalon mein milta hai. Iske liye <b>Ayushman Card</b> banta hai.</td></tr></table>
+<div class="two-col">
+<div class="two-col-cell"><h2 class="detail-head">Important Dates</h2>
+<table class="detail-table"><tr><td>Yojana saal bhar chalti hai — card kabhi bhi banwaya ja sakta hai. Kisi antim tithi ke naam par paisa maangne walon se savdhaan rahein.</td></tr></table></div>
+<div class="two-col-cell"><h2 class="detail-head">Aavedan Shulk</h2>
+<table class="detail-table"><tr><td>Sarkari yojana ke aavedan ke naam par kisi dalal ko paisa na dein — aavedan sirf official portal se karein.</td></tr></table></div>
+</div>
+<h2 class="detail-band">Patrata (Eligibility)</h2>
+<table class="detail-table"><tr><th>Vivaran</th></tr><tr><td>Samajik-aarthik janganna (SECC) suchi mein shamil kamzor parivar.</td></tr><tr><td>Ration card / parivar pehchan se patraata jaanchi ja sakti hai.</td></tr><tr><td>Apna naam official website ya najdeeki CSC / aspatal ke Ayushman mitra se jaanchein.</td></tr></table>
+<h2 class="detail-head">Laabh Details (Kitna Milega?)</h2>
+<table class="detail-table"><tr><th>Vivaran</th></tr><tr><td>Prati parivar prati varsh <b>₹5,00,000 tak</b> ka cashless ilaaj.</td></tr><tr><td>70 saal se adhik umar ke sabhi varishth nagrikon ke liye bhi ₹5 lakh ka cover ghoshit hai — apni patraata official website par jaanchein.</td></tr><tr><td>Ilaaj mein bharti, operation, dawaai aur jaanch shamil hoti hai (yojana ke niyamon ke anusaar).</td></tr></table>
+<h2 class="detail-head">Zaroori Documents</h2>
+<table class="detail-table"><tr><th>Vivaran</th></tr><tr><td>Aadhaar Card</td></tr><tr><td>Ration Card / Parivar ID (jo uplabdh ho)</td></tr><tr><td>Mobile number</td></tr></table>
+<h2 class="detail-head">Card Kaise Banwayein? (Step by Step)</h2>
+<table class="detail-table"><tr><th>Vivaran</th></tr><tr><td>Official website <b>pmjay.gov.in</b> ya Ayushman app par patraata jaanchein.</td></tr><tr><td>Najdeeki <b>CSC kendra</b> ya suchibaddh aspatal mein Aadhaar lekar jayein.</td></tr><tr><td>e-KYC ke baad card ban jata hai — print wahin se mil sakta hai.</td></tr><tr><td>Ilaaj ke samay card aspatal ke Ayushman counter par dikhayein.</td></tr></table>
+<h2 class="detail-head">Some Useful Important Links</h2>
+<table class="detail-table links-table"><tr><td>Apply Online / Aavedan Karein</td><td><a href="https://pmjay.gov.in" target="_blank" rel="noopener">Click Here</a></td></tr><tr><td>Official Website</td><td><a href="https://pmjay.gov.in" target="_blank" rel="noopener">Click Here</a></td></tr><tr><td>Sarkari Nama Facebook Page</td><td><a href="https://www.facebook.com/SarkariNamaOfficial/" target="_blank" rel="noopener">Click Here</a></td></tr></table>
+<h2 class="detail-head">Aksar Poochhe Jaane Wale Sawaal (FAQ)</h2>
+<table class="detail-table"><tr><td>Sawaal: Card banwane ki fees kitni hai?</td></tr></table>
+<table class="detail-table"><tr><td>Jawaab: Card muft banta hai. Koi zyada paisa maange to shikayat karein.</td></tr></table>
+<table class="detail-table"><tr><td>Sawaal: Ilaaj kin aspatalon mein hoga?</td></tr></table>
+<table class="detail-table"><tr><td>Jawaab: Yojana se jude (empanelled) sarkari aur niji aspatalon mein — suchi official website par hai.</td></tr></table>
+<table class="detail-table"><tr><td>Sawaal: Mera naam suchi mein nahi hai, kya karoon?</td></tr></table>
+<table class="detail-table"><tr><td>Jawaab: Rajya ki apni swasthya yojanaon mein bhi aap patra ho sakte hain — CSC ya jila aspatal se jaankari lein.</td></tr></table>
+<div class="warn-box">⚠️ <b>Scam se savdhaan:</b> Koi bhi sarkari yojana ya bharti ke naam par paise maange to turant samajh jayein ki woh dhokha hai. Aavedan hamesha sirf official website se karein, kisi dalal ko paisa na dein.</div>
   </div>
   <h2 class="section-head" style="border-radius:10px 10px 0 0">Aur Jaankari</h2>
   <div class="update-list"><a class="update-row" href="#cm-kamal-yojana"><span class="u-title">CM Kamal Yojana 2026 — ₹20,000 की सहायता, आवेदन शुरू</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#pm-kisan-samman-nidhi"><span class="u-title">PM Kisan Samman Nidhi — अगली किस्त की तारीख और स्टेटस</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#ssc-gd-constable"><span class="u-title">SSC GD Constable भर्ती — आवेदन, योग्यता और परीक्षा तिथि</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#rrb-ntpc"><span class="u-title">RRB NTPC भर्ती — पद, योग्यता और अंतिम तिथि</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#ladli-behna-yojana"><span class="u-title">Ladli Behna Yojana — हर महीने ₹1,250, पात्रता देखें</span><span class="row-open">Kholo &#8599;</span></a></div>
@@ -426,11 +429,18 @@ footer.site a{color:#cbd5e1;display:block;padding:3px 0}
 <section class="post-view" id="post-ssc-gd-constable" hidden>
 <div class="post-wrap">
   <a class="back-home" href="#home">&#8592; Wapas Home</a>
-  <table class="info-table">
+  <h1 class="post-big-title">SSC GD Constable भर्ती — आवेदन, योग्यता और परीक्षा तिथि</h1>
+  <table class="info-table detail-table">
     <tr><td class="info-label">Name of Post :</td><td class="post-title-cell">SSC GD Constable भर्ती — आवेदन, योग्यता और परीक्षा तिथि</td></tr>
     <tr><td class="info-label">Post Date / Update :</td><td>15 December 2026</td></tr>
     <tr><td class="info-label">Category :</td><td>Latest Jobs</td></tr>
+    <tr><td class="info-label">Short Information :</td><td>SSC GD Constable bharti Staff Selection Commission (SSC) dwara nikali jaati hai. Isse BSF, CISF, CRPF, SSB, ITBP, Assam Rifles aur SSF jaise kendriya balon mein Constable (GD) ke pad bhare jaate hain.</td></tr>
   </table>
+  <div class="post-join">
+    <a style="background:#1877f2" href="https://www.facebook.com/SarkariNamaOfficial/" target="_blank" rel="noopener">Facebook Join</a>
+    <a style="background:#c62828" href="https://www.youtube.com/@SarkariNama" target="_blank" rel="noopener">YouTube Join</a>
+    <a style="background:linear-gradient(45deg,#f09433,#e6683c,#dc2743,#cc2366,#bc1888)" href="https://www.instagram.com/sarkarinama/" target="_blank" rel="noopener">Instagram Join</a>
+  </div>
   <div class="short-box">
     <div class="short-org">Sarkari Nama</div>
     <div class="short-title">SSC GD Constable भर्ती — आवेदन, योग्यता और परीक्षा तिथि</div>
@@ -438,51 +448,33 @@ footer.site a{color:#cbd5e1;display:block;padding:3px 0}
     <div class="short-site">SARKARINAMA.GITHUB.IO</div>
   </div>
   <div class="post-body">
-<p><b>SSC GD Constable</b> bharti Staff Selection Commission (SSC) dwara nikali jaati hai. Isse BSF, CISF, CRPF, SSB, ITBP, Assam Rifles aur SSF jaise kendriya balon mein Constable (GD) ke pad bhare jaate hain.</p>
-<h2>Pad aur Vetan</h2>
-<ul>
-<li>Padon ki sankhya har bharti ke <b>official notification</b> mein di jaati hai.</li>
-<li>Vetan Level-3 pay scale ke anusaar milta hai, saath mein bhatte alag se.</li>
-</ul>
-<h2>Yogyata (Eligibility)</h2>
-<ul>
-<li><b>Shiksha:</b> Kisi manyata-praapt board se <b>10vi (Matric)</b> pass.</li>
-<li><b>Umar:</b> Aam taur par 18–23 saal (aarakshit vargon ko niyamanusaar chhoot).</li>
-<li><b>Sharirik mapdand:</b> Kad, chhati aur daud ke mapdand notification mein diye jaate hain.</li>
-</ul>
-<h2>Chayan Prakriya</h2>
-<ol>
-<li>Computer Based Exam (CBT) — 80 prashn, 160 ank (aam pattern)</li>
-<li>Sharirik Dakshata Pariksha (PET) — daud</li>
-<li>Sharirik Mapdand Pariksha (PST) — kad/chhati/vajan</li>
-<li>Medical pariksha aur document verification</li>
-</ol>
-<h2>Zaroori Documents</h2>
-<ul>
-<li>10vi ki marksheet aur certificate</li>
-<li>Aadhaar Card, photo, hastakshar</li>
-<li>Jaati / aarakshan praman patra (yadi laagu ho)</li>
-</ul>
-<h2>Kaise Apply Karein? (Step by Step)</h2>
-<ol>
-<li>Official website <b>ssc.gov.in</b> par jayein.</li>
-<li>One-Time Registration (OTR) karein.</li>
-<li>GD Constable bharti ka form bharein, photo-hastakshar upload karein.</li>
-<li>Fees online jama karke form submit karein aur print nikaal lein.</li>
-</ol>
-<h2>Important Dates</h2>
-<p>Aavedan ki antim tithi, pariksha tithi aur admit card ki jaankari sirf official notification se lein — yahan tithi ka anumaan nahi diya ja raha hai, kyunki galat tithi se aapka nuksan ho sakta hai.</p>
-<p><a class="official-btn" href="https://ssc.gov.in" target="_blank" rel="noopener">Official Website: ssc.gov.in →</a></p>
-<h2>Aksar Poochhe Jaane Wale Sawaal (FAQ)</h2>
-<p class="faq-q">Sawaal: Kya 12vi pass bhi aavedan kar sakta hai?</p>
-<p>Jawaab: Haan, nyuntam yogyata 10vi hai, usse upar padhe log bhi aavedan kar sakte hain.</p>
-<p class="faq-q">Sawaal: Form ki fees kitni hoti hai?</p>
-<p>Jawaab: Aam taur par ₹100 hoti hai; mahilaon aur aarakshit vargon ke liye chhoot hoti hai — notification dekhein.</p>
-<p class="faq-q">Sawaal: Admit card kahan milega?</p>
-<p>Jawaab: SSC ki official website se, pariksha se kuch din pehle download hota hai.</p>
-
-      <div class="warn-box">⚠️ <b>Scam se savdhaan:</b> Koi bhi sarkari yojana ya bharti ke naam par paise maange to turant samajh jayein ki woh dhokha hai. Aavedan hamesha sirf official website se karein, kisi dalal ko paisa na dein.</div>
-    
+<table class="detail-table"><tr><td><b>SSC GD Constable</b> bharti Staff Selection Commission (SSC) dwara nikali jaati hai. Isse BSF, CISF, CRPF, SSB, ITBP, Assam Rifles aur SSF jaise kendriya balon mein Constable (GD) ke pad bhare jaate hain.</td></tr></table>
+<div class="two-col">
+<div class="two-col-cell"><h2 class="detail-head">Important Dates</h2>
+<table class="detail-table"><tr><td>Aavedan ki antim tithi, pariksha tithi aur admit card ki jaankari sirf official notification se lein — yahan tithi ka anumaan nahi diya ja raha hai, kyunki galat tithi se aapka nuksan ho sakta hai.</td></tr></table></div>
+<div class="two-col-cell"><h2 class="detail-head">Application Fee</h2>
+<table class="detail-table"><tr><td>Fees ki pakki jaankari official notification mein dekhein.</td></tr><tr><td>Online fees jama karke raseed / print zaroor rakhein.</td></tr></table></div>
+</div>
+<h2 class="detail-band">Age Limit / Yogyata (Eligibility)</h2>
+<table class="detail-table"><tr><th>Vivaran</th></tr><tr><td><b>Shiksha:</b> Kisi manyata-praapt board se <b>10vi (Matric)</b> pass.</td></tr><tr><td><b>Umar:</b> Aam taur par 18–23 saal (aarakshit vargon ko niyamanusaar chhoot).</td></tr><tr><td><b>Sharirik mapdand:</b> Kad, chhati aur daud ke mapdand notification mein diye jaate hain.</td></tr></table>
+<h2 class="detail-head">Vacancy Details (Pad aur Vetan)</h2>
+<table class="detail-table"><tr><th>Vivaran</th></tr><tr><td>Padon ki sankhya har bharti ke <b>official notification</b> mein di jaati hai.</td></tr><tr><td>Vetan Level-3 pay scale ke anusaar milta hai, saath mein bhatte alag se.</td></tr></table>
+<h2 class="detail-head">Chayan Prakriya</h2>
+<table class="detail-table"><tr><th>Vivaran</th></tr><tr><td>Computer Based Exam (CBT) — 80 prashn, 160 ank (aam pattern)</td></tr><tr><td>Sharirik Dakshata Pariksha (PET) — daud</td></tr><tr><td>Sharirik Mapdand Pariksha (PST) — kad/chhati/vajan</td></tr><tr><td>Medical pariksha aur document verification</td></tr></table>
+<h2 class="detail-head">Zaroori Documents</h2>
+<table class="detail-table"><tr><th>Vivaran</th></tr><tr><td>10vi ki marksheet aur certificate</td></tr><tr><td>Aadhaar Card, photo, hastakshar</td></tr><tr><td>Jaati / aarakshan praman patra (yadi laagu ho)</td></tr></table>
+<h2 class="detail-head">Kaise Apply Karein? (Step by Step)</h2>
+<table class="detail-table"><tr><th>Vivaran</th></tr><tr><td>Official website <b>ssc.gov.in</b> par jayein.</td></tr><tr><td>One-Time Registration (OTR) karein.</td></tr><tr><td>GD Constable bharti ka form bharein, photo-hastakshar upload karein.</td></tr><tr><td>Fees online jama karke form submit karein aur print nikaal lein.</td></tr></table>
+<h2 class="detail-head">Some Useful Important Links</h2>
+<table class="detail-table links-table"><tr><td>Apply Online</td><td><a href="https://ssc.gov.in" target="_blank" rel="noopener">Click Here</a></td></tr><tr><td>Download Notification</td><td><a href="https://ssc.gov.in" target="_blank" rel="noopener">Click Here</a></td></tr><tr><td>Official Website</td><td><a href="https://ssc.gov.in" target="_blank" rel="noopener">Click Here</a></td></tr><tr><td>Sarkari Nama Facebook Page</td><td><a href="https://www.facebook.com/SarkariNamaOfficial/" target="_blank" rel="noopener">Click Here</a></td></tr></table>
+<h2 class="detail-head">Aksar Poochhe Jaane Wale Sawaal (FAQ)</h2>
+<table class="detail-table"><tr><td>Sawaal: Kya 12vi pass bhi aavedan kar sakta hai?</td></tr></table>
+<table class="detail-table"><tr><td>Jawaab: Haan, nyuntam yogyata 10vi hai, usse upar padhe log bhi aavedan kar sakte hain.</td></tr></table>
+<table class="detail-table"><tr><td>Sawaal: Form ki fees kitni hoti hai?</td></tr></table>
+<table class="detail-table"><tr><td>Jawaab: Aam taur par ₹100 hoti hai; mahilaon aur aarakshit vargon ke liye chhoot hoti hai — notification dekhein.</td></tr></table>
+<table class="detail-table"><tr><td>Sawaal: Admit card kahan milega?</td></tr></table>
+<table class="detail-table"><tr><td>Jawaab: SSC ki official website se, pariksha se kuch din pehle download hota hai.</td></tr></table>
+<div class="warn-box">⚠️ <b>Scam se savdhaan:</b> Koi bhi sarkari yojana ya bharti ke naam par paise maange to turant samajh jayein ki woh dhokha hai. Aavedan hamesha sirf official website se karein, kisi dalal ko paisa na dein.</div>
   </div>
   <h2 class="section-head" style="border-radius:10px 10px 0 0">Aur Jaankari</h2>
   <div class="update-list"><a class="update-row" href="#cm-kamal-yojana"><span class="u-title">CM Kamal Yojana 2026 — ₹20,000 की सहायता, आवेदन शुरू</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#pm-kisan-samman-nidhi"><span class="u-title">PM Kisan Samman Nidhi — अगली किस्त की तारीख और स्टेटस</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#ayushman-card"><span class="u-title">Ayushman Card — ₹5 लाख तक मुफ़्त इलाज, ऐसे बनवाएँ</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#rrb-ntpc"><span class="u-title">RRB NTPC भर्ती — पद, योग्यता और अंतिम तिथि</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#ladli-behna-yojana"><span class="u-title">Ladli Behna Yojana — हर महीने ₹1,250, पात्रता देखें</span><span class="row-open">Kholo &#8599;</span></a></div>
@@ -492,11 +484,18 @@ footer.site a{color:#cbd5e1;display:block;padding:3px 0}
 <section class="post-view" id="post-rrb-ntpc" hidden>
 <div class="post-wrap">
   <a class="back-home" href="#home">&#8592; Wapas Home</a>
-  <table class="info-table">
+  <h1 class="post-big-title">RRB NTPC भर्ती — पद, योग्यता और अंतिम तिथि</h1>
+  <table class="info-table detail-table">
     <tr><td class="info-label">Name of Post :</td><td class="post-title-cell">RRB NTPC भर्ती — पद, योग्यता और अंतिम तिथि</td></tr>
     <tr><td class="info-label">Post Date / Update :</td><td>15 December 2026</td></tr>
     <tr><td class="info-label">Category :</td><td>Latest Jobs</td></tr>
+    <tr><td class="info-label">Short Information :</td><td>RRB NTPC (Non-Technical Popular Categories) bharti Railway Recruitment Board dwara nikali jaati hai. Ismein Station Master, Goods Train Manager, Senior Clerk, Ticket Supervisor jaise pad hote hain.</td></tr>
   </table>
+  <div class="post-join">
+    <a style="background:#1877f2" href="https://www.facebook.com/SarkariNamaOfficial/" target="_blank" rel="noopener">Facebook Join</a>
+    <a style="background:#c62828" href="https://www.youtube.com/@SarkariNama" target="_blank" rel="noopener">YouTube Join</a>
+    <a style="background:linear-gradient(45deg,#f09433,#e6683c,#dc2743,#cc2366,#bc1888)" href="https://www.instagram.com/sarkarinama/" target="_blank" rel="noopener">Instagram Join</a>
+  </div>
   <div class="short-box">
     <div class="short-org">Sarkari Nama</div>
     <div class="short-title">RRB NTPC भर्ती — पद, योग्यता और अंतिम तिथि</div>
@@ -504,51 +503,33 @@ footer.site a{color:#cbd5e1;display:block;padding:3px 0}
     <div class="short-site">SARKARINAMA.GITHUB.IO</div>
   </div>
   <div class="post-body">
-<p><b>RRB NTPC</b> (Non-Technical Popular Categories) bharti Railway Recruitment Board dwara nikali jaati hai. Ismein Station Master, Goods Train Manager, Senior Clerk, Ticket Supervisor jaise pad hote hain.</p>
-<h2>Pad aur Vetan</h2>
-<ul>
-<li>Padon ki sankhya aur vibhajan har bharti ke <b>official notification (CEN)</b> mein diya jaata hai.</li>
-<li>Vetan pad ke anusaar Level-2 se Level-6 tak hota hai.</li>
-</ul>
-<h2>Yogyata (Eligibility)</h2>
-<ul>
-<li><b>Undergraduate pad:</b> 12vi pass.</li>
-<li><b>Graduate pad:</b> Kisi manyata-praapt vishvavidyalaya se graduation.</li>
-<li><b>Umar:</b> Pad ke anusaar aam taur par 18–33 saal (aarakshan chhoot niyamanusaar).</li>
-</ul>
-<h2>Chayan Prakriya</h2>
-<ol>
-<li>CBT-1 (Computer Based Test, pehla charan)</li>
-<li>CBT-2 (dusra charan)</li>
-<li>Pad ke anusaar typing test / aptitude test</li>
-<li>Document verification aur medical</li>
-</ol>
-<h2>Zaroori Documents</h2>
-<ul>
-<li>12vi / graduation ki marksheet</li>
-<li>Aadhaar Card, photo, hastakshar</li>
-<li>Jaati / aarakshan praman patra (yadi laagu ho)</li>
-</ul>
-<h2>Kaise Apply Karein? (Step by Step)</h2>
-<ol>
-<li>Apne kshetra ke RRB ki official website par jayein (link indianrailways.gov.in se milte hain).</li>
-<li>NTPC bharti ke online aavedan link par registration karein.</li>
-<li>Form bharkar photo-hastakshar upload karein.</li>
-<li>Fees jama karke submit karein aur print surakshit rakhein.</li>
-</ol>
-<h2>Important Dates</h2>
-<p>Antim tithi aur pariksha tithi sirf official notification se lein. Yahan anumaanit tithi nahi di ja rahi hai taaki aap galat jaankari par bharosa na karein.</p>
-<p><a class="official-btn" href="https://indianrailways.gov.in" target="_blank" rel="noopener">Official Website: indianrailways.gov.in →</a></p>
-<h2>Aksar Poochhe Jaane Wale Sawaal (FAQ)</h2>
-<p class="faq-q">Sawaal: Kya 12vi pass NTPC mein aavedan kar sakta hai?</p>
-<p>Jawaab: Haan, undergraduate padon ke liye 12vi pass aavedan kar sakta hai.</p>
-<p class="faq-q">Sawaal: Ek se zyada RRB mein aavedan kar sakte hain?</p>
-<p>Jawaab: Nahi, aam taur par sirf ek RRB chunna hota hai — notification ke niyam padhein.</p>
-<p class="faq-q">Sawaal: Fees wapas milti hai kya?</p>
-<p>Jawaab: Pariksha mein baithne par fees ka ek hissa niyamanusaar wapas hota hai — vivaran notification mein hota hai.</p>
-
-      <div class="warn-box">⚠️ <b>Scam se savdhaan:</b> Koi bhi sarkari yojana ya bharti ke naam par paise maange to turant samajh jayein ki woh dhokha hai. Aavedan hamesha sirf official website se karein, kisi dalal ko paisa na dein.</div>
-    
+<table class="detail-table"><tr><td><b>RRB NTPC</b> (Non-Technical Popular Categories) bharti Railway Recruitment Board dwara nikali jaati hai. Ismein Station Master, Goods Train Manager, Senior Clerk, Ticket Supervisor jaise pad hote hain.</td></tr></table>
+<div class="two-col">
+<div class="two-col-cell"><h2 class="detail-head">Important Dates</h2>
+<table class="detail-table"><tr><td>Antim tithi aur pariksha tithi sirf official notification se lein. Yahan anumaanit tithi nahi di ja rahi hai taaki aap galat jaankari par bharosa na karein.</td></tr></table></div>
+<div class="two-col-cell"><h2 class="detail-head">Application Fee</h2>
+<table class="detail-table"><tr><td>Fees ki pakki jaankari official notification mein dekhein.</td></tr><tr><td>Online fees jama karke raseed / print zaroor rakhein.</td></tr></table></div>
+</div>
+<h2 class="detail-band">Age Limit / Yogyata (Eligibility)</h2>
+<table class="detail-table"><tr><th>Vivaran</th></tr><tr><td><b>Undergraduate pad:</b> 12vi pass.</td></tr><tr><td><b>Graduate pad:</b> Kisi manyata-praapt vishvavidyalaya se graduation.</td></tr><tr><td><b>Umar:</b> Pad ke anusaar aam taur par 18–33 saal (aarakshan chhoot niyamanusaar).</td></tr></table>
+<h2 class="detail-head">Vacancy Details (Pad aur Vetan)</h2>
+<table class="detail-table"><tr><th>Vivaran</th></tr><tr><td>Padon ki sankhya aur vibhajan har bharti ke <b>official notification (CEN)</b> mein diya jaata hai.</td></tr><tr><td>Vetan pad ke anusaar Level-2 se Level-6 tak hota hai.</td></tr></table>
+<h2 class="detail-head">Chayan Prakriya</h2>
+<table class="detail-table"><tr><th>Vivaran</th></tr><tr><td>CBT-1 (Computer Based Test, pehla charan)</td></tr><tr><td>CBT-2 (dusra charan)</td></tr><tr><td>Pad ke anusaar typing test / aptitude test</td></tr><tr><td>Document verification aur medical</td></tr></table>
+<h2 class="detail-head">Zaroori Documents</h2>
+<table class="detail-table"><tr><th>Vivaran</th></tr><tr><td>12vi / graduation ki marksheet</td></tr><tr><td>Aadhaar Card, photo, hastakshar</td></tr><tr><td>Jaati / aarakshan praman patra (yadi laagu ho)</td></tr></table>
+<h2 class="detail-head">Kaise Apply Karein? (Step by Step)</h2>
+<table class="detail-table"><tr><th>Vivaran</th></tr><tr><td>Apne kshetra ke RRB ki official website par jayein (link indianrailways.gov.in se milte hain).</td></tr><tr><td>NTPC bharti ke online aavedan link par registration karein.</td></tr><tr><td>Form bharkar photo-hastakshar upload karein.</td></tr><tr><td>Fees jama karke submit karein aur print surakshit rakhein.</td></tr></table>
+<h2 class="detail-head">Some Useful Important Links</h2>
+<table class="detail-table links-table"><tr><td>Apply Online</td><td><a href="https://indianrailways.gov.in" target="_blank" rel="noopener">Click Here</a></td></tr><tr><td>Download Notification</td><td><a href="https://indianrailways.gov.in" target="_blank" rel="noopener">Click Here</a></td></tr><tr><td>Official Website</td><td><a href="https://indianrailways.gov.in" target="_blank" rel="noopener">Click Here</a></td></tr><tr><td>Sarkari Nama Facebook Page</td><td><a href="https://www.facebook.com/SarkariNamaOfficial/" target="_blank" rel="noopener">Click Here</a></td></tr></table>
+<h2 class="detail-head">Aksar Poochhe Jaane Wale Sawaal (FAQ)</h2>
+<table class="detail-table"><tr><td>Sawaal: Kya 12vi pass NTPC mein aavedan kar sakta hai?</td></tr></table>
+<table class="detail-table"><tr><td>Jawaab: Haan, undergraduate padon ke liye 12vi pass aavedan kar sakta hai.</td></tr></table>
+<table class="detail-table"><tr><td>Sawaal: Ek se zyada RRB mein aavedan kar sakte hain?</td></tr></table>
+<table class="detail-table"><tr><td>Jawaab: Nahi, aam taur par sirf ek RRB chunna hota hai — notification ke niyam padhein.</td></tr></table>
+<table class="detail-table"><tr><td>Sawaal: Fees wapas milti hai kya?</td></tr></table>
+<table class="detail-table"><tr><td>Jawaab: Pariksha mein baithne par fees ka ek hissa niyamanusaar wapas hota hai — vivaran notification mein hota hai.</td></tr></table>
+<div class="warn-box">⚠️ <b>Scam se savdhaan:</b> Koi bhi sarkari yojana ya bharti ke naam par paise maange to turant samajh jayein ki woh dhokha hai. Aavedan hamesha sirf official website se karein, kisi dalal ko paisa na dein.</div>
   </div>
   <h2 class="section-head" style="border-radius:10px 10px 0 0">Aur Jaankari</h2>
   <div class="update-list"><a class="update-row" href="#cm-kamal-yojana"><span class="u-title">CM Kamal Yojana 2026 — ₹20,000 की सहायता, आवेदन शुरू</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#pm-kisan-samman-nidhi"><span class="u-title">PM Kisan Samman Nidhi — अगली किस्त की तारीख और स्टेटस</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#ayushman-card"><span class="u-title">Ayushman Card — ₹5 लाख तक मुफ़्त इलाज, ऐसे बनवाएँ</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#ssc-gd-constable"><span class="u-title">SSC GD Constable भर्ती — आवेदन, योग्यता और परीक्षा तिथि</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#ladli-behna-yojana"><span class="u-title">Ladli Behna Yojana — हर महीने ₹1,250, पात्रता देखें</span><span class="row-open">Kholo &#8599;</span></a></div>
@@ -558,11 +539,18 @@ footer.site a{color:#cbd5e1;display:block;padding:3px 0}
 <section class="post-view" id="post-ladli-behna-yojana" hidden>
 <div class="post-wrap">
   <a class="back-home" href="#home">&#8592; Wapas Home</a>
-  <table class="info-table">
+  <h1 class="post-big-title">Ladli Behna Yojana — हर महीने ₹1,250, पात्रता देखें</h1>
+  <table class="info-table detail-table">
     <tr><td class="info-label">Name of Post :</td><td class="post-title-cell">Ladli Behna Yojana — हर महीने ₹1,250, पात्रता देखें</td></tr>
     <tr><td class="info-label">Post Date / Update :</td><td>15 December 2026</td></tr>
     <tr><td class="info-label">Category :</td><td>Sarkari Yojana</td></tr>
+    <tr><td class="info-label">Short Information :</td><td>Mukhyamantri Ladli Behna Yojana Madhya Pradesh sarkar ki yojana hai, jismein patra mahilaon ko har mahine ₹1,250 ki sahayata seedhe bank khate mein di jaati hai.</td></tr>
   </table>
+  <div class="post-join">
+    <a style="background:#1877f2" href="https://www.facebook.com/SarkariNamaOfficial/" target="_blank" rel="noopener">Facebook Join</a>
+    <a style="background:#c62828" href="https://www.youtube.com/@SarkariNama" target="_blank" rel="noopener">YouTube Join</a>
+    <a style="background:linear-gradient(45deg,#f09433,#e6683c,#dc2743,#cc2366,#bc1888)" href="https://www.instagram.com/sarkarinama/" target="_blank" rel="noopener">Instagram Join</a>
+  </div>
   <div class="short-box">
     <div class="short-org">Sarkari Nama</div>
     <div class="short-title">Ladli Behna Yojana — हर महीने ₹1,250, पात्रता देखें</div>
@@ -570,45 +558,31 @@ footer.site a{color:#cbd5e1;display:block;padding:3px 0}
     <div class="short-site">SARKARINAMA.GITHUB.IO</div>
   </div>
   <div class="post-body">
-<p><b>Mukhyamantri Ladli Behna Yojana</b> Madhya Pradesh sarkar ki yojana hai, jismein patra mahilaon ko har mahine <b>₹1,250</b> ki sahayata seedhe bank khate mein di jaati hai.</p>
-<h2>Kitna Milega?</h2>
-<ul>
-<li>Har mahine <b>₹1,250</b> (saal ke ₹15,000).</li>
-<li>Rashi mahila ke apne bank khate mein DBT se aati hai.</li>
-</ul>
-<h2>Kis Ko Milega? (Patrata)</h2>
-<ul>
-<li>Madhya Pradesh ki niwasi mahila.</li>
-<li>Umar aam taur par <b>21 se 60 saal</b> ke beech.</li>
-<li>Parivar ki aay aur anya shartein yojana ke niyamon ke anusaar — jaise parivar mein aaykar data ya sarkari karmchari na ho.</li>
-</ul>
-<h2>Zaroori Documents</h2>
-<ul>
-<li>Aadhaar Card</li>
-<li>Samagra ID (parivar / sadasya)</li>
-<li>Bank khata — Aadhaar se juda aur DBT chalu hona chahiye</li>
-<li>Mobile number</li>
-</ul>
-<h2>Kaise Apply Karein? (Step by Step)</h2>
-<ol>
-<li>Najdeeki <b>Gram Panchayat / Nagar Nikay / aanganwadi kendra</b> par sampark karein.</li>
-<li>Form bharkar documents ki prati jama karein.</li>
-<li>Suchi mein naam aane par rashi khate mein aana shuru hoti hai.</li>
-<li>Status official portal <b>cmladlibahna.mp.gov.in</b> par dekha ja sakta hai.</li>
-</ol>
-<h2>Important Dates</h2>
-<p>Kist har mahine sarkar ke karyakram ke anusaar khate mein aati hai. Naye aavedan ke charan ki ghoshna rajya sarkar karti hai — sahi jaankari official portal se lein.</p>
-<p><a class="official-btn" href="https://cmladlibahna.mp.gov.in" target="_blank" rel="noopener">Official Website: cmladlibahna.mp.gov.in →</a></p>
-<h2>Aksar Poochhe Jaane Wale Sawaal (FAQ)</h2>
-<p class="faq-q">Sawaal: Kya dusre rajya ki mahila aavedan kar sakti hai?</p>
-<p>Jawaab: Nahi, yah Madhya Pradesh ki niwasi mahilaon ke liye hai.</p>
-<p class="faq-q">Sawaal: Kist ruk gayi hai, kya karoon?</p>
-<p>Jawaab: Bank khate ka DBT aur Aadhaar link check karwayein, phir sthaniya karyalaya mein sampark karein.</p>
-<p class="faq-q">Sawaal: Aavedan ke liye paisa lagta hai?</p>
-<p>Jawaab: Nahi. Koi paisa maange to woh dhokha hai — shikayat karein.</p>
-
-      <div class="warn-box">⚠️ <b>Scam se savdhaan:</b> Koi bhi sarkari yojana ya bharti ke naam par paise maange to turant samajh jayein ki woh dhokha hai. Aavedan hamesha sirf official website se karein, kisi dalal ko paisa na dein.</div>
-    
+<table class="detail-table"><tr><td><b>Mukhyamantri Ladli Behna Yojana</b> Madhya Pradesh sarkar ki yojana hai, jismein patra mahilaon ko har mahine <b>₹1,250</b> ki sahayata seedhe bank khate mein di jaati hai.</td></tr></table>
+<div class="two-col">
+<div class="two-col-cell"><h2 class="detail-head">Important Dates</h2>
+<table class="detail-table"><tr><td>Kist har mahine sarkar ke karyakram ke anusaar khate mein aati hai. Naye aavedan ke charan ki ghoshna rajya sarkar karti hai — sahi jaankari official portal se lein.</td></tr></table></div>
+<div class="two-col-cell"><h2 class="detail-head">Aavedan Shulk</h2>
+<table class="detail-table"><tr><td>Sarkari yojana ke aavedan ke naam par kisi dalal ko paisa na dein — aavedan sirf official portal se karein.</td></tr></table></div>
+</div>
+<h2 class="detail-band">Patrata (Eligibility)</h2>
+<table class="detail-table"><tr><th>Vivaran</th></tr><tr><td>Madhya Pradesh ki niwasi mahila.</td></tr><tr><td>Umar aam taur par <b>21 se 60 saal</b> ke beech.</td></tr><tr><td>Parivar ki aay aur anya shartein yojana ke niyamon ke anusaar — jaise parivar mein aaykar data ya sarkari karmchari na ho.</td></tr></table>
+<h2 class="detail-head">Laabh Details (Kitna Milega?)</h2>
+<table class="detail-table"><tr><th>Vivaran</th></tr><tr><td>Har mahine <b>₹1,250</b> (saal ke ₹15,000).</td></tr><tr><td>Rashi mahila ke apne bank khate mein DBT se aati hai.</td></tr></table>
+<h2 class="detail-head">Zaroori Documents</h2>
+<table class="detail-table"><tr><th>Vivaran</th></tr><tr><td>Aadhaar Card</td></tr><tr><td>Samagra ID (parivar / sadasya)</td></tr><tr><td>Bank khata — Aadhaar se juda aur DBT chalu hona chahiye</td></tr><tr><td>Mobile number</td></tr></table>
+<h2 class="detail-head">Kaise Apply Karein? (Step by Step)</h2>
+<table class="detail-table"><tr><th>Vivaran</th></tr><tr><td>Najdeeki <b>Gram Panchayat / Nagar Nikay / aanganwadi kendra</b> par sampark karein.</td></tr><tr><td>Form bharkar documents ki prati jama karein.</td></tr><tr><td>Suchi mein naam aane par rashi khate mein aana shuru hoti hai.</td></tr><tr><td>Status official portal <b>cmladlibahna.mp.gov.in</b> par dekha ja sakta hai.</td></tr></table>
+<h2 class="detail-head">Some Useful Important Links</h2>
+<table class="detail-table links-table"><tr><td>Apply Online / Aavedan Karein</td><td><a href="https://cmladlibahna.mp.gov.in" target="_blank" rel="noopener">Click Here</a></td></tr><tr><td>Official Website</td><td><a href="https://cmladlibahna.mp.gov.in" target="_blank" rel="noopener">Click Here</a></td></tr><tr><td>Sarkari Nama Facebook Page</td><td><a href="https://www.facebook.com/SarkariNamaOfficial/" target="_blank" rel="noopener">Click Here</a></td></tr></table>
+<h2 class="detail-head">Aksar Poochhe Jaane Wale Sawaal (FAQ)</h2>
+<table class="detail-table"><tr><td>Sawaal: Kya dusre rajya ki mahila aavedan kar sakti hai?</td></tr></table>
+<table class="detail-table"><tr><td>Jawaab: Nahi, yah Madhya Pradesh ki niwasi mahilaon ke liye hai.</td></tr></table>
+<table class="detail-table"><tr><td>Sawaal: Kist ruk gayi hai, kya karoon?</td></tr></table>
+<table class="detail-table"><tr><td>Jawaab: Bank khate ka DBT aur Aadhaar link check karwayein, phir sthaniya karyalaya mein sampark karein.</td></tr></table>
+<table class="detail-table"><tr><td>Sawaal: Aavedan ke liye paisa lagta hai?</td></tr></table>
+<table class="detail-table"><tr><td>Jawaab: Nahi. Koi paisa maange to woh dhokha hai — shikayat karein.</td></tr></table>
+<div class="warn-box">⚠️ <b>Scam se savdhaan:</b> Koi bhi sarkari yojana ya bharti ke naam par paise maange to turant samajh jayein ki woh dhokha hai. Aavedan hamesha sirf official website se karein, kisi dalal ko paisa na dein.</div>
   </div>
   <h2 class="section-head" style="border-radius:10px 10px 0 0">Aur Jaankari</h2>
   <div class="update-list"><a class="update-row" href="#cm-kamal-yojana"><span class="u-title">CM Kamal Yojana 2026 — ₹20,000 की सहायता, आवेदन शुरू</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#pm-kisan-samman-nidhi"><span class="u-title">PM Kisan Samman Nidhi — अगली किस्त की तारीख और स्टेटस</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#ayushman-card"><span class="u-title">Ayushman Card — ₹5 लाख तक मुफ़्त इलाज, ऐसे बनवाएँ</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#ssc-gd-constable"><span class="u-title">SSC GD Constable भर्ती — आवेदन, योग्यता और परीक्षा तिथि</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#rrb-ntpc"><span class="u-title">RRB NTPC भर्ती — पद, योग्यता और अंतिम तिथि</span><span class="row-open">Kholo &#8599;</span></a></div>
@@ -618,11 +592,18 @@ footer.site a{color:#cbd5e1;display:block;padding:3px 0}
 <section class="post-view" id="post-ssc-gd-admit-card" hidden>
 <div class="post-wrap">
   <a class="back-home" href="#home">&#8592; Wapas Home</a>
-  <table class="info-table">
+  <h1 class="post-big-title">SSC GD Admit Card — डाउनलोड लिंक और जानकारी</h1>
+  <table class="info-table detail-table">
     <tr><td class="info-label">Name of Post :</td><td class="post-title-cell">SSC GD Admit Card — डाउनलोड लिंक और जानकारी</td></tr>
     <tr><td class="info-label">Post Date / Update :</td><td>15 December 2026</td></tr>
     <tr><td class="info-label">Category :</td><td>Admit Card</td></tr>
+    <tr><td class="info-label">Short Information :</td><td>SSC GD Constable Admit Card official website par jaari hote hi yahan update kar diya jayega. Admit card bina pariksha kendra mein pravesh nahi milega, isliye samay par download karke print nikaal lein.</td></tr>
   </table>
+  <div class="post-join">
+    <a style="background:#1877f2" href="https://www.facebook.com/SarkariNamaOfficial/" target="_blank" rel="noopener">Facebook Join</a>
+    <a style="background:#c62828" href="https://www.youtube.com/@SarkariNama" target="_blank" rel="noopener">YouTube Join</a>
+    <a style="background:linear-gradient(45deg,#f09433,#e6683c,#dc2743,#cc2366,#bc1888)" href="https://www.instagram.com/sarkarinama/" target="_blank" rel="noopener">Instagram Join</a>
+  </div>
   <div class="short-box">
     <div class="short-org">Sarkari Nama</div>
     <div class="short-title">SSC GD Admit Card — डाउनलोड लिंक और जानकारी</div>
@@ -630,33 +611,27 @@ footer.site a{color:#cbd5e1;display:block;padding:3px 0}
     <div class="short-site">SARKARINAMA.GITHUB.IO</div>
   </div>
   <div class="post-body">
-<p><b>SSC GD Constable Admit Card</b> official website par jaari hote hi yahan update kar diya jayega. Admit card bina pariksha kendra mein pravesh nahi milega, isliye samay par download karke print nikaal lein.</p>
-<h2>Admit Card Kab Aayega?</h2>
-<p>Admit card aam taur par pariksha se kuch din pehle jaari hota hai. Pakki tithi official notification / official website par hi ghoshit hoti hai — jaari hote hi is page par jaankari update ho jayegi.</p>
-<h2>Admit Card Kaise Download Karein? (Step by Step)</h2>
-<ol>
-<li>SSC ki <b>official website</b> par jayein (link neeche diya hai).</li>
-<li>Admit Card / Hall Ticket wale link par click karein.</li>
-<li>Apna <b>Registration Number</b> aur <b>Janm Tithi (Date of Birth)</b> bharein.</li>
-<li>Admit card screen par khul jayega — naam, photo, pariksha tithi aur kendra dhyaan se check karein.</li>
-<li>PDF download karke saaf print nikaal lein.</li>
-</ol>
-<h2>Pariksha Ke Din Kya Le Jayein?</h2>
-<ul>
-<li>Print kiya hua <b>Admit Card</b></li>
-<li>Ek asal <b>Photo ID</b> — Aadhaar Card / Voter ID / Driving Licence</li>
-<li>Admit card par likhe nirdeshon ke anusaar photo aadi</li>
-</ul>
-<p><a class="official-btn" href="https://ssc.gov.in" target="_blank" rel="noopener">Official Website Par Jayein →</a></p>
-<h2>Aksar Poochhe Jaane Wale Sawaal (FAQ)</h2>
-<p class="faq-q">Sawaal: Admit card mein galti ho to kya karoon?</p>
-<p>Jawaab: Turant official website par diye gaye helpline / sampark par jaankari dein. Pariksha ke din galti sudharna mushkil hota hai.</p>
-<p class="faq-q">Sawaal: Registration number bhool gaya, kya karoon?</p>
-<p>Jawaab: Official website par "Forgot Registration Number" ka option hota hai, wahan se mobile number / email se number mil jayega.</p>
-<p class="faq-q">Sawaal: Kya mobile mein admit card dikhana chalega?</p>
-<p>Jawaab: Aam taur par print kiya hua admit card hi maanga jata hai. Risk na lein, print zaroor le jayein.</p>
+<table class="detail-table"><tr><td><b>SSC GD Constable Admit Card</b> official website par jaari hote hi yahan update kar diya jayega. Admit card bina pariksha kendra mein pravesh nahi milega, isliye samay par download karke print nikaal lein.</td></tr></table>
+<div class="two-col">
+<div class="two-col-cell"><h2 class="detail-head">Important Dates</h2>
+<table class="detail-table"><tr><td>Admit card aam taur par pariksha se kuch din pehle jaari hota hai. Pakki tithi official notification / official website par hi ghoshit hoti hai — jaari hote hi is page par jaankari update ho jayegi.</td></tr></table></div>
+<div class="two-col-cell"><h2 class="detail-head">Application Fee</h2>
+<table class="detail-table"><tr><td>Iske liye koi alag fees nahi lagti — jaankari official website se muft milti hai.</td></tr></table></div>
+</div>
+<h2 class="detail-head">Admit Card Kaise Download Karein? (Step by Step)</h2>
+<table class="detail-table"><tr><th>Vivaran</th></tr><tr><td>SSC ki <b>official website</b> par jayein (link neeche diya hai).</td></tr><tr><td>Admit Card / Hall Ticket wale link par click karein.</td></tr><tr><td>Apna <b>Registration Number</b> aur <b>Janm Tithi (Date of Birth)</b> bharein.</td></tr><tr><td>Admit card screen par khul jayega — naam, photo, pariksha tithi aur kendra dhyaan se check karein.</td></tr><tr><td>PDF download karke saaf print nikaal lein.</td></tr></table>
+<h2 class="detail-head">Pariksha Ke Din Kya Le Jayein?</h2>
+<table class="detail-table"><tr><th>Vivaran</th></tr><tr><td>Print kiya hua <b>Admit Card</b></td></tr><tr><td>Ek asal <b>Photo ID</b> — Aadhaar Card / Voter ID / Driving Licence</td></tr><tr><td>Admit card par likhe nirdeshon ke anusaar photo aadi</td></tr></table>
+<h2 class="detail-head">Some Useful Important Links</h2>
+<table class="detail-table links-table"><tr><td>Download Admit Card</td><td><a href="https://ssc.gov.in" target="_blank" rel="noopener">Click Here</a></td></tr><tr><td>Official Website</td><td><a href="https://ssc.gov.in" target="_blank" rel="noopener">Click Here</a></td></tr><tr><td>Sarkari Nama Facebook Page</td><td><a href="https://www.facebook.com/SarkariNamaOfficial/" target="_blank" rel="noopener">Click Here</a></td></tr></table>
+<h2 class="detail-head">Aksar Poochhe Jaane Wale Sawaal (FAQ)</h2>
+<table class="detail-table"><tr><td>Sawaal: Admit card mein galti ho to kya karoon?</td></tr></table>
+<table class="detail-table"><tr><td>Jawaab: Turant official website par diye gaye helpline / sampark par jaankari dein. Pariksha ke din galti sudharna mushkil hota hai.</td></tr></table>
+<table class="detail-table"><tr><td>Sawaal: Registration number bhool gaya, kya karoon?</td></tr></table>
+<table class="detail-table"><tr><td>Jawaab: Official website par "Forgot Registration Number" ka option hota hai, wahan se mobile number / email se number mil jayega.</td></tr></table>
+<table class="detail-table"><tr><td>Sawaal: Kya mobile mein admit card dikhana chalega?</td></tr></table>
+<table class="detail-table"><tr><td>Jawaab: Aam taur par print kiya hua admit card hi maanga jata hai. Risk na lein, print zaroor le jayein.</td></tr></table>
 <div class="warn-box">⚠️ <b>Scam se savdhaan:</b> Koi bhi sarkari yojana ya bharti ke naam par paise maange to turant samajh jayein ki woh dhokha hai. Aavedan hamesha sirf official website se karein, kisi dalal ko paisa na dein.</div>
-    
   </div>
   <h2 class="section-head" style="border-radius:10px 10px 0 0">Aur Jaankari</h2>
   <div class="update-list"><a class="update-row" href="#cm-kamal-yojana"><span class="u-title">CM Kamal Yojana 2026 — ₹20,000 की सहायता, आवेदन शुरू</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#pm-kisan-samman-nidhi"><span class="u-title">PM Kisan Samman Nidhi — अगली किस्त की तारीख और स्टेटस</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#ayushman-card"><span class="u-title">Ayushman Card — ₹5 लाख तक मुफ़्त इलाज, ऐसे बनवाएँ</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#ssc-gd-constable"><span class="u-title">SSC GD Constable भर्ती — आवेदन, योग्यता और परीक्षा तिथि</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#rrb-ntpc"><span class="u-title">RRB NTPC भर्ती — पद, योग्यता और अंतिम तिथि</span><span class="row-open">Kholo &#8599;</span></a></div>
@@ -666,11 +641,18 @@ footer.site a{color:#cbd5e1;display:block;padding:3px 0}
 <section class="post-view" id="post-rrb-ntpc-admit-card" hidden>
 <div class="post-wrap">
   <a class="back-home" href="#home">&#8592; Wapas Home</a>
-  <table class="info-table">
+  <h1 class="post-big-title">RRB NTPC Admit Card — परीक्षा शहर और डाउनलोड जानकारी</h1>
+  <table class="info-table detail-table">
     <tr><td class="info-label">Name of Post :</td><td class="post-title-cell">RRB NTPC Admit Card — परीक्षा शहर और डाउनलोड जानकारी</td></tr>
     <tr><td class="info-label">Post Date / Update :</td><td>15 December 2026</td></tr>
     <tr><td class="info-label">Category :</td><td>Admit Card</td></tr>
+    <tr><td class="info-label">Short Information :</td><td>RRB NTPC Admit Card official website par jaari hote hi yahan update kar diya jayega. Admit card bina pariksha kendra mein pravesh nahi milega, isliye samay par download karke print nikaal lein.</td></tr>
   </table>
+  <div class="post-join">
+    <a style="background:#1877f2" href="https://www.facebook.com/SarkariNamaOfficial/" target="_blank" rel="noopener">Facebook Join</a>
+    <a style="background:#c62828" href="https://www.youtube.com/@SarkariNama" target="_blank" rel="noopener">YouTube Join</a>
+    <a style="background:linear-gradient(45deg,#f09433,#e6683c,#dc2743,#cc2366,#bc1888)" href="https://www.instagram.com/sarkarinama/" target="_blank" rel="noopener">Instagram Join</a>
+  </div>
   <div class="short-box">
     <div class="short-org">Sarkari Nama</div>
     <div class="short-title">RRB NTPC Admit Card — परीक्षा शहर और डाउनलोड जानकारी</div>
@@ -678,33 +660,27 @@ footer.site a{color:#cbd5e1;display:block;padding:3px 0}
     <div class="short-site">SARKARINAMA.GITHUB.IO</div>
   </div>
   <div class="post-body">
-<p><b>RRB NTPC Admit Card</b> official website par jaari hote hi yahan update kar diya jayega. Admit card bina pariksha kendra mein pravesh nahi milega, isliye samay par download karke print nikaal lein.</p>
-<h2>Admit Card Kab Aayega?</h2>
-<p>Pehle exam city ki jaankari, phir admit card official website par jaari hota hai. Pakki tithi official notification / official website par hi ghoshit hoti hai — jaari hote hi is page par jaankari update ho jayegi.</p>
-<h2>Admit Card Kaise Download Karein? (Step by Step)</h2>
-<ol>
-<li>Railway (RRB) ki <b>official website</b> par jayein (link neeche diya hai).</li>
-<li>Admit Card / Hall Ticket wale link par click karein.</li>
-<li>Apna <b>Registration Number</b> aur <b>Janm Tithi (Date of Birth)</b> bharein.</li>
-<li>Admit card screen par khul jayega — naam, photo, pariksha tithi aur kendra dhyaan se check karein.</li>
-<li>PDF download karke saaf print nikaal lein.</li>
-</ol>
-<h2>Pariksha Ke Din Kya Le Jayein?</h2>
-<ul>
-<li>Print kiya hua <b>Admit Card</b></li>
-<li>Ek asal <b>Photo ID</b> — Aadhaar Card / Voter ID / Driving Licence</li>
-<li>Admit card par likhe nirdeshon ke anusaar photo aadi</li>
-</ul>
-<p><a class="official-btn" href="https://indianrailways.gov.in" target="_blank" rel="noopener">Official Website Par Jayein →</a></p>
-<h2>Aksar Poochhe Jaane Wale Sawaal (FAQ)</h2>
-<p class="faq-q">Sawaal: Admit card mein galti ho to kya karoon?</p>
-<p>Jawaab: Turant official website par diye gaye helpline / sampark par jaankari dein. Pariksha ke din galti sudharna mushkil hota hai.</p>
-<p class="faq-q">Sawaal: Registration number bhool gaya, kya karoon?</p>
-<p>Jawaab: Official website par "Forgot Registration Number" ka option hota hai, wahan se mobile number / email se number mil jayega.</p>
-<p class="faq-q">Sawaal: Kya mobile mein admit card dikhana chalega?</p>
-<p>Jawaab: Aam taur par print kiya hua admit card hi maanga jata hai. Risk na lein, print zaroor le jayein.</p>
+<table class="detail-table"><tr><td><b>RRB NTPC Admit Card</b> official website par jaari hote hi yahan update kar diya jayega. Admit card bina pariksha kendra mein pravesh nahi milega, isliye samay par download karke print nikaal lein.</td></tr></table>
+<div class="two-col">
+<div class="two-col-cell"><h2 class="detail-head">Important Dates</h2>
+<table class="detail-table"><tr><td>Pehle exam city ki jaankari, phir admit card official website par jaari hota hai. Pakki tithi official notification / official website par hi ghoshit hoti hai — jaari hote hi is page par jaankari update ho jayegi.</td></tr></table></div>
+<div class="two-col-cell"><h2 class="detail-head">Application Fee</h2>
+<table class="detail-table"><tr><td>Iske liye koi alag fees nahi lagti — jaankari official website se muft milti hai.</td></tr></table></div>
+</div>
+<h2 class="detail-head">Admit Card Kaise Download Karein? (Step by Step)</h2>
+<table class="detail-table"><tr><th>Vivaran</th></tr><tr><td>Railway (RRB) ki <b>official website</b> par jayein (link neeche diya hai).</td></tr><tr><td>Admit Card / Hall Ticket wale link par click karein.</td></tr><tr><td>Apna <b>Registration Number</b> aur <b>Janm Tithi (Date of Birth)</b> bharein.</td></tr><tr><td>Admit card screen par khul jayega — naam, photo, pariksha tithi aur kendra dhyaan se check karein.</td></tr><tr><td>PDF download karke saaf print nikaal lein.</td></tr></table>
+<h2 class="detail-head">Pariksha Ke Din Kya Le Jayein?</h2>
+<table class="detail-table"><tr><th>Vivaran</th></tr><tr><td>Print kiya hua <b>Admit Card</b></td></tr><tr><td>Ek asal <b>Photo ID</b> — Aadhaar Card / Voter ID / Driving Licence</td></tr><tr><td>Admit card par likhe nirdeshon ke anusaar photo aadi</td></tr></table>
+<h2 class="detail-head">Some Useful Important Links</h2>
+<table class="detail-table links-table"><tr><td>Download Admit Card</td><td><a href="https://indianrailways.gov.in" target="_blank" rel="noopener">Click Here</a></td></tr><tr><td>Official Website</td><td><a href="https://indianrailways.gov.in" target="_blank" rel="noopener">Click Here</a></td></tr><tr><td>Sarkari Nama Facebook Page</td><td><a href="https://www.facebook.com/SarkariNamaOfficial/" target="_blank" rel="noopener">Click Here</a></td></tr></table>
+<h2 class="detail-head">Aksar Poochhe Jaane Wale Sawaal (FAQ)</h2>
+<table class="detail-table"><tr><td>Sawaal: Admit card mein galti ho to kya karoon?</td></tr></table>
+<table class="detail-table"><tr><td>Jawaab: Turant official website par diye gaye helpline / sampark par jaankari dein. Pariksha ke din galti sudharna mushkil hota hai.</td></tr></table>
+<table class="detail-table"><tr><td>Sawaal: Registration number bhool gaya, kya karoon?</td></tr></table>
+<table class="detail-table"><tr><td>Jawaab: Official website par "Forgot Registration Number" ka option hota hai, wahan se mobile number / email se number mil jayega.</td></tr></table>
+<table class="detail-table"><tr><td>Sawaal: Kya mobile mein admit card dikhana chalega?</td></tr></table>
+<table class="detail-table"><tr><td>Jawaab: Aam taur par print kiya hua admit card hi maanga jata hai. Risk na lein, print zaroor le jayein.</td></tr></table>
 <div class="warn-box">⚠️ <b>Scam se savdhaan:</b> Koi bhi sarkari yojana ya bharti ke naam par paise maange to turant samajh jayein ki woh dhokha hai. Aavedan hamesha sirf official website se karein, kisi dalal ko paisa na dein.</div>
-    
   </div>
   <h2 class="section-head" style="border-radius:10px 10px 0 0">Aur Jaankari</h2>
   <div class="update-list"><a class="update-row" href="#cm-kamal-yojana"><span class="u-title">CM Kamal Yojana 2026 — ₹20,000 की सहायता, आवेदन शुरू</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#pm-kisan-samman-nidhi"><span class="u-title">PM Kisan Samman Nidhi — अगली किस्त की तारीख और स्टेटस</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#ayushman-card"><span class="u-title">Ayushman Card — ₹5 लाख तक मुफ़्त इलाज, ऐसे बनवाएँ</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#ssc-gd-constable"><span class="u-title">SSC GD Constable भर्ती — आवेदन, योग्यता और परीक्षा तिथि</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#rrb-ntpc"><span class="u-title">RRB NTPC भर्ती — पद, योग्यता और अंतिम तिथि</span><span class="row-open">Kholo &#8599;</span></a></div>
@@ -714,11 +690,18 @@ footer.site a{color:#cbd5e1;display:block;padding:3px 0}
 <section class="post-view" id="post-ssc-gd-result" hidden>
 <div class="post-wrap">
   <a class="back-home" href="#home">&#8592; Wapas Home</a>
-  <table class="info-table">
+  <h1 class="post-big-title">SSC GD Result — स्कोरकार्ड डाउनलोड जानकारी</h1>
+  <table class="info-table detail-table">
     <tr><td class="info-label">Name of Post :</td><td class="post-title-cell">SSC GD Result — स्कोरकार्ड डाउनलोड जानकारी</td></tr>
     <tr><td class="info-label">Post Date / Update :</td><td>15 December 2026</td></tr>
     <tr><td class="info-label">Category :</td><td>Results</td></tr>
+    <tr><td class="info-label">Short Information :</td><td>SSC GD Constable Result official website par jaari hote hi yahan update kar diya jayega. Result ke saath aam taur par scorecard / marks aur agle charan ki jaankari bhi di jati hai.</td></tr>
   </table>
+  <div class="post-join">
+    <a style="background:#1877f2" href="https://www.facebook.com/SarkariNamaOfficial/" target="_blank" rel="noopener">Facebook Join</a>
+    <a style="background:#c62828" href="https://www.youtube.com/@SarkariNama" target="_blank" rel="noopener">YouTube Join</a>
+    <a style="background:linear-gradient(45deg,#f09433,#e6683c,#dc2743,#cc2366,#bc1888)" href="https://www.instagram.com/sarkarinama/" target="_blank" rel="noopener">Instagram Join</a>
+  </div>
   <div class="short-box">
     <div class="short-org">Sarkari Nama</div>
     <div class="short-title">SSC GD Result — स्कोरकार्ड डाउनलोड जानकारी</div>
@@ -726,33 +709,27 @@ footer.site a{color:#cbd5e1;display:block;padding:3px 0}
     <div class="short-site">SARKARINAMA.GITHUB.IO</div>
   </div>
   <div class="post-body">
-<p><b>SSC GD Constable Result</b> official website par jaari hote hi yahan update kar diya jayega. Result ke saath aam taur par scorecard / marks aur agle charan ki jaankari bhi di jati hai.</p>
-<h2>Result Kab Aayega?</h2>
-<p>Pakki tithi official website par hi ghoshit hoti hai — jaari hote hi is page par jaankari update ho jayegi. Kisi afwaah wali tithi par bharosa na karein.</p>
-<h2>Result Kaise Dekhein? (Step by Step)</h2>
-<ol>
-<li>SSC ki <b>official website</b> par jayein (link neeche diya hai).</li>
-<li>Result wale link par click karein.</li>
-<li>Apna <b>Roll Number / Registration Number</b> aur janm tithi bharein.</li>
-<li>Result / scorecard screen par khul jayega — apne ank aur sthiti check karein.</li>
-<li>PDF download karke surakshit rakh lein, aage ke charan mein kaam aayega.</li>
-</ol>
-<h2>Result Ke Baad Kya?</h2>
-<ul>
-<li>Chayanit ummeedwaron ko agle charan (document verification / medical / agla paper) ki jaankari official website par di jati hai.</li>
-<li>Cut-off aur merit list bhi official website par hi jaari hoti hai.</li>
-<li>Apne sabhi asal documents taiyaar rakhein.</li>
-</ul>
-<p><a class="official-btn" href="https://ssc.gov.in" target="_blank" rel="noopener">Official Website Par Jayein →</a></p>
-<h2>Aksar Poochhe Jaane Wale Sawaal (FAQ)</h2>
-<p class="faq-q">Sawaal: Result dekhne ke liye kya chahiye?</p>
-<p>Jawaab: Aam taur par roll number / registration number aur janm tithi. Ye aapke admit card par likha hota hai.</p>
-<p class="faq-q">Sawaal: Cut-off kitni gayi?</p>
-<p>Jawaab: Cut-off official website par result ke saath hi jaari hoti hai. Yahan koi andaz wali cut-off nahi di jati.</p>
-<p class="faq-q">Sawaal: Naam list mein nahi hai, kya karoon?</p>
-<p>Jawaab: Pehle apna scorecard dekhkar ank check karein. Koi gadbad lage to official website ke helpline par sampark karein.</p>
+<table class="detail-table"><tr><td><b>SSC GD Constable Result</b> official website par jaari hote hi yahan update kar diya jayega. Result ke saath aam taur par scorecard / marks aur agle charan ki jaankari bhi di jati hai.</td></tr></table>
+<div class="two-col">
+<div class="two-col-cell"><h2 class="detail-head">Important Dates</h2>
+<table class="detail-table"><tr><td>Pakki tithi official website par hi ghoshit hoti hai — jaari hote hi is page par jaankari update ho jayegi. Kisi afwaah wali tithi par bharosa na karein.</td></tr></table></div>
+<div class="two-col-cell"><h2 class="detail-head">Application Fee</h2>
+<table class="detail-table"><tr><td>Iske liye koi alag fees nahi lagti — jaankari official website se muft milti hai.</td></tr></table></div>
+</div>
+<h2 class="detail-head">Result Kaise Dekhein? (Step by Step)</h2>
+<table class="detail-table"><tr><th>Vivaran</th></tr><tr><td>SSC ki <b>official website</b> par jayein (link neeche diya hai).</td></tr><tr><td>Result wale link par click karein.</td></tr><tr><td>Apna <b>Roll Number / Registration Number</b> aur janm tithi bharein.</td></tr><tr><td>Result / scorecard screen par khul jayega — apne ank aur sthiti check karein.</td></tr><tr><td>PDF download karke surakshit rakh lein, aage ke charan mein kaam aayega.</td></tr></table>
+<h2 class="detail-head">Result Ke Baad Kya?</h2>
+<table class="detail-table"><tr><th>Vivaran</th></tr><tr><td>Chayanit ummeedwaron ko agle charan (document verification / medical / agla paper) ki jaankari official website par di jati hai.</td></tr><tr><td>Cut-off aur merit list bhi official website par hi jaari hoti hai.</td></tr><tr><td>Apne sabhi asal documents taiyaar rakhein.</td></tr></table>
+<h2 class="detail-head">Some Useful Important Links</h2>
+<table class="detail-table links-table"><tr><td>Download Result / Scorecard</td><td><a href="https://ssc.gov.in" target="_blank" rel="noopener">Click Here</a></td></tr><tr><td>Official Website</td><td><a href="https://ssc.gov.in" target="_blank" rel="noopener">Click Here</a></td></tr><tr><td>Sarkari Nama Facebook Page</td><td><a href="https://www.facebook.com/SarkariNamaOfficial/" target="_blank" rel="noopener">Click Here</a></td></tr></table>
+<h2 class="detail-head">Aksar Poochhe Jaane Wale Sawaal (FAQ)</h2>
+<table class="detail-table"><tr><td>Sawaal: Result dekhne ke liye kya chahiye?</td></tr></table>
+<table class="detail-table"><tr><td>Jawaab: Aam taur par roll number / registration number aur janm tithi. Ye aapke admit card par likha hota hai.</td></tr></table>
+<table class="detail-table"><tr><td>Sawaal: Cut-off kitni gayi?</td></tr></table>
+<table class="detail-table"><tr><td>Jawaab: Cut-off official website par result ke saath hi jaari hoti hai. Yahan koi andaz wali cut-off nahi di jati.</td></tr></table>
+<table class="detail-table"><tr><td>Sawaal: Naam list mein nahi hai, kya karoon?</td></tr></table>
+<table class="detail-table"><tr><td>Jawaab: Pehle apna scorecard dekhkar ank check karein. Koi gadbad lage to official website ke helpline par sampark karein.</td></tr></table>
 <div class="warn-box">⚠️ <b>Scam se savdhaan:</b> Koi bhi sarkari yojana ya bharti ke naam par paise maange to turant samajh jayein ki woh dhokha hai. Aavedan hamesha sirf official website se karein, kisi dalal ko paisa na dein.</div>
-    
   </div>
   <h2 class="section-head" style="border-radius:10px 10px 0 0">Aur Jaankari</h2>
   <div class="update-list"><a class="update-row" href="#cm-kamal-yojana"><span class="u-title">CM Kamal Yojana 2026 — ₹20,000 की सहायता, आवेदन शुरू</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#pm-kisan-samman-nidhi"><span class="u-title">PM Kisan Samman Nidhi — अगली किस्त की तारीख और स्टेटस</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#ayushman-card"><span class="u-title">Ayushman Card — ₹5 लाख तक मुफ़्त इलाज, ऐसे बनवाएँ</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#ssc-gd-constable"><span class="u-title">SSC GD Constable भर्ती — आवेदन, योग्यता और परीक्षा तिथि</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#rrb-ntpc"><span class="u-title">RRB NTPC भर्ती — पद, योग्यता और अंतिम तिथि</span><span class="row-open">Kholo &#8599;</span></a></div>
@@ -762,11 +739,18 @@ footer.site a{color:#cbd5e1;display:block;padding:3px 0}
 <section class="post-view" id="post-rrb-ntpc-result" hidden>
 <div class="post-wrap">
   <a class="back-home" href="#home">&#8592; Wapas Home</a>
-  <table class="info-table">
+  <h1 class="post-big-title">RRB NTPC Result — मेरिट लिस्ट जानकारी</h1>
+  <table class="info-table detail-table">
     <tr><td class="info-label">Name of Post :</td><td class="post-title-cell">RRB NTPC Result — मेरिट लिस्ट जानकारी</td></tr>
     <tr><td class="info-label">Post Date / Update :</td><td>15 December 2026</td></tr>
     <tr><td class="info-label">Category :</td><td>Results</td></tr>
+    <tr><td class="info-label">Short Information :</td><td>RRB NTPC Result official website par jaari hote hi yahan update kar diya jayega. Result ke saath aam taur par scorecard / marks aur agle charan ki jaankari bhi di jati hai.</td></tr>
   </table>
+  <div class="post-join">
+    <a style="background:#1877f2" href="https://www.facebook.com/SarkariNamaOfficial/" target="_blank" rel="noopener">Facebook Join</a>
+    <a style="background:#c62828" href="https://www.youtube.com/@SarkariNama" target="_blank" rel="noopener">YouTube Join</a>
+    <a style="background:linear-gradient(45deg,#f09433,#e6683c,#dc2743,#cc2366,#bc1888)" href="https://www.instagram.com/sarkarinama/" target="_blank" rel="noopener">Instagram Join</a>
+  </div>
   <div class="short-box">
     <div class="short-org">Sarkari Nama</div>
     <div class="short-title">RRB NTPC Result — मेरिट लिस्ट जानकारी</div>
@@ -774,33 +758,27 @@ footer.site a{color:#cbd5e1;display:block;padding:3px 0}
     <div class="short-site">SARKARINAMA.GITHUB.IO</div>
   </div>
   <div class="post-body">
-<p><b>RRB NTPC Result</b> official website par jaari hote hi yahan update kar diya jayega. Result ke saath aam taur par scorecard / marks aur agle charan ki jaankari bhi di jati hai.</p>
-<h2>Result Kab Aayega?</h2>
-<p>Pakki tithi official website par hi ghoshit hoti hai — jaari hote hi is page par jaankari update ho jayegi. Kisi afwaah wali tithi par bharosa na karein.</p>
-<h2>Result Kaise Dekhein? (Step by Step)</h2>
-<ol>
-<li>Railway (RRB) ki <b>official website</b> par jayein (link neeche diya hai).</li>
-<li>Result wale link par click karein.</li>
-<li>Apna <b>Roll Number / Registration Number</b> aur janm tithi bharein.</li>
-<li>Result / scorecard screen par khul jayega — apne ank aur sthiti check karein.</li>
-<li>PDF download karke surakshit rakh lein, aage ke charan mein kaam aayega.</li>
-</ol>
-<h2>Result Ke Baad Kya?</h2>
-<ul>
-<li>Chayanit ummeedwaron ko agle charan (document verification / medical / agla paper) ki jaankari official website par di jati hai.</li>
-<li>Cut-off aur merit list bhi official website par hi jaari hoti hai.</li>
-<li>Apne sabhi asal documents taiyaar rakhein.</li>
-</ul>
-<p><a class="official-btn" href="https://indianrailways.gov.in" target="_blank" rel="noopener">Official Website Par Jayein →</a></p>
-<h2>Aksar Poochhe Jaane Wale Sawaal (FAQ)</h2>
-<p class="faq-q">Sawaal: Result dekhne ke liye kya chahiye?</p>
-<p>Jawaab: Aam taur par roll number / registration number aur janm tithi. Ye aapke admit card par likha hota hai.</p>
-<p class="faq-q">Sawaal: Cut-off kitni gayi?</p>
-<p>Jawaab: Cut-off official website par result ke saath hi jaari hoti hai. Yahan koi andaz wali cut-off nahi di jati.</p>
-<p class="faq-q">Sawaal: Naam list mein nahi hai, kya karoon?</p>
-<p>Jawaab: Pehle apna scorecard dekhkar ank check karein. Koi gadbad lage to official website ke helpline par sampark karein.</p>
+<table class="detail-table"><tr><td><b>RRB NTPC Result</b> official website par jaari hote hi yahan update kar diya jayega. Result ke saath aam taur par scorecard / marks aur agle charan ki jaankari bhi di jati hai.</td></tr></table>
+<div class="two-col">
+<div class="two-col-cell"><h2 class="detail-head">Important Dates</h2>
+<table class="detail-table"><tr><td>Pakki tithi official website par hi ghoshit hoti hai — jaari hote hi is page par jaankari update ho jayegi. Kisi afwaah wali tithi par bharosa na karein.</td></tr></table></div>
+<div class="two-col-cell"><h2 class="detail-head">Application Fee</h2>
+<table class="detail-table"><tr><td>Iske liye koi alag fees nahi lagti — jaankari official website se muft milti hai.</td></tr></table></div>
+</div>
+<h2 class="detail-head">Result Kaise Dekhein? (Step by Step)</h2>
+<table class="detail-table"><tr><th>Vivaran</th></tr><tr><td>Railway (RRB) ki <b>official website</b> par jayein (link neeche diya hai).</td></tr><tr><td>Result wale link par click karein.</td></tr><tr><td>Apna <b>Roll Number / Registration Number</b> aur janm tithi bharein.</td></tr><tr><td>Result / scorecard screen par khul jayega — apne ank aur sthiti check karein.</td></tr><tr><td>PDF download karke surakshit rakh lein, aage ke charan mein kaam aayega.</td></tr></table>
+<h2 class="detail-head">Result Ke Baad Kya?</h2>
+<table class="detail-table"><tr><th>Vivaran</th></tr><tr><td>Chayanit ummeedwaron ko agle charan (document verification / medical / agla paper) ki jaankari official website par di jati hai.</td></tr><tr><td>Cut-off aur merit list bhi official website par hi jaari hoti hai.</td></tr><tr><td>Apne sabhi asal documents taiyaar rakhein.</td></tr></table>
+<h2 class="detail-head">Some Useful Important Links</h2>
+<table class="detail-table links-table"><tr><td>Download Result / Scorecard</td><td><a href="https://indianrailways.gov.in" target="_blank" rel="noopener">Click Here</a></td></tr><tr><td>Official Website</td><td><a href="https://indianrailways.gov.in" target="_blank" rel="noopener">Click Here</a></td></tr><tr><td>Sarkari Nama Facebook Page</td><td><a href="https://www.facebook.com/SarkariNamaOfficial/" target="_blank" rel="noopener">Click Here</a></td></tr></table>
+<h2 class="detail-head">Aksar Poochhe Jaane Wale Sawaal (FAQ)</h2>
+<table class="detail-table"><tr><td>Sawaal: Result dekhne ke liye kya chahiye?</td></tr></table>
+<table class="detail-table"><tr><td>Jawaab: Aam taur par roll number / registration number aur janm tithi. Ye aapke admit card par likha hota hai.</td></tr></table>
+<table class="detail-table"><tr><td>Sawaal: Cut-off kitni gayi?</td></tr></table>
+<table class="detail-table"><tr><td>Jawaab: Cut-off official website par result ke saath hi jaari hoti hai. Yahan koi andaz wali cut-off nahi di jati.</td></tr></table>
+<table class="detail-table"><tr><td>Sawaal: Naam list mein nahi hai, kya karoon?</td></tr></table>
+<table class="detail-table"><tr><td>Jawaab: Pehle apna scorecard dekhkar ank check karein. Koi gadbad lage to official website ke helpline par sampark karein.</td></tr></table>
 <div class="warn-box">⚠️ <b>Scam se savdhaan:</b> Koi bhi sarkari yojana ya bharti ke naam par paise maange to turant samajh jayein ki woh dhokha hai. Aavedan hamesha sirf official website se karein, kisi dalal ko paisa na dein.</div>
-    
   </div>
   <h2 class="section-head" style="border-radius:10px 10px 0 0">Aur Jaankari</h2>
   <div class="update-list"><a class="update-row" href="#cm-kamal-yojana"><span class="u-title">CM Kamal Yojana 2026 — ₹20,000 की सहायता, आवेदन शुरू</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#pm-kisan-samman-nidhi"><span class="u-title">PM Kisan Samman Nidhi — अगली किस्त की तारीख और स्टेटस</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#ayushman-card"><span class="u-title">Ayushman Card — ₹5 लाख तक मुफ़्त इलाज, ऐसे बनवाएँ</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#ssc-gd-constable"><span class="u-title">SSC GD Constable भर्ती — आवेदन, योग्यता और परीक्षा तिथि</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#rrb-ntpc"><span class="u-title">RRB NTPC भर्ती — पद, योग्यता और अंतिम तिथि</span><span class="row-open">Kholo &#8599;</span></a></div>
@@ -810,11 +788,18 @@ footer.site a{color:#cbd5e1;display:block;padding:3px 0}
 <section class="post-view" id="post-ssc-gd-answer-key" hidden>
 <div class="post-wrap">
   <a class="back-home" href="#home">&#8592; Wapas Home</a>
-  <table class="info-table">
+  <h1 class="post-big-title">SSC GD Answer Key — आपत्ति दर्ज करने की जानकारी</h1>
+  <table class="info-table detail-table">
     <tr><td class="info-label">Name of Post :</td><td class="post-title-cell">SSC GD Answer Key — आपत्ति दर्ज करने की जानकारी</td></tr>
     <tr><td class="info-label">Post Date / Update :</td><td>15 December 2026</td></tr>
     <tr><td class="info-label">Category :</td><td>Answer Key</td></tr>
+    <tr><td class="info-label">Short Information :</td><td>SSC GD Constable Answer Key official website par jaari hote hi yahan update kar diya jayega. Answer key se aap apne jawaab milakar andaz laga sakte hain ki kitne ank aa sakte hain.</td></tr>
   </table>
+  <div class="post-join">
+    <a style="background:#1877f2" href="https://www.facebook.com/SarkariNamaOfficial/" target="_blank" rel="noopener">Facebook Join</a>
+    <a style="background:#c62828" href="https://www.youtube.com/@SarkariNama" target="_blank" rel="noopener">YouTube Join</a>
+    <a style="background:linear-gradient(45deg,#f09433,#e6683c,#dc2743,#cc2366,#bc1888)" href="https://www.instagram.com/sarkarinama/" target="_blank" rel="noopener">Instagram Join</a>
+  </div>
   <div class="short-box">
     <div class="short-org">Sarkari Nama</div>
     <div class="short-title">SSC GD Answer Key — आपत्ति दर्ज करने की जानकारी</div>
@@ -822,33 +807,27 @@ footer.site a{color:#cbd5e1;display:block;padding:3px 0}
     <div class="short-site">SARKARINAMA.GITHUB.IO</div>
   </div>
   <div class="post-body">
-<p><b>SSC GD Constable Answer Key</b> official website par jaari hote hi yahan update kar diya jayega. Answer key se aap apne jawaab milakar andaz laga sakte hain ki kitne ank aa sakte hain.</p>
-<h2>Answer Key Kab Aayegi?</h2>
-<p>Pariksha ke baad official website par answer key aur ummeedwar ki response sheet jaari ki jati hai. Pakki tithi official website par hi ghoshit hoti hai — jaari hote hi is page par jaankari update ho jayegi.</p>
-<h2>Answer Key Kaise Dekhein? (Step by Step)</h2>
-<ol>
-<li>SSC ki <b>official website</b> par jayein (link neeche diya hai).</li>
-<li>Answer Key wale link par click karein.</li>
-<li>Apna <b>Roll Number / Registration Number</b> aur janm tithi / password bharein.</li>
-<li>Apni response sheet aur sahi jawaab screen par khul jayenge.</li>
-<li>Har sawaal ke jawaab milakar apne sambhavit ank jod lein.</li>
-</ol>
-<h2>Aapatti (Objection) Kaise Darj Karein?</h2>
-<ul>
-<li>Kisi jawaab par aapatti ho to official website par diye gaye samay ke andar hi online aapatti darj karein.</li>
-<li>Aapatti ke saath sahi jawaab ka praman (kitaab / source) jodna pad sakta hai.</li>
-<li>Aapatti ki fees aur niyam official notice mein diye hote hain — pehle woh padhein.</li>
-</ul>
-<p><a class="official-btn" href="https://ssc.gov.in" target="_blank" rel="noopener">Official Website Par Jayein →</a></p>
-<h2>Aksar Poochhe Jaane Wale Sawaal (FAQ)</h2>
-<p class="faq-q">Sawaal: Answer key dekhne ke liye kya chahiye?</p>
-<p>Jawaab: Roll number / registration number aur janm tithi ya password — ye admit card par hota hai.</p>
-<p class="faq-q">Sawaal: Mere jawaab se answer key alag hai, kya karoon?</p>
-<p>Jawaab: Nirdharit samay mein official website se aapatti darj karein. Samay nikalne ke baad aapatti nahi li jati.</p>
-<p class="faq-q">Sawaal: Final answer key kab aati hai?</p>
-<p>Jawaab: Aapattiyon ki jaanch ke baad final answer key aur result official website par jaari hota hai.</p>
+<table class="detail-table"><tr><td><b>SSC GD Constable Answer Key</b> official website par jaari hote hi yahan update kar diya jayega. Answer key se aap apne jawaab milakar andaz laga sakte hain ki kitne ank aa sakte hain.</td></tr></table>
+<div class="two-col">
+<div class="two-col-cell"><h2 class="detail-head">Important Dates</h2>
+<table class="detail-table"><tr><td>Pariksha ke baad official website par answer key aur ummeedwar ki response sheet jaari ki jati hai. Pakki tithi official website par hi ghoshit hoti hai — jaari hote hi is page par jaankari update ho jayegi.</td></tr></table></div>
+<div class="two-col-cell"><h2 class="detail-head">Application Fee</h2>
+<table class="detail-table"><tr><td>Iske liye koi alag fees nahi lagti — jaankari official website se muft milti hai.</td></tr></table></div>
+</div>
+<h2 class="detail-head">Answer Key Kaise Dekhein? (Step by Step)</h2>
+<table class="detail-table"><tr><th>Vivaran</th></tr><tr><td>SSC ki <b>official website</b> par jayein (link neeche diya hai).</td></tr><tr><td>Answer Key wale link par click karein.</td></tr><tr><td>Apna <b>Roll Number / Registration Number</b> aur janm tithi / password bharein.</td></tr><tr><td>Apni response sheet aur sahi jawaab screen par khul jayenge.</td></tr><tr><td>Har sawaal ke jawaab milakar apne sambhavit ank jod lein.</td></tr></table>
+<h2 class="detail-head">Aapatti (Objection) Kaise Darj Karein?</h2>
+<table class="detail-table"><tr><th>Vivaran</th></tr><tr><td>Kisi jawaab par aapatti ho to official website par diye gaye samay ke andar hi online aapatti darj karein.</td></tr><tr><td>Aapatti ke saath sahi jawaab ka praman (kitaab / source) jodna pad sakta hai.</td></tr><tr><td>Aapatti ki fees aur niyam official notice mein diye hote hain — pehle woh padhein.</td></tr></table>
+<h2 class="detail-head">Some Useful Important Links</h2>
+<table class="detail-table links-table"><tr><td>Download Answer Key</td><td><a href="https://ssc.gov.in" target="_blank" rel="noopener">Click Here</a></td></tr><tr><td>Official Website</td><td><a href="https://ssc.gov.in" target="_blank" rel="noopener">Click Here</a></td></tr><tr><td>Sarkari Nama Facebook Page</td><td><a href="https://www.facebook.com/SarkariNamaOfficial/" target="_blank" rel="noopener">Click Here</a></td></tr></table>
+<h2 class="detail-head">Aksar Poochhe Jaane Wale Sawaal (FAQ)</h2>
+<table class="detail-table"><tr><td>Sawaal: Answer key dekhne ke liye kya chahiye?</td></tr></table>
+<table class="detail-table"><tr><td>Jawaab: Roll number / registration number aur janm tithi ya password — ye admit card par hota hai.</td></tr></table>
+<table class="detail-table"><tr><td>Sawaal: Mere jawaab se answer key alag hai, kya karoon?</td></tr></table>
+<table class="detail-table"><tr><td>Jawaab: Nirdharit samay mein official website se aapatti darj karein. Samay nikalne ke baad aapatti nahi li jati.</td></tr></table>
+<table class="detail-table"><tr><td>Sawaal: Final answer key kab aati hai?</td></tr></table>
+<table class="detail-table"><tr><td>Jawaab: Aapattiyon ki jaanch ke baad final answer key aur result official website par jaari hota hai.</td></tr></table>
 <div class="warn-box">⚠️ <b>Scam se savdhaan:</b> Koi bhi sarkari yojana ya bharti ke naam par paise maange to turant samajh jayein ki woh dhokha hai. Aavedan hamesha sirf official website se karein, kisi dalal ko paisa na dein.</div>
-    
   </div>
   <h2 class="section-head" style="border-radius:10px 10px 0 0">Aur Jaankari</h2>
   <div class="update-list"><a class="update-row" href="#cm-kamal-yojana"><span class="u-title">CM Kamal Yojana 2026 — ₹20,000 की सहायता, आवेदन शुरू</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#pm-kisan-samman-nidhi"><span class="u-title">PM Kisan Samman Nidhi — अगली किस्त की तारीख और स्टेटस</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#ayushman-card"><span class="u-title">Ayushman Card — ₹5 लाख तक मुफ़्त इलाज, ऐसे बनवाएँ</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#ssc-gd-constable"><span class="u-title">SSC GD Constable भर्ती — आवेदन, योग्यता और परीक्षा तिथि</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#rrb-ntpc"><span class="u-title">RRB NTPC भर्ती — पद, योग्यता और अंतिम तिथि</span><span class="row-open">Kholo &#8599;</span></a></div>
@@ -858,11 +837,18 @@ footer.site a{color:#cbd5e1;display:block;padding:3px 0}
 <section class="post-view" id="post-rrb-ntpc-answer-key" hidden>
 <div class="post-wrap">
   <a class="back-home" href="#home">&#8592; Wapas Home</a>
-  <table class="info-table">
+  <h1 class="post-big-title">RRB NTPC Answer Key — आपत्ति दर्ज करने की जानकारी</h1>
+  <table class="info-table detail-table">
     <tr><td class="info-label">Name of Post :</td><td class="post-title-cell">RRB NTPC Answer Key — आपत्ति दर्ज करने की जानकारी</td></tr>
     <tr><td class="info-label">Post Date / Update :</td><td>15 December 2026</td></tr>
     <tr><td class="info-label">Category :</td><td>Answer Key</td></tr>
+    <tr><td class="info-label">Short Information :</td><td>RRB NTPC Answer Key official website par jaari hote hi yahan update kar diya jayega. Answer key se aap apne jawaab milakar andaz laga sakte hain ki kitne ank aa sakte hain.</td></tr>
   </table>
+  <div class="post-join">
+    <a style="background:#1877f2" href="https://www.facebook.com/SarkariNamaOfficial/" target="_blank" rel="noopener">Facebook Join</a>
+    <a style="background:#c62828" href="https://www.youtube.com/@SarkariNama" target="_blank" rel="noopener">YouTube Join</a>
+    <a style="background:linear-gradient(45deg,#f09433,#e6683c,#dc2743,#cc2366,#bc1888)" href="https://www.instagram.com/sarkarinama/" target="_blank" rel="noopener">Instagram Join</a>
+  </div>
   <div class="short-box">
     <div class="short-org">Sarkari Nama</div>
     <div class="short-title">RRB NTPC Answer Key — आपत्ति दर्ज करने की जानकारी</div>
@@ -870,33 +856,27 @@ footer.site a{color:#cbd5e1;display:block;padding:3px 0}
     <div class="short-site">SARKARINAMA.GITHUB.IO</div>
   </div>
   <div class="post-body">
-<p><b>RRB NTPC Answer Key</b> official website par jaari hote hi yahan update kar diya jayega. Answer key se aap apne jawaab milakar andaz laga sakte hain ki kitne ank aa sakte hain.</p>
-<h2>Answer Key Kab Aayegi?</h2>
-<p>Pariksha ke baad official website par answer key aur ummeedwar ki response sheet jaari ki jati hai. Pakki tithi official website par hi ghoshit hoti hai — jaari hote hi is page par jaankari update ho jayegi.</p>
-<h2>Answer Key Kaise Dekhein? (Step by Step)</h2>
-<ol>
-<li>Railway (RRB) ki <b>official website</b> par jayein (link neeche diya hai).</li>
-<li>Answer Key wale link par click karein.</li>
-<li>Apna <b>Roll Number / Registration Number</b> aur janm tithi / password bharein.</li>
-<li>Apni response sheet aur sahi jawaab screen par khul jayenge.</li>
-<li>Har sawaal ke jawaab milakar apne sambhavit ank jod lein.</li>
-</ol>
-<h2>Aapatti (Objection) Kaise Darj Karein?</h2>
-<ul>
-<li>Kisi jawaab par aapatti ho to official website par diye gaye samay ke andar hi online aapatti darj karein.</li>
-<li>Aapatti ke saath sahi jawaab ka praman (kitaab / source) jodna pad sakta hai.</li>
-<li>Aapatti ki fees aur niyam official notice mein diye hote hain — pehle woh padhein.</li>
-</ul>
-<p><a class="official-btn" href="https://indianrailways.gov.in" target="_blank" rel="noopener">Official Website Par Jayein →</a></p>
-<h2>Aksar Poochhe Jaane Wale Sawaal (FAQ)</h2>
-<p class="faq-q">Sawaal: Answer key dekhne ke liye kya chahiye?</p>
-<p>Jawaab: Roll number / registration number aur janm tithi ya password — ye admit card par hota hai.</p>
-<p class="faq-q">Sawaal: Mere jawaab se answer key alag hai, kya karoon?</p>
-<p>Jawaab: Nirdharit samay mein official website se aapatti darj karein. Samay nikalne ke baad aapatti nahi li jati.</p>
-<p class="faq-q">Sawaal: Final answer key kab aati hai?</p>
-<p>Jawaab: Aapattiyon ki jaanch ke baad final answer key aur result official website par jaari hota hai.</p>
+<table class="detail-table"><tr><td><b>RRB NTPC Answer Key</b> official website par jaari hote hi yahan update kar diya jayega. Answer key se aap apne jawaab milakar andaz laga sakte hain ki kitne ank aa sakte hain.</td></tr></table>
+<div class="two-col">
+<div class="two-col-cell"><h2 class="detail-head">Important Dates</h2>
+<table class="detail-table"><tr><td>Pariksha ke baad official website par answer key aur ummeedwar ki response sheet jaari ki jati hai. Pakki tithi official website par hi ghoshit hoti hai — jaari hote hi is page par jaankari update ho jayegi.</td></tr></table></div>
+<div class="two-col-cell"><h2 class="detail-head">Application Fee</h2>
+<table class="detail-table"><tr><td>Iske liye koi alag fees nahi lagti — jaankari official website se muft milti hai.</td></tr></table></div>
+</div>
+<h2 class="detail-head">Answer Key Kaise Dekhein? (Step by Step)</h2>
+<table class="detail-table"><tr><th>Vivaran</th></tr><tr><td>Railway (RRB) ki <b>official website</b> par jayein (link neeche diya hai).</td></tr><tr><td>Answer Key wale link par click karein.</td></tr><tr><td>Apna <b>Roll Number / Registration Number</b> aur janm tithi / password bharein.</td></tr><tr><td>Apni response sheet aur sahi jawaab screen par khul jayenge.</td></tr><tr><td>Har sawaal ke jawaab milakar apne sambhavit ank jod lein.</td></tr></table>
+<h2 class="detail-head">Aapatti (Objection) Kaise Darj Karein?</h2>
+<table class="detail-table"><tr><th>Vivaran</th></tr><tr><td>Kisi jawaab par aapatti ho to official website par diye gaye samay ke andar hi online aapatti darj karein.</td></tr><tr><td>Aapatti ke saath sahi jawaab ka praman (kitaab / source) jodna pad sakta hai.</td></tr><tr><td>Aapatti ki fees aur niyam official notice mein diye hote hain — pehle woh padhein.</td></tr></table>
+<h2 class="detail-head">Some Useful Important Links</h2>
+<table class="detail-table links-table"><tr><td>Download Answer Key</td><td><a href="https://indianrailways.gov.in" target="_blank" rel="noopener">Click Here</a></td></tr><tr><td>Official Website</td><td><a href="https://indianrailways.gov.in" target="_blank" rel="noopener">Click Here</a></td></tr><tr><td>Sarkari Nama Facebook Page</td><td><a href="https://www.facebook.com/SarkariNamaOfficial/" target="_blank" rel="noopener">Click Here</a></td></tr></table>
+<h2 class="detail-head">Aksar Poochhe Jaane Wale Sawaal (FAQ)</h2>
+<table class="detail-table"><tr><td>Sawaal: Answer key dekhne ke liye kya chahiye?</td></tr></table>
+<table class="detail-table"><tr><td>Jawaab: Roll number / registration number aur janm tithi ya password — ye admit card par hota hai.</td></tr></table>
+<table class="detail-table"><tr><td>Sawaal: Mere jawaab se answer key alag hai, kya karoon?</td></tr></table>
+<table class="detail-table"><tr><td>Jawaab: Nirdharit samay mein official website se aapatti darj karein. Samay nikalne ke baad aapatti nahi li jati.</td></tr></table>
+<table class="detail-table"><tr><td>Sawaal: Final answer key kab aati hai?</td></tr></table>
+<table class="detail-table"><tr><td>Jawaab: Aapattiyon ki jaanch ke baad final answer key aur result official website par jaari hota hai.</td></tr></table>
 <div class="warn-box">⚠️ <b>Scam se savdhaan:</b> Koi bhi sarkari yojana ya bharti ke naam par paise maange to turant samajh jayein ki woh dhokha hai. Aavedan hamesha sirf official website se karein, kisi dalal ko paisa na dein.</div>
-    
   </div>
   <h2 class="section-head" style="border-radius:10px 10px 0 0">Aur Jaankari</h2>
   <div class="update-list"><a class="update-row" href="#cm-kamal-yojana"><span class="u-title">CM Kamal Yojana 2026 — ₹20,000 की सहायता, आवेदन शुरू</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#pm-kisan-samman-nidhi"><span class="u-title">PM Kisan Samman Nidhi — अगली किस्त की तारीख और स्टेटस</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#ayushman-card"><span class="u-title">Ayushman Card — ₹5 लाख तक मुफ़्त इलाज, ऐसे बनवाएँ</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#ssc-gd-constable"><span class="u-title">SSC GD Constable भर्ती — आवेदन, योग्यता और परीक्षा तिथि</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#rrb-ntpc"><span class="u-title">RRB NTPC भर्ती — पद, योग्यता और अंतिम तिथि</span><span class="row-open">Kholo &#8599;</span></a></div>
@@ -906,11 +886,18 @@ footer.site a{color:#cbd5e1;display:block;padding:3px 0}
 <section class="post-view" id="post-ssc-gd-syllabus" hidden>
 <div class="post-wrap">
   <a class="back-home" href="#home">&#8592; Wapas Home</a>
-  <table class="info-table">
+  <h1 class="post-big-title">SSC GD Syllabus — विषयवार जानकारी</h1>
+  <table class="info-table detail-table">
     <tr><td class="info-label">Name of Post :</td><td class="post-title-cell">SSC GD Syllabus — विषयवार जानकारी</td></tr>
     <tr><td class="info-label">Post Date / Update :</td><td>15 December 2026</td></tr>
     <tr><td class="info-label">Category :</td><td>Syllabus</td></tr>
+    <tr><td class="info-label">Short Information :</td><td>SSC GD Constable pariksha ki taiyaari ke liye syllabus aur exam pattern samajhna sabse pehla kadam hai. Neeche aam jaankari di gayi hai — antim aur pakki jaankari hamesha official notification se hi verify karein, kyunki pattern mein badlaav ho sakta hai.</td></tr>
   </table>
+  <div class="post-join">
+    <a style="background:#1877f2" href="https://www.facebook.com/SarkariNamaOfficial/" target="_blank" rel="noopener">Facebook Join</a>
+    <a style="background:#c62828" href="https://www.youtube.com/@SarkariNama" target="_blank" rel="noopener">YouTube Join</a>
+    <a style="background:linear-gradient(45deg,#f09433,#e6683c,#dc2743,#cc2366,#bc1888)" href="https://www.instagram.com/sarkarinama/" target="_blank" rel="noopener">Instagram Join</a>
+  </div>
   <div class="short-box">
     <div class="short-org">Sarkari Nama</div>
     <div class="short-title">SSC GD Syllabus — विषयवार जानकारी</div>
@@ -918,39 +905,35 @@ footer.site a{color:#cbd5e1;display:block;padding:3px 0}
     <div class="short-site">SARKARINAMA.GITHUB.IO</div>
   </div>
   <div class="post-body">
-<p><b>SSC GD Constable</b> pariksha ki taiyaari ke liye syllabus aur exam pattern samajhna sabse pehla kadam hai. Neeche aam jaankari di gayi hai — antim aur pakki jaankari hamesha <b>official notification</b> se hi verify karein, kyunki pattern mein badlaav ho sakta hai.</p>
-<h2>Exam Pattern (Aam Jaankari)</h2>
-<p>Computer Based Pariksha (CBT) mein aam taur par chaar hisse hote hain:</p>
-<table>
+<table class="detail-table"><tr><td><b>SSC GD Constable</b> pariksha ki taiyaari ke liye syllabus aur exam pattern samajhna sabse pehla kadam hai. Neeche aam jaankari di gayi hai — antim aur pakki jaankari hamesha <b>official notification</b> se hi verify karein, kyunki pattern mein badlaav ho sakta hai.</td></tr></table>
+<div class="two-col">
+<div class="two-col-cell"><h2 class="detail-head">Important Dates</h2>
+<table class="detail-table"><tr><td>Pakki tithi official notification / official website par ghoshit hogi — jaari hote hi yahan update kar di jayegi.</td></tr></table></div>
+<div class="two-col-cell"><h2 class="detail-head">Application Fee</h2>
+<table class="detail-table"><tr><td>Iske liye koi alag fees nahi lagti — jaankari official website se muft milti hai.</td></tr></table></div>
+</div>
+<h2 class="detail-head">Syllabus Details</h2>
+<table class="detail-table"><tr><td>Computer Based Pariksha (CBT) mein aam taur par chaar hisse hote hain:</td></tr></table>
+<table class="detail-table">
 <tr><th>Hissa</th><th>Vishay</th></tr>
 <tr><td>Part A</td><td>General Intelligence &amp; Reasoning</td></tr>
 <tr><td>Part B</td><td>General Knowledge &amp; General Awareness</td></tr>
 <tr><td>Part C</td><td>Elementary Mathematics</td></tr>
 <tr><td>Part D</td><td>English / Hindi</td></tr>
 </table>
-<p>Sawaalon ki sankhya, ank aur negative marking ki pakki jaankari official notification mein di hoti hai.</p>
-<h2>Vishayvaar Syllabus</h2>
-<ul>
-<li><b>Reasoning:</b> analogy, coding-decoding, number series, blood relation, direction, aakritiyon par aadharit sawaal.</li>
-<li><b>General Knowledge:</b> Bharat ka itihaas, bhugol, samvidhan, vigyaan, khel aur vartaman ghatnayein (current affairs).</li>
-<li><b>Mathematics:</b> pratishat, laabh-haani, ausat, anupaat, samay-kaam, kshetrafal aadi (dasvin star tak).</li>
-<li><b>English / Hindi:</b> vyakaran, shabdawali, gadyaansh par aadharit sawaal.</li>
-</ul>
-<h2>Taiyaari Kaise Karein?</h2>
-<ol>
-<li>Roz chaaron vishayon ko samay dein, kamzor vishay par zyada dhyaan dein.</li>
-<li>Pichhle saalon ke paper aur mock test samay bandhkar dein.</li>
-<li>Current affairs ke liye roz ki khabrein padhein.</li>
-<li>Sharirik pariksha (PET/PST) ki taiyaari bhi saath-saath karein.</li>
-</ol>
-<p><a class="official-btn" href="https://ssc.gov.in" target="_blank" rel="noopener">SSC Official Website →</a></p>
-<h2>Aksar Poochhe Jaane Wale Sawaal (FAQ)</h2>
-<p class="faq-q">Sawaal: Syllabus kahan se pakka milega?</p>
-<p>Jawaab: SSC ki official website ssc.gov.in par jaari official notification mein poora syllabus diya hota hai.</p>
-<p class="faq-q">Sawaal: Pariksha Hindi mein de sakte hain?</p>
-<p>Jawaab: Aam taur par paper Hindi aur English dono mein hota hai. Pakki jaankari notification mein dekhein.</p>
+<table class="detail-table"><tr><td>Sawaalon ki sankhya, ank aur negative marking ki pakki jaankari official notification mein di hoti hai.</td></tr></table>
+<h2 class="detail-head">Vishayvaar Syllabus</h2>
+<table class="detail-table"><tr><th>Vivaran</th></tr><tr><td><b>Reasoning:</b> analogy, coding-decoding, number series, blood relation, direction, aakritiyon par aadharit sawaal.</td></tr><tr><td><b>General Knowledge:</b> Bharat ka itihaas, bhugol, samvidhan, vigyaan, khel aur vartaman ghatnayein (current affairs).</td></tr><tr><td><b>Mathematics:</b> pratishat, laabh-haani, ausat, anupaat, samay-kaam, kshetrafal aadi (dasvin star tak).</td></tr><tr><td><b>English / Hindi:</b> vyakaran, shabdawali, gadyaansh par aadharit sawaal.</td></tr></table>
+<h2 class="detail-head">Taiyaari Kaise Karein?</h2>
+<table class="detail-table"><tr><th>Vivaran</th></tr><tr><td>Roz chaaron vishayon ko samay dein, kamzor vishay par zyada dhyaan dein.</td></tr><tr><td>Pichhle saalon ke paper aur mock test samay bandhkar dein.</td></tr><tr><td>Current affairs ke liye roz ki khabrein padhein.</td></tr><tr><td>Sharirik pariksha (PET/PST) ki taiyaari bhi saath-saath karein.</td></tr></table>
+<h2 class="detail-head">Some Useful Important Links</h2>
+<table class="detail-table links-table"><tr><td>Download Syllabus / Notification</td><td><a href="https://ssc.gov.in" target="_blank" rel="noopener">Click Here</a></td></tr><tr><td>Official Website</td><td><a href="https://ssc.gov.in" target="_blank" rel="noopener">Click Here</a></td></tr><tr><td>Sarkari Nama Facebook Page</td><td><a href="https://www.facebook.com/SarkariNamaOfficial/" target="_blank" rel="noopener">Click Here</a></td></tr></table>
+<h2 class="detail-head">Aksar Poochhe Jaane Wale Sawaal (FAQ)</h2>
+<table class="detail-table"><tr><td>Sawaal: Syllabus kahan se pakka milega?</td></tr></table>
+<table class="detail-table"><tr><td>Jawaab: SSC ki official website ssc.gov.in par jaari official notification mein poora syllabus diya hota hai.</td></tr></table>
+<table class="detail-table"><tr><td>Sawaal: Pariksha Hindi mein de sakte hain?</td></tr></table>
+<table class="detail-table"><tr><td>Jawaab: Aam taur par paper Hindi aur English dono mein hota hai. Pakki jaankari notification mein dekhein.</td></tr></table>
 <div class="warn-box">⚠️ <b>Scam se savdhaan:</b> Koi bhi sarkari yojana ya bharti ke naam par paise maange to turant samajh jayein ki woh dhokha hai. Aavedan hamesha sirf official website se karein, kisi dalal ko paisa na dein.</div>
-    
   </div>
   <h2 class="section-head" style="border-radius:10px 10px 0 0">Aur Jaankari</h2>
   <div class="update-list"><a class="update-row" href="#cm-kamal-yojana"><span class="u-title">CM Kamal Yojana 2026 — ₹20,000 की सहायता, आवेदन शुरू</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#pm-kisan-samman-nidhi"><span class="u-title">PM Kisan Samman Nidhi — अगली किस्त की तारीख और स्टेटस</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#ayushman-card"><span class="u-title">Ayushman Card — ₹5 लाख तक मुफ़्त इलाज, ऐसे बनवाएँ</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#ssc-gd-constable"><span class="u-title">SSC GD Constable भर्ती — आवेदन, योग्यता और परीक्षा तिथि</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#rrb-ntpc"><span class="u-title">RRB NTPC भर्ती — पद, योग्यता और अंतिम तिथि</span><span class="row-open">Kholo &#8599;</span></a></div>
@@ -960,11 +943,18 @@ footer.site a{color:#cbd5e1;display:block;padding:3px 0}
 <section class="post-view" id="post-rrb-ntpc-syllabus" hidden>
 <div class="post-wrap">
   <a class="back-home" href="#home">&#8592; Wapas Home</a>
-  <table class="info-table">
+  <h1 class="post-big-title">RRB NTPC Syllabus — विषयवार जानकारी</h1>
+  <table class="info-table detail-table">
     <tr><td class="info-label">Name of Post :</td><td class="post-title-cell">RRB NTPC Syllabus — विषयवार जानकारी</td></tr>
     <tr><td class="info-label">Post Date / Update :</td><td>15 December 2026</td></tr>
     <tr><td class="info-label">Category :</td><td>Syllabus</td></tr>
+    <tr><td class="info-label">Short Information :</td><td>RRB NTPC pariksha ki taiyaari ke liye syllabus aur exam pattern samajhna sabse pehla kadam hai. Neeche aam jaankari di gayi hai — antim aur pakki jaankari hamesha official notification se hi verify karein, kyunki pattern mein badlaav ho sakta hai.</td></tr>
   </table>
+  <div class="post-join">
+    <a style="background:#1877f2" href="https://www.facebook.com/SarkariNamaOfficial/" target="_blank" rel="noopener">Facebook Join</a>
+    <a style="background:#c62828" href="https://www.youtube.com/@SarkariNama" target="_blank" rel="noopener">YouTube Join</a>
+    <a style="background:linear-gradient(45deg,#f09433,#e6683c,#dc2743,#cc2366,#bc1888)" href="https://www.instagram.com/sarkarinama/" target="_blank" rel="noopener">Instagram Join</a>
+  </div>
   <div class="short-box">
     <div class="short-org">Sarkari Nama</div>
     <div class="short-title">RRB NTPC Syllabus — विषयवार जानकारी</div>
@@ -972,31 +962,32 @@ footer.site a{color:#cbd5e1;display:block;padding:3px 0}
     <div class="short-site">SARKARINAMA.GITHUB.IO</div>
   </div>
   <div class="post-body">
-<p><b>RRB NTPC</b> pariksha ki taiyaari ke liye syllabus aur exam pattern samajhna sabse pehla kadam hai. Neeche aam jaankari di gayi hai — antim aur pakki jaankari hamesha <b>official notification</b> se hi verify karein, kyunki pattern mein badlaav ho sakta hai.</p>
-<h2>Exam Pattern (Aam Jaankari)</h2>
-<p>Chayan aam taur par Computer Based Test (CBT) ke charanon se hota hai, jismein mukhya vishay hote hain:</p>
-<table>
+<table class="detail-table"><tr><td><b>RRB NTPC</b> pariksha ki taiyaari ke liye syllabus aur exam pattern samajhna sabse pehla kadam hai. Neeche aam jaankari di gayi hai — antim aur pakki jaankari hamesha <b>official notification</b> se hi verify karein, kyunki pattern mein badlaav ho sakta hai.</td></tr></table>
+<div class="two-col">
+<div class="two-col-cell"><h2 class="detail-head">Important Dates</h2>
+<table class="detail-table"><tr><td>Pakki tithi official notification / official website par ghoshit hogi — jaari hote hi yahan update kar di jayegi.</td></tr></table></div>
+<div class="two-col-cell"><h2 class="detail-head">Application Fee</h2>
+<table class="detail-table"><tr><td>Iske liye koi alag fees nahi lagti — jaankari official website se muft milti hai.</td></tr></table></div>
+</div>
+<h2 class="detail-head">Syllabus Details</h2>
+<table class="detail-table"><tr><td>Chayan aam taur par Computer Based Test (CBT) ke charanon se hota hai, jismein mukhya vishay hote hain:</td></tr></table>
+<table class="detail-table">
 <tr><th>Vishay</th><th>Kya Aata Hai</th></tr>
 <tr><td>Mathematics</td><td>Sankhya pranali, pratishat, laabh-haani, samay-kaam, jyamiti aadi</td></tr>
 <tr><td>General Intelligence &amp; Reasoning</td><td>Coding-decoding, series, analogy, syllogism, direction aadi</td></tr>
 <tr><td>General Awareness</td><td>Vartaman ghatnayein, itihaas, bhugol, vigyaan, railways se judi jaankari</td></tr>
 </table>
-<p>Sawaalon ki sankhya, ank, samay aur negative marking ki pakki jaankari official notification mein di hoti hai. Kuch padon ke liye typing / skill test bhi hota hai.</p>
-<h2>Taiyaari Kaise Karein?</h2>
-<ol>
-<li>Roz teeno vishayon ko samay dein, ganit ke sawaal roz abhyaas karein.</li>
-<li>Pichhle saalon ke paper aur mock test samay bandhkar dein.</li>
-<li>Current affairs aur railway se judi jaankari roz padhein.</li>
-<li>Typing wale pad ke liye typing ka abhyaas pehle se shuru karein.</li>
-</ol>
-<p><a class="official-btn" href="https://indianrailways.gov.in" target="_blank" rel="noopener">Indian Railways Official Website →</a></p>
-<h2>Aksar Poochhe Jaane Wale Sawaal (FAQ)</h2>
-<p class="faq-q">Sawaal: Syllabus kahan se pakka milega?</p>
-<p>Jawaab: Railway ki official website aur RRB ke official notification mein poora syllabus diya hota hai.</p>
-<p class="faq-q">Sawaal: Pariksha Hindi mein de sakte hain?</p>
-<p>Jawaab: Aam taur par paper Hindi, English aur kshetriya bhashaon mein hota hai. Pakki jaankari notification mein dekhein.</p>
+<table class="detail-table"><tr><td>Sawaalon ki sankhya, ank, samay aur negative marking ki pakki jaankari official notification mein di hoti hai. Kuch padon ke liye typing / skill test bhi hota hai.</td></tr></table>
+<h2 class="detail-head">Taiyaari Kaise Karein?</h2>
+<table class="detail-table"><tr><th>Vivaran</th></tr><tr><td>Roz teeno vishayon ko samay dein, ganit ke sawaal roz abhyaas karein.</td></tr><tr><td>Pichhle saalon ke paper aur mock test samay bandhkar dein.</td></tr><tr><td>Current affairs aur railway se judi jaankari roz padhein.</td></tr><tr><td>Typing wale pad ke liye typing ka abhyaas pehle se shuru karein.</td></tr></table>
+<h2 class="detail-head">Some Useful Important Links</h2>
+<table class="detail-table links-table"><tr><td>Download Syllabus / Notification</td><td><a href="https://indianrailways.gov.in" target="_blank" rel="noopener">Click Here</a></td></tr><tr><td>Official Website</td><td><a href="https://indianrailways.gov.in" target="_blank" rel="noopener">Click Here</a></td></tr><tr><td>Sarkari Nama Facebook Page</td><td><a href="https://www.facebook.com/SarkariNamaOfficial/" target="_blank" rel="noopener">Click Here</a></td></tr></table>
+<h2 class="detail-head">Aksar Poochhe Jaane Wale Sawaal (FAQ)</h2>
+<table class="detail-table"><tr><td>Sawaal: Syllabus kahan se pakka milega?</td></tr></table>
+<table class="detail-table"><tr><td>Jawaab: Railway ki official website aur RRB ke official notification mein poora syllabus diya hota hai.</td></tr></table>
+<table class="detail-table"><tr><td>Sawaal: Pariksha Hindi mein de sakte hain?</td></tr></table>
+<table class="detail-table"><tr><td>Jawaab: Aam taur par paper Hindi, English aur kshetriya bhashaon mein hota hai. Pakki jaankari notification mein dekhein.</td></tr></table>
 <div class="warn-box">⚠️ <b>Scam se savdhaan:</b> Koi bhi sarkari yojana ya bharti ke naam par paise maange to turant samajh jayein ki woh dhokha hai. Aavedan hamesha sirf official website se karein, kisi dalal ko paisa na dein.</div>
-    
   </div>
   <h2 class="section-head" style="border-radius:10px 10px 0 0">Aur Jaankari</h2>
   <div class="update-list"><a class="update-row" href="#cm-kamal-yojana"><span class="u-title">CM Kamal Yojana 2026 — ₹20,000 की सहायता, आवेदन शुरू</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#pm-kisan-samman-nidhi"><span class="u-title">PM Kisan Samman Nidhi — अगली किस्त की तारीख और स्टेटस</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#ayushman-card"><span class="u-title">Ayushman Card — ₹5 लाख तक मुफ़्त इलाज, ऐसे बनवाएँ</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#ssc-gd-constable"><span class="u-title">SSC GD Constable भर्ती — आवेदन, योग्यता और परीक्षा तिथि</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#rrb-ntpc"><span class="u-title">RRB NTPC भर्ती — पद, योग्यता और अंतिम तिथि</span><span class="row-open">Kholo &#8599;</span></a></div>
@@ -1006,11 +997,18 @@ footer.site a{color:#cbd5e1;display:block;padding:3px 0}
 <section class="post-view" id="post-ssc-gd-exam-date" hidden>
 <div class="post-wrap">
   <a class="back-home" href="#home">&#8592; Wapas Home</a>
-  <table class="info-table">
+  <h1 class="post-big-title">SSC GD परीक्षा तिथि — जानकारी</h1>
+  <table class="info-table detail-table">
     <tr><td class="info-label">Name of Post :</td><td class="post-title-cell">SSC GD परीक्षा तिथि — जानकारी</td></tr>
     <tr><td class="info-label">Post Date / Update :</td><td>15 December 2026</td></tr>
     <tr><td class="info-label">Category :</td><td>Exam Date</td></tr>
+    <tr><td class="info-label">Short Information :</td><td>SSC GD Constable Pariksha Tithi official website par ghoshit hote hi yahan update kar diya jayega. Pariksha ki tithi, shahar (exam city) aur admit card ki jaankari hamesha official website se hi verify karein.</td></tr>
   </table>
+  <div class="post-join">
+    <a style="background:#1877f2" href="https://www.facebook.com/SarkariNamaOfficial/" target="_blank" rel="noopener">Facebook Join</a>
+    <a style="background:#c62828" href="https://www.youtube.com/@SarkariNama" target="_blank" rel="noopener">YouTube Join</a>
+    <a style="background:linear-gradient(45deg,#f09433,#e6683c,#dc2743,#cc2366,#bc1888)" href="https://www.instagram.com/sarkarinama/" target="_blank" rel="noopener">Instagram Join</a>
+  </div>
   <div class="short-box">
     <div class="short-org">Sarkari Nama</div>
     <div class="short-title">SSC GD परीक्षा तिथि — जानकारी</div>
@@ -1018,24 +1016,23 @@ footer.site a{color:#cbd5e1;display:block;padding:3px 0}
     <div class="short-site">SARKARINAMA.GITHUB.IO</div>
   </div>
   <div class="post-body">
-<p><b>SSC GD Constable Pariksha Tithi</b> official website par ghoshit hote hi yahan update kar diya jayega. Pariksha ki tithi, shahar (exam city) aur admit card ki jaankari hamesha official website se hi verify karein.</p>
-<h2>Tithi Kab Ghoshit Hogi?</h2>
-<p>Pakki tithi official website / official notice mein hi ghoshit hoti hai — ghoshit hote hi is page par jaankari update ho jayegi. Kisi afwaah wali tithi par bharosa na karein.</p>
-<h2>Pariksha Se Pehle Dhyaan Dein</h2>
-<ul>
-<li>Admit card samay par download karke print nikaal lein.</li>
-<li>Pariksha kendra ka pata pehle se dekh lein, samay se pehle pahunchein.</li>
-<li>Asal Photo ID (Aadhaar / Voter ID) saath le jayein.</li>
-<li>Admit card par likhe sabhi nirdesh dhyaan se padhein.</li>
-</ul>
-<p><a class="official-btn" href="https://ssc.gov.in" target="_blank" rel="noopener">Official Website Par Jayein →</a></p>
-<h2>Aksar Poochhe Jaane Wale Sawaal (FAQ)</h2>
-<p class="faq-q">Sawaal: Pariksha shahar (exam city) kab pata chalega?</p>
-<p>Jawaab: Aam taur par admit card se pehle official website par exam city ki jaankari di jati hai.</p>
-<p class="faq-q">Sawaal: Tithi badal sakti hai kya?</p>
-<p>Jawaab: Kabhi-kabhi prashasanik karanon se tithi badal sakti hai. Isliye pariksha se pehle official website zaroor check karein.</p>
+<table class="detail-table"><tr><td><b>SSC GD Constable Pariksha Tithi</b> official website par ghoshit hote hi yahan update kar diya jayega. Pariksha ki tithi, shahar (exam city) aur admit card ki jaankari hamesha official website se hi verify karein.</td></tr></table>
+<div class="two-col">
+<div class="two-col-cell"><h2 class="detail-head">Important Dates</h2>
+<table class="detail-table"><tr><td>Pakki tithi official website / official notice mein hi ghoshit hoti hai — ghoshit hote hi is page par jaankari update ho jayegi. Kisi afwaah wali tithi par bharosa na karein.</td></tr></table></div>
+<div class="two-col-cell"><h2 class="detail-head">Application Fee</h2>
+<table class="detail-table"><tr><td>Iske liye koi alag fees nahi lagti — jaankari official website se muft milti hai.</td></tr></table></div>
+</div>
+<h2 class="detail-head">Pariksha Se Pehle Dhyaan Dein</h2>
+<table class="detail-table"><tr><th>Vivaran</th></tr><tr><td>Admit card samay par download karke print nikaal lein.</td></tr><tr><td>Pariksha kendra ka pata pehle se dekh lein, samay se pehle pahunchein.</td></tr><tr><td>Asal Photo ID (Aadhaar / Voter ID) saath le jayein.</td></tr><tr><td>Admit card par likhe sabhi nirdesh dhyaan se padhein.</td></tr></table>
+<h2 class="detail-head">Some Useful Important Links</h2>
+<table class="detail-table links-table"><tr><td>Official Jaankari Dekhein</td><td><a href="https://ssc.gov.in" target="_blank" rel="noopener">Click Here</a></td></tr><tr><td>Official Website</td><td><a href="https://ssc.gov.in" target="_blank" rel="noopener">Click Here</a></td></tr><tr><td>Sarkari Nama Facebook Page</td><td><a href="https://www.facebook.com/SarkariNamaOfficial/" target="_blank" rel="noopener">Click Here</a></td></tr></table>
+<h2 class="detail-head">Aksar Poochhe Jaane Wale Sawaal (FAQ)</h2>
+<table class="detail-table"><tr><td>Sawaal: Pariksha shahar (exam city) kab pata chalega?</td></tr></table>
+<table class="detail-table"><tr><td>Jawaab: Aam taur par admit card se pehle official website par exam city ki jaankari di jati hai.</td></tr></table>
+<table class="detail-table"><tr><td>Sawaal: Tithi badal sakti hai kya?</td></tr></table>
+<table class="detail-table"><tr><td>Jawaab: Kabhi-kabhi prashasanik karanon se tithi badal sakti hai. Isliye pariksha se pehle official website zaroor check karein.</td></tr></table>
 <div class="warn-box">⚠️ <b>Scam se savdhaan:</b> Koi bhi sarkari yojana ya bharti ke naam par paise maange to turant samajh jayein ki woh dhokha hai. Aavedan hamesha sirf official website se karein, kisi dalal ko paisa na dein.</div>
-    
   </div>
   <h2 class="section-head" style="border-radius:10px 10px 0 0">Aur Jaankari</h2>
   <div class="update-list"><a class="update-row" href="#cm-kamal-yojana"><span class="u-title">CM Kamal Yojana 2026 — ₹20,000 की सहायता, आवेदन शुरू</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#pm-kisan-samman-nidhi"><span class="u-title">PM Kisan Samman Nidhi — अगली किस्त की तारीख और स्टेटस</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#ayushman-card"><span class="u-title">Ayushman Card — ₹5 लाख तक मुफ़्त इलाज, ऐसे बनवाएँ</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#ssc-gd-constable"><span class="u-title">SSC GD Constable भर्ती — आवेदन, योग्यता और परीक्षा तिथि</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#rrb-ntpc"><span class="u-title">RRB NTPC भर्ती — पद, योग्यता और अंतिम तिथि</span><span class="row-open">Kholo &#8599;</span></a></div>
@@ -1045,11 +1042,18 @@ footer.site a{color:#cbd5e1;display:block;padding:3px 0}
 <section class="post-view" id="post-rrb-ntpc-exam-date" hidden>
 <div class="post-wrap">
   <a class="back-home" href="#home">&#8592; Wapas Home</a>
-  <table class="info-table">
+  <h1 class="post-big-title">RRB NTPC परीक्षा तिथि — जानकारी</h1>
+  <table class="info-table detail-table">
     <tr><td class="info-label">Name of Post :</td><td class="post-title-cell">RRB NTPC परीक्षा तिथि — जानकारी</td></tr>
     <tr><td class="info-label">Post Date / Update :</td><td>15 December 2026</td></tr>
     <tr><td class="info-label">Category :</td><td>Exam Date</td></tr>
+    <tr><td class="info-label">Short Information :</td><td>RRB NTPC Pariksha Tithi official website par ghoshit hote hi yahan update kar diya jayega. Pariksha ki tithi, shahar (exam city) aur admit card ki jaankari hamesha official website se hi verify karein.</td></tr>
   </table>
+  <div class="post-join">
+    <a style="background:#1877f2" href="https://www.facebook.com/SarkariNamaOfficial/" target="_blank" rel="noopener">Facebook Join</a>
+    <a style="background:#c62828" href="https://www.youtube.com/@SarkariNama" target="_blank" rel="noopener">YouTube Join</a>
+    <a style="background:linear-gradient(45deg,#f09433,#e6683c,#dc2743,#cc2366,#bc1888)" href="https://www.instagram.com/sarkarinama/" target="_blank" rel="noopener">Instagram Join</a>
+  </div>
   <div class="short-box">
     <div class="short-org">Sarkari Nama</div>
     <div class="short-title">RRB NTPC परीक्षा तिथि — जानकारी</div>
@@ -1057,24 +1061,23 @@ footer.site a{color:#cbd5e1;display:block;padding:3px 0}
     <div class="short-site">SARKARINAMA.GITHUB.IO</div>
   </div>
   <div class="post-body">
-<p><b>RRB NTPC Pariksha Tithi</b> official website par ghoshit hote hi yahan update kar diya jayega. Pariksha ki tithi, shahar (exam city) aur admit card ki jaankari hamesha official website se hi verify karein.</p>
-<h2>Tithi Kab Ghoshit Hogi?</h2>
-<p>Pakki tithi official website / official notice mein hi ghoshit hoti hai — ghoshit hote hi is page par jaankari update ho jayegi. Kisi afwaah wali tithi par bharosa na karein.</p>
-<h2>Pariksha Se Pehle Dhyaan Dein</h2>
-<ul>
-<li>Admit card samay par download karke print nikaal lein.</li>
-<li>Pariksha kendra ka pata pehle se dekh lein, samay se pehle pahunchein.</li>
-<li>Asal Photo ID (Aadhaar / Voter ID) saath le jayein.</li>
-<li>Admit card par likhe sabhi nirdesh dhyaan se padhein.</li>
-</ul>
-<p><a class="official-btn" href="https://indianrailways.gov.in" target="_blank" rel="noopener">Official Website Par Jayein →</a></p>
-<h2>Aksar Poochhe Jaane Wale Sawaal (FAQ)</h2>
-<p class="faq-q">Sawaal: Pariksha shahar (exam city) kab pata chalega?</p>
-<p>Jawaab: Aam taur par admit card se pehle official website par exam city ki jaankari di jati hai.</p>
-<p class="faq-q">Sawaal: Tithi badal sakti hai kya?</p>
-<p>Jawaab: Kabhi-kabhi prashasanik karanon se tithi badal sakti hai. Isliye pariksha se pehle official website zaroor check karein.</p>
+<table class="detail-table"><tr><td><b>RRB NTPC Pariksha Tithi</b> official website par ghoshit hote hi yahan update kar diya jayega. Pariksha ki tithi, shahar (exam city) aur admit card ki jaankari hamesha official website se hi verify karein.</td></tr></table>
+<div class="two-col">
+<div class="two-col-cell"><h2 class="detail-head">Important Dates</h2>
+<table class="detail-table"><tr><td>Pakki tithi official website / official notice mein hi ghoshit hoti hai — ghoshit hote hi is page par jaankari update ho jayegi. Kisi afwaah wali tithi par bharosa na karein.</td></tr></table></div>
+<div class="two-col-cell"><h2 class="detail-head">Application Fee</h2>
+<table class="detail-table"><tr><td>Iske liye koi alag fees nahi lagti — jaankari official website se muft milti hai.</td></tr></table></div>
+</div>
+<h2 class="detail-head">Pariksha Se Pehle Dhyaan Dein</h2>
+<table class="detail-table"><tr><th>Vivaran</th></tr><tr><td>Admit card samay par download karke print nikaal lein.</td></tr><tr><td>Pariksha kendra ka pata pehle se dekh lein, samay se pehle pahunchein.</td></tr><tr><td>Asal Photo ID (Aadhaar / Voter ID) saath le jayein.</td></tr><tr><td>Admit card par likhe sabhi nirdesh dhyaan se padhein.</td></tr></table>
+<h2 class="detail-head">Some Useful Important Links</h2>
+<table class="detail-table links-table"><tr><td>Official Jaankari Dekhein</td><td><a href="https://indianrailways.gov.in" target="_blank" rel="noopener">Click Here</a></td></tr><tr><td>Official Website</td><td><a href="https://indianrailways.gov.in" target="_blank" rel="noopener">Click Here</a></td></tr><tr><td>Sarkari Nama Facebook Page</td><td><a href="https://www.facebook.com/SarkariNamaOfficial/" target="_blank" rel="noopener">Click Here</a></td></tr></table>
+<h2 class="detail-head">Aksar Poochhe Jaane Wale Sawaal (FAQ)</h2>
+<table class="detail-table"><tr><td>Sawaal: Pariksha shahar (exam city) kab pata chalega?</td></tr></table>
+<table class="detail-table"><tr><td>Jawaab: Aam taur par admit card se pehle official website par exam city ki jaankari di jati hai.</td></tr></table>
+<table class="detail-table"><tr><td>Sawaal: Tithi badal sakti hai kya?</td></tr></table>
+<table class="detail-table"><tr><td>Jawaab: Kabhi-kabhi prashasanik karanon se tithi badal sakti hai. Isliye pariksha se pehle official website zaroor check karein.</td></tr></table>
 <div class="warn-box">⚠️ <b>Scam se savdhaan:</b> Koi bhi sarkari yojana ya bharti ke naam par paise maange to turant samajh jayein ki woh dhokha hai. Aavedan hamesha sirf official website se karein, kisi dalal ko paisa na dein.</div>
-    
   </div>
   <h2 class="section-head" style="border-radius:10px 10px 0 0">Aur Jaankari</h2>
   <div class="update-list"><a class="update-row" href="#cm-kamal-yojana"><span class="u-title">CM Kamal Yojana 2026 — ₹20,000 की सहायता, आवेदन शुरू</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#pm-kisan-samman-nidhi"><span class="u-title">PM Kisan Samman Nidhi — अगली किस्त की तारीख और स्टेटस</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#ayushman-card"><span class="u-title">Ayushman Card — ₹5 लाख तक मुफ़्त इलाज, ऐसे बनवाएँ</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#ssc-gd-constable"><span class="u-title">SSC GD Constable भर्ती — आवेदन, योग्यता और परीक्षा तिथि</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#rrb-ntpc"><span class="u-title">RRB NTPC भर्ती — पद, योग्यता और अंतिम तिथि</span><span class="row-open">Kholo &#8599;</span></a></div>
@@ -1084,11 +1087,18 @@ footer.site a{color:#cbd5e1;display:block;padding:3px 0}
 <section class="post-view" id="post-iti-admission" hidden>
 <div class="post-wrap">
   <a class="back-home" href="#home">&#8592; Wapas Home</a>
-  <table class="info-table">
+  <h1 class="post-big-title">ITI Admission — ऑनलाइन फॉर्म जानकारी</h1>
+  <table class="info-table detail-table">
     <tr><td class="info-label">Name of Post :</td><td class="post-title-cell">ITI Admission — ऑनलाइन फॉर्म जानकारी</td></tr>
     <tr><td class="info-label">Post Date / Update :</td><td>15 December 2026</td></tr>
     <tr><td class="info-label">Category :</td><td>Admission</td></tr>
+    <tr><td class="info-label">Short Information :</td><td>ITI Admission ki jaankari official website par jaari hote hi yahan update kar diya jayega. ITI mein alag-alag trade (electrician, fitter, welder aadi) mein admission hota hai.</td></tr>
   </table>
+  <div class="post-join">
+    <a style="background:#1877f2" href="https://www.facebook.com/SarkariNamaOfficial/" target="_blank" rel="noopener">Facebook Join</a>
+    <a style="background:#c62828" href="https://www.youtube.com/@SarkariNama" target="_blank" rel="noopener">YouTube Join</a>
+    <a style="background:linear-gradient(45deg,#f09433,#e6683c,#dc2743,#cc2366,#bc1888)" href="https://www.instagram.com/sarkarinama/" target="_blank" rel="noopener">Instagram Join</a>
+  </div>
   <div class="short-box">
     <div class="short-org">Sarkari Nama</div>
     <div class="short-title">ITI Admission — ऑनलाइन फॉर्म जानकारी</div>
@@ -1096,29 +1106,25 @@ footer.site a{color:#cbd5e1;display:block;padding:3px 0}
     <div class="short-site">SARKARINAMA.GITHUB.IO</div>
   </div>
   <div class="post-body">
-<p><b>ITI Admission</b> ki jaankari official website par jaari hote hi yahan update kar diya jayega. ITI mein alag-alag trade (electrician, fitter, welder aadi) mein admission hota hai.</p>
-<h2>Admission Kab Shuru Hoga?</h2>
-<p>Pakki tithi aur form bharne ki antim tithi official website / official notice mein hi ghoshit hoti hai — jaari hote hi is page par jaankari update ho jayegi.</p>
-<h2>Form Bharne Se Pehle Taiyaar Rakhein</h2>
-<ul>
-<li>Marksheet aur zaroori shiksha praman patra</li>
-<li>Aadhaar Card aur photo</li>
-<li>Jaati / aay praman patra (agar laagu ho)</li>
-<li>Chalu mobile number aur email</li>
-</ul>
-<h2>Dhyaan Dein</h2>
-<ul>
-<li>Form hamesha sirf official website se bharein.</li>
-<li>Fees ki raseed surakshit rakhein.</li>
-<li>Counselling / merit list ki jaankari official website par hi dekhein.</li>
-</ul>
-<h2>Aksar Poochhe Jaane Wale Sawaal (FAQ)</h2>
-<p class="faq-q">Sawaal: Admission ke liye yogyata kya hai?</p>
-<p>Jawaab: Yogyata course ke anusaar hoti hai. Pakki jaankari official notice mein di hoti hai — form bharne se pehle woh zaroor padhein.</p>
-<p class="faq-q">Sawaal: Koi seat dilane ke naam par paisa maange to?</p>
-<p>Jawaab: Woh dhokha hai. Admission sirf official prakriya se hota hai, kisi ko paisa na dein.</p>
+<table class="detail-table"><tr><td><b>ITI Admission</b> ki jaankari official website par jaari hote hi yahan update kar diya jayega. ITI mein alag-alag trade (electrician, fitter, welder aadi) mein admission hota hai.</td></tr></table>
+<div class="two-col">
+<div class="two-col-cell"><h2 class="detail-head">Important Dates</h2>
+<table class="detail-table"><tr><td>Pakki tithi aur form bharne ki antim tithi official website / official notice mein hi ghoshit hoti hai — jaari hote hi is page par jaankari update ho jayegi.</td></tr></table></div>
+<div class="two-col-cell"><h2 class="detail-head">Application Fee</h2>
+<table class="detail-table"><tr><td>Fees ki pakki jaankari official notification mein dekhein.</td></tr><tr><td>Online fees jama karke raseed / print zaroor rakhein.</td></tr></table></div>
+</div>
+<h2 class="detail-head">Form Bharne Se Pehle Taiyaar Rakhein</h2>
+<table class="detail-table"><tr><th>Vivaran</th></tr><tr><td>Marksheet aur zaroori shiksha praman patra</td></tr><tr><td>Aadhaar Card aur photo</td></tr><tr><td>Jaati / aay praman patra (agar laagu ho)</td></tr><tr><td>Chalu mobile number aur email</td></tr></table>
+<h2 class="detail-head">Dhyaan Dein</h2>
+<table class="detail-table"><tr><th>Vivaran</th></tr><tr><td>Form hamesha sirf official website se bharein.</td></tr><tr><td>Fees ki raseed surakshit rakhein.</td></tr><tr><td>Counselling / merit list ki jaankari official website par hi dekhein.</td></tr></table>
+<h2 class="detail-head">Some Useful Important Links</h2>
+<table class="detail-table links-table"><tr><td>Apply Online</td><td><a href="https://www.facebook.com/SarkariNamaOfficial/" target="_blank" rel="noopener">Click Here</a></td></tr><tr><td>Download Notification</td><td><a href="https://www.facebook.com/SarkariNamaOfficial/" target="_blank" rel="noopener">Click Here</a></td></tr><tr><td>Facebook Page (Sarkari Nama)</td><td><a href="https://www.facebook.com/SarkariNamaOfficial/" target="_blank" rel="noopener">Click Here</a></td></tr></table>
+<h2 class="detail-head">Aksar Poochhe Jaane Wale Sawaal (FAQ)</h2>
+<table class="detail-table"><tr><td>Sawaal: Admission ke liye yogyata kya hai?</td></tr></table>
+<table class="detail-table"><tr><td>Jawaab: Yogyata course ke anusaar hoti hai. Pakki jaankari official notice mein di hoti hai — form bharne se pehle woh zaroor padhein.</td></tr></table>
+<table class="detail-table"><tr><td>Sawaal: Koi seat dilane ke naam par paisa maange to?</td></tr></table>
+<table class="detail-table"><tr><td>Jawaab: Woh dhokha hai. Admission sirf official prakriya se hota hai, kisi ko paisa na dein.</td></tr></table>
 <div class="warn-box">⚠️ <b>Scam se savdhaan:</b> Koi bhi sarkari yojana ya bharti ke naam par paise maange to turant samajh jayein ki woh dhokha hai. Aavedan hamesha sirf official website se karein, kisi dalal ko paisa na dein.</div>
-    
   </div>
   <h2 class="section-head" style="border-radius:10px 10px 0 0">Aur Jaankari</h2>
   <div class="update-list"><a class="update-row" href="#cm-kamal-yojana"><span class="u-title">CM Kamal Yojana 2026 — ₹20,000 की सहायता, आवेदन शुरू</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#pm-kisan-samman-nidhi"><span class="u-title">PM Kisan Samman Nidhi — अगली किस्त की तारीख और स्टेटस</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#ayushman-card"><span class="u-title">Ayushman Card — ₹5 लाख तक मुफ़्त इलाज, ऐसे बनवाएँ</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#ssc-gd-constable"><span class="u-title">SSC GD Constable भर्ती — आवेदन, योग्यता और परीक्षा तिथि</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#rrb-ntpc"><span class="u-title">RRB NTPC भर्ती — पद, योग्यता और अंतिम तिथि</span><span class="row-open">Kholo &#8599;</span></a></div>
@@ -1128,11 +1134,18 @@ footer.site a{color:#cbd5e1;display:block;padding:3px 0}
 <section class="post-view" id="post-polytechnic-admission" hidden>
 <div class="post-wrap">
   <a class="back-home" href="#home">&#8592; Wapas Home</a>
-  <table class="info-table">
+  <h1 class="post-big-title">Polytechnic Admission — काउंसलिंग जानकारी</h1>
+  <table class="info-table detail-table">
     <tr><td class="info-label">Name of Post :</td><td class="post-title-cell">Polytechnic Admission — काउंसलिंग जानकारी</td></tr>
     <tr><td class="info-label">Post Date / Update :</td><td>15 December 2026</td></tr>
     <tr><td class="info-label">Category :</td><td>Admission</td></tr>
+    <tr><td class="info-label">Short Information :</td><td>Polytechnic Admission ki jaankari official website par jaari hote hi yahan update kar diya jayega. Polytechnic mein diploma course mein admission aam taur par pravesh pariksha / merit ke aadhar par hota hai.</td></tr>
   </table>
+  <div class="post-join">
+    <a style="background:#1877f2" href="https://www.facebook.com/SarkariNamaOfficial/" target="_blank" rel="noopener">Facebook Join</a>
+    <a style="background:#c62828" href="https://www.youtube.com/@SarkariNama" target="_blank" rel="noopener">YouTube Join</a>
+    <a style="background:linear-gradient(45deg,#f09433,#e6683c,#dc2743,#cc2366,#bc1888)" href="https://www.instagram.com/sarkarinama/" target="_blank" rel="noopener">Instagram Join</a>
+  </div>
   <div class="short-box">
     <div class="short-org">Sarkari Nama</div>
     <div class="short-title">Polytechnic Admission — काउंसलिंग जानकारी</div>
@@ -1140,29 +1153,25 @@ footer.site a{color:#cbd5e1;display:block;padding:3px 0}
     <div class="short-site">SARKARINAMA.GITHUB.IO</div>
   </div>
   <div class="post-body">
-<p><b>Polytechnic Admission</b> ki jaankari official website par jaari hote hi yahan update kar diya jayega. Polytechnic mein diploma course mein admission aam taur par pravesh pariksha / merit ke aadhar par hota hai.</p>
-<h2>Admission Kab Shuru Hoga?</h2>
-<p>Pakki tithi aur form bharne ki antim tithi official website / official notice mein hi ghoshit hoti hai — jaari hote hi is page par jaankari update ho jayegi.</p>
-<h2>Form Bharne Se Pehle Taiyaar Rakhein</h2>
-<ul>
-<li>Marksheet aur zaroori shiksha praman patra</li>
-<li>Aadhaar Card aur photo</li>
-<li>Jaati / aay praman patra (agar laagu ho)</li>
-<li>Chalu mobile number aur email</li>
-</ul>
-<h2>Dhyaan Dein</h2>
-<ul>
-<li>Form hamesha sirf official website se bharein.</li>
-<li>Fees ki raseed surakshit rakhein.</li>
-<li>Counselling / merit list ki jaankari official website par hi dekhein.</li>
-</ul>
-<h2>Aksar Poochhe Jaane Wale Sawaal (FAQ)</h2>
-<p class="faq-q">Sawaal: Admission ke liye yogyata kya hai?</p>
-<p>Jawaab: Yogyata course ke anusaar hoti hai. Pakki jaankari official notice mein di hoti hai — form bharne se pehle woh zaroor padhein.</p>
-<p class="faq-q">Sawaal: Koi seat dilane ke naam par paisa maange to?</p>
-<p>Jawaab: Woh dhokha hai. Admission sirf official prakriya se hota hai, kisi ko paisa na dein.</p>
+<table class="detail-table"><tr><td><b>Polytechnic Admission</b> ki jaankari official website par jaari hote hi yahan update kar diya jayega. Polytechnic mein diploma course mein admission aam taur par pravesh pariksha / merit ke aadhar par hota hai.</td></tr></table>
+<div class="two-col">
+<div class="two-col-cell"><h2 class="detail-head">Important Dates</h2>
+<table class="detail-table"><tr><td>Pakki tithi aur form bharne ki antim tithi official website / official notice mein hi ghoshit hoti hai — jaari hote hi is page par jaankari update ho jayegi.</td></tr></table></div>
+<div class="two-col-cell"><h2 class="detail-head">Application Fee</h2>
+<table class="detail-table"><tr><td>Fees ki pakki jaankari official notification mein dekhein.</td></tr><tr><td>Online fees jama karke raseed / print zaroor rakhein.</td></tr></table></div>
+</div>
+<h2 class="detail-head">Form Bharne Se Pehle Taiyaar Rakhein</h2>
+<table class="detail-table"><tr><th>Vivaran</th></tr><tr><td>Marksheet aur zaroori shiksha praman patra</td></tr><tr><td>Aadhaar Card aur photo</td></tr><tr><td>Jaati / aay praman patra (agar laagu ho)</td></tr><tr><td>Chalu mobile number aur email</td></tr></table>
+<h2 class="detail-head">Dhyaan Dein</h2>
+<table class="detail-table"><tr><th>Vivaran</th></tr><tr><td>Form hamesha sirf official website se bharein.</td></tr><tr><td>Fees ki raseed surakshit rakhein.</td></tr><tr><td>Counselling / merit list ki jaankari official website par hi dekhein.</td></tr></table>
+<h2 class="detail-head">Some Useful Important Links</h2>
+<table class="detail-table links-table"><tr><td>Apply Online</td><td><a href="https://www.facebook.com/SarkariNamaOfficial/" target="_blank" rel="noopener">Click Here</a></td></tr><tr><td>Download Notification</td><td><a href="https://www.facebook.com/SarkariNamaOfficial/" target="_blank" rel="noopener">Click Here</a></td></tr><tr><td>Facebook Page (Sarkari Nama)</td><td><a href="https://www.facebook.com/SarkariNamaOfficial/" target="_blank" rel="noopener">Click Here</a></td></tr></table>
+<h2 class="detail-head">Aksar Poochhe Jaane Wale Sawaal (FAQ)</h2>
+<table class="detail-table"><tr><td>Sawaal: Admission ke liye yogyata kya hai?</td></tr></table>
+<table class="detail-table"><tr><td>Jawaab: Yogyata course ke anusaar hoti hai. Pakki jaankari official notice mein di hoti hai — form bharne se pehle woh zaroor padhein.</td></tr></table>
+<table class="detail-table"><tr><td>Sawaal: Koi seat dilane ke naam par paisa maange to?</td></tr></table>
+<table class="detail-table"><tr><td>Jawaab: Woh dhokha hai. Admission sirf official prakriya se hota hai, kisi ko paisa na dein.</td></tr></table>
 <div class="warn-box">⚠️ <b>Scam se savdhaan:</b> Koi bhi sarkari yojana ya bharti ke naam par paise maange to turant samajh jayein ki woh dhokha hai. Aavedan hamesha sirf official website se karein, kisi dalal ko paisa na dein.</div>
-    
   </div>
   <h2 class="section-head" style="border-radius:10px 10px 0 0">Aur Jaankari</h2>
   <div class="update-list"><a class="update-row" href="#cm-kamal-yojana"><span class="u-title">CM Kamal Yojana 2026 — ₹20,000 की सहायता, आवेदन शुरू</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#pm-kisan-samman-nidhi"><span class="u-title">PM Kisan Samman Nidhi — अगली किस्त की तारीख और स्टेटस</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#ayushman-card"><span class="u-title">Ayushman Card — ₹5 लाख तक मुफ़्त इलाज, ऐसे बनवाएँ</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#ssc-gd-constable"><span class="u-title">SSC GD Constable भर्ती — आवेदन, योग्यता और परीक्षा तिथि</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#rrb-ntpc"><span class="u-title">RRB NTPC भर्ती — पद, योग्यता और अंतिम तिथि</span><span class="row-open">Kholo &#8599;</span></a></div>

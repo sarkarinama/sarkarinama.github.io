@@ -354,6 +354,33 @@ header+.join-bar{display:none!important}.join-btn{box-shadow:0 4px 0 rgba(0,0,0,
 .join-fb { background: linear-gradient(145deg, #4c7dcc, #2d5aa8); }
 .join-yt { background: linear-gradient(145deg, #ff4e45, #c00); }
 </style>
+<style>
+/* Post page (blog-post layout, theme colours) */
+.post-wrap{max-width:900px;margin:18px auto;padding:0 14px}
+.post-card{background:#fff;border-radius:10px;box-shadow:0 2px 10px rgba(18,41,77,.12);padding:26px 28px;border-top:5px solid #F59E0B}
+.post-cat{display:inline-block;background:#1A3A6B;color:#fff;font-weight:700;font-size:13px;padding:4px 14px;border-radius:20px;margin-bottom:12px}
+.post-title{color:#12294D;font-size:28px;line-height:1.35;margin:0 0 8px}
+.post-meta{color:#5b6b80;font-size:13.5px;border-bottom:1px dashed #c9d4e4;padding-bottom:12px;margin-bottom:16px}
+.post-body{font-size:16.5px;line-height:1.85;color:#22314a}
+.post-body h2{color:#1A3A6B;font-size:21px;margin:26px 0 8px;border-left:5px solid #F59E0B;padding-left:10px}
+.post-body ul,.post-body ol{margin:6px 0 14px 22px}
+.post-body li{margin-bottom:6px}
+.post-body table{width:100%;border-collapse:collapse;margin:10px 0 16px}
+.post-body th,.post-body td{border:1px solid #c9d4e4;padding:9px 12px;text-align:left;font-size:15.5px}
+.post-body th{background:#1A3A6B;color:#fff}
+.post-body tr:nth-child(even) td{background:#EEF2F7}
+.official-btn{display:inline-block;background:linear-gradient(180deg,#ffb42e,#F59E0B);color:#12294D!important;font-weight:800;padding:12px 26px;border-radius:8px;text-decoration:none;box-shadow:0 4px 0 #b96f00;margin:10px 0}
+.warn-box{background:#fff8e1;border-left:5px solid #F59E0B;padding:14px 16px;border-radius:6px;margin:20px 0}
+.faq-q{font-weight:800;color:#12294D;margin-top:16px}
+.more-posts{margin-top:26px}
+.more-posts .update-row{margin-bottom:8px}
+.back-home{display:inline-block;margin:16px 0 4px;font-weight:800;color:#1A3A6B;text-decoration:none}
+@media(max-width:640px){.post-card{padding:18px 16px}.post-title{font-size:22px}}
+
+/* Single-page views */
+.post-view[hidden],#homeView[hidden]{display:none!important}
+.back-home-bottom{display:inline-block;margin:22px 0 10px;background:#1A3A6B;color:#fff!important;padding:11px 24px;border-radius:8px}
+</style>
 </head>
 <body>
 <div id="progressBar"></div>
@@ -393,7 +420,7 @@ header+.join-bar{display:none!important}.join-btn{box-shadow:0 4px 0 rgba(0,0,0,
   <div class="container">
     <button aria-label="Menu" class="nav-toggle" id="navToggle">&#9776;</button>
     <ul class="nav-list" id="navList">
-      <li><a href="index.html">Home</a></li>
+      <li><a href="#home">Home</a></li>
       <li><a href="#jobs">Latest Jobs</a></li>
       <li><a href="#yojana">Sarkari Yojana</a></li>
       <li><a href="#admit">Admit Card</a></li>
@@ -405,29 +432,30 @@ header+.join-bar{display:none!important}.join-btn{box-shadow:0 4px 0 rgba(0,0,0,
 </nav>
 
 <!-- Ticker -->
+<div id="homeView">
 <div class="ticker-wrap">
   <div class="container ticker">
     <span class="ticker-label">📢 Latest Updates</span>
-    <div class="ticker-view"><div class="ticker-track" id="tickerTrack"><a href="cm-kamal-yojana.html">CM Kamal Yojana 2026 — ₹20,000 की सहायता, आवेदन शुरू</a><a href="pm-kisan-samman-nidhi.html">PM Kisan Samman Nidhi — अगली किस्त की तारीख और स्टेटस</a><a href="ayushman-card.html">Ayushman Card — ₹5 लाख तक मुफ़्त इलाज, ऐसे बनवाएँ</a><a href="ssc-gd-constable.html">SSC GD Constable भर्ती — आवेदन, योग्यता और परीक्षा तिथि</a><a href="rrb-ntpc.html">RRB NTPC भर्ती — पद, योग्यता और अंतिम तिथि</a><a href="ladli-behna-yojana.html">Ladli Behna Yojana — हर महीने ₹1,250, पात्रता देखें</a><a href="cm-kamal-yojana.html">CM Kamal Yojana 2026 — ₹20,000 की सहायता, आवेदन शुरू</a><a href="pm-kisan-samman-nidhi.html">PM Kisan Samman Nidhi — अगली किस्त की तारीख और स्टेटस</a><a href="ayushman-card.html">Ayushman Card — ₹5 लाख तक मुफ़्त इलाज, ऐसे बनवाएँ</a><a href="ssc-gd-constable.html">SSC GD Constable भर्ती — आवेदन, योग्यता और परीक्षा तिथि</a><a href="rrb-ntpc.html">RRB NTPC भर्ती — पद, योग्यता और अंतिम तिथि</a><a href="ladli-behna-yojana.html">Ladli Behna Yojana — हर महीने ₹1,250, पात्रता देखें</a></div></div>
+    <div class="ticker-view"><div class="ticker-track" id="tickerTrack"><a href="#cm-kamal-yojana">CM Kamal Yojana 2026 — ₹20,000 की सहायता, आवेदन शुरू</a><a href="#pm-kisan-samman-nidhi">PM Kisan Samman Nidhi — अगली किस्त की तारीख और स्टेटस</a><a href="#ayushman-card">Ayushman Card — ₹5 लाख तक मुफ़्त इलाज, ऐसे बनवाएँ</a><a href="#ssc-gd-constable">SSC GD Constable भर्ती — आवेदन, योग्यता और परीक्षा तिथि</a><a href="#rrb-ntpc">RRB NTPC भर्ती — पद, योग्यता और अंतिम तिथि</a><a href="#ladli-behna-yojana">Ladli Behna Yojana — हर महीने ₹1,250, पात्रता देखें</a><a href="#cm-kamal-yojana">CM Kamal Yojana 2026 — ₹20,000 की सहायता, आवेदन शुरू</a><a href="#pm-kisan-samman-nidhi">PM Kisan Samman Nidhi — अगली किस्त की तारीख और स्टेटस</a><a href="#ayushman-card">Ayushman Card — ₹5 लाख तक मुफ़्त इलाज, ऐसे बनवाएँ</a><a href="#ssc-gd-constable">SSC GD Constable भर्ती — आवेदन, योग्यता और परीक्षा तिथि</a><a href="#rrb-ntpc">RRB NTPC भर्ती — पद, योग्यता और अंतिम तिथि</a><a href="#ladli-behna-yojana">Ladli Behna Yojana — हर महीने ₹1,250, पात्रता देखें</a></div></div>
   </div>
 </div>
 
 <!-- Colorful quick boxes -->
 <div class="quick-jobs-wrap container">
-  <div class="quick-jobs-grid" id="quickJobsGrid"><a class="quick-job-box" style="background:#1565C0" href="cm-kamal-yojana.html">CM Kamal Yojana 2026 — ₹20,000 की सहायता, आवेदन शुरू</a><a class="quick-job-box" style="background:#2E7D32" href="pm-kisan-samman-nidhi.html">PM Kisan Samman Nidhi — अगली किस्त की तारीख और स्टेटस</a><a class="quick-job-box" style="background:#C62828" href="ayushman-card.html">Ayushman Card — ₹5 लाख तक मुफ़्त इलाज, ऐसे बनवाएँ</a><a class="quick-job-box" style="background:#6A1B9A" href="ssc-gd-constable.html">SSC GD Constable भर्ती — आवेदन, योग्यता और परीक्षा तिथि</a><a class="quick-job-box" style="background:#00838F" href="rrb-ntpc.html">RRB NTPC भर्ती — पद, योग्यता और अंतिम तिथि</a><a class="quick-job-box" style="background:#C2410C" href="ladli-behna-yojana.html">Ladli Behna Yojana — हर महीने ₹1,250, पात्रता देखें</a><a class="quick-job-box" style="background:#3E6B22" href="#jobs">सरकारी नौकरी — ताज़ा भर्ती अपडेट</a><a class="quick-job-box" style="background:#1A3A6B" href="#admit">एडमिट कार्ड व रिज़ल्ट — सबसे पहले</a></div>
+  <div class="quick-jobs-grid" id="quickJobsGrid"><a class="quick-job-box" style="background:#1565C0" href="#cm-kamal-yojana">CM Kamal Yojana 2026 — ₹20,000 की सहायता, आवेदन शुरू</a><a class="quick-job-box" style="background:#2E7D32" href="#pm-kisan-samman-nidhi">PM Kisan Samman Nidhi — अगली किस्त की तारीख और स्टेटस</a><a class="quick-job-box" style="background:#C62828" href="#ayushman-card">Ayushman Card — ₹5 लाख तक मुफ़्त इलाज, ऐसे बनवाएँ</a><a class="quick-job-box" style="background:#6A1B9A" href="#ssc-gd-constable">SSC GD Constable भर्ती — आवेदन, योग्यता और परीक्षा तिथि</a><a class="quick-job-box" style="background:#00838F" href="#rrb-ntpc">RRB NTPC भर्ती — पद, योग्यता और अंतिम तिथि</a><a class="quick-job-box" style="background:#C2410C" href="#ladli-behna-yojana">Ladli Behna Yojana — हर महीने ₹1,250, पात्रता देखें</a><a class="quick-job-box" style="background:#3E6B22" href="#jobs">सरकारी नौकरी — ताज़ा भर्ती अपडेट</a><a class="quick-job-box" style="background:#1A3A6B" href="#admit">एडमिट कार्ड व रिज़ल्ट — सबसे पहले</a></div>
 </div>
 
 <!-- Job columns (homepage) -->
 <div class="job-columns container" role="main">
   <div class="col-grid" id="results">
-    <div class="job-col"><h2 class="col-head col-results">📊 Results</h2><ul class="col-list"><li><a href="ssc-gd-constable.html"><span>SSC GD Result — स्कोरकार्ड डाउनलोड करें</span></a></li><li><a href="rrb-ntpc.html"><span>RRB NTPC Result — मेरिट लिस्ट देखें</span></a></li><li><a href="#results"><span>UP Police Result — कट-ऑफ जारी</span></a></li><li><a href="#results"><span>Board Result 2026 — रोल नंबर से देखें</span></a></li><li><a href="#results"><span>CTET Result — सर्टिफिकेट डाउनलोड</span></a></li></ul><a class="col-more" href="#results">View All Results &#8594;</a></div>
-    <div id="admit" style="display:contents"><div class="job-col"><h2 class="col-head col-admit">🎫 Admit Card</h2><ul class="col-list"><li><a href="ssc-gd-constable.html"><span>SSC GD Admit Card — डाउनलोड लिंक</span></a></li><li><a href="rrb-ntpc.html"><span>RRB NTPC Admit Card — परीक्षा शहर देखें</span></a></li><li><a href="#admit"><span>UP Police Admit Card जारी</span></a></li><li><a href="#admit"><span>CTET Admit Card — हॉल टिकट</span></a></li><li><a href="#admit"><span>Army Agniveer Admit Card</span></a></li></ul><a class="col-more" href="#admit">View All Admit Cards &#8594;</a></div></div>
-    <div id="jobs" style="display:contents"><div class="job-col"><h2 class="col-head col-jobs">💼 Latest Jobs</h2><ul class="col-list"><li><a href="ssc-gd-constable.html"><span>SSC GD Constable भर्ती 2026</span></a></li><li><a href="rrb-ntpc.html"><span>RRB NTPC भर्ती — ऑनलाइन आवेदन</span></a></li><li><a href="#jobs"><span>UP Police Constable भर्ती</span></a></li><li><a href="#jobs"><span>Army Agniveer Rally भर्ती</span></a></li><li><a href="#jobs"><span>Bank Clerk भर्ती — आवेदन शुरू</span></a></li></ul><a class="col-more" href="#jobs">View All Jobs &#8594;</a><h2 class="col-head col-admission" id="yojana">🏠 Sarkari Yojana</h2><ul class="col-list"><li><a href="cm-kamal-yojana.html"><span>CM Kamal Yojana 2026 — ₹20,000 की सहायता, आवेदन शुरू</span></a></li><li><a href="pm-kisan-samman-nidhi.html"><span>PM Kisan Samman Nidhi — अगली किस्त की तारीख और स्टेटस</span></a></li><li><a href="ayushman-card.html"><span>Ayushman Card — ₹5 लाख तक मुफ़्त इलाज, ऐसे बनवाएँ</span></a></li><li><a href="ladli-behna-yojana.html"><span>Ladli Behna Yojana — हर महीने ₹1,250, पात्रता देखें</span></a></li><li><a href="#yojana"><span>PM Awas Yojana — लिस्ट में नाम देखें</span></a></li></ul><a class="col-more" href="#yojana">View All Yojana &#8594;</a></div></div>
+    <div class="job-col"><h2 class="col-head col-results">📊 Results</h2><ul class="col-list"><li><a href="#ssc-gd-constable"><span>SSC GD Result — स्कोरकार्ड डाउनलोड करें</span></a></li><li><a href="#rrb-ntpc"><span>RRB NTPC Result — मेरिट लिस्ट देखें</span></a></li><li><a href="#results"><span>UP Police Result — कट-ऑफ जारी</span></a></li><li><a href="#results"><span>Board Result 2026 — रोल नंबर से देखें</span></a></li><li><a href="#results"><span>CTET Result — सर्टिफिकेट डाउनलोड</span></a></li></ul><a class="col-more" href="#results">View All Results &#8594;</a></div>
+    <div id="admit" style="display:contents"><div class="job-col"><h2 class="col-head col-admit">🎫 Admit Card</h2><ul class="col-list"><li><a href="#ssc-gd-constable"><span>SSC GD Admit Card — डाउनलोड लिंक</span></a></li><li><a href="#rrb-ntpc"><span>RRB NTPC Admit Card — परीक्षा शहर देखें</span></a></li><li><a href="#admit"><span>UP Police Admit Card जारी</span></a></li><li><a href="#admit"><span>CTET Admit Card — हॉल टिकट</span></a></li><li><a href="#admit"><span>Army Agniveer Admit Card</span></a></li></ul><a class="col-more" href="#admit">View All Admit Cards &#8594;</a></div></div>
+    <div id="jobs" style="display:contents"><div class="job-col"><h2 class="col-head col-jobs">💼 Latest Jobs</h2><ul class="col-list"><li><a href="#ssc-gd-constable"><span>SSC GD Constable भर्ती 2026</span></a></li><li><a href="#rrb-ntpc"><span>RRB NTPC भर्ती — ऑनलाइन आवेदन</span></a></li><li><a href="#jobs"><span>UP Police Constable भर्ती</span></a></li><li><a href="#jobs"><span>Army Agniveer Rally भर्ती</span></a></li><li><a href="#jobs"><span>Bank Clerk भर्ती — आवेदन शुरू</span></a></li></ul><a class="col-more" href="#jobs">View All Jobs &#8594;</a><h2 class="col-head col-admission" id="yojana">🏠 Sarkari Yojana</h2><ul class="col-list"><li><a href="#cm-kamal-yojana"><span>CM Kamal Yojana 2026 — ₹20,000 की सहायता, आवेदन शुरू</span></a></li><li><a href="#pm-kisan-samman-nidhi"><span>PM Kisan Samman Nidhi — अगली किस्त की तारीख और स्टेटस</span></a></li><li><a href="#ayushman-card"><span>Ayushman Card — ₹5 लाख तक मुफ़्त इलाज, ऐसे बनवाएँ</span></a></li><li><a href="#ladli-behna-yojana"><span>Ladli Behna Yojana — हर महीने ₹1,250, पात्रता देखें</span></a></li><li><a href="#yojana"><span>PM Awas Yojana — लिस्ट में नाम देखें</span></a></li></ul><a class="col-more" href="#yojana">View All Yojana &#8594;</a></div></div>
   </div>
   <div class="col-grid" id="answerkey">
-    <div class="job-col"><h2 class="col-head col-answerkey">🔑 Answer Key</h2><ul class="col-list"><li><a href="ssc-gd-constable.html"><span>SSC GD Answer Key जारी</span></a></li><li><a href="rrb-ntpc.html"><span>RRB NTPC Answer Key — आपत्ति दर्ज करें</span></a></li><li><a href="#answerkey"><span>UP Police Answer Key PDF</span></a></li><li><a href="#answerkey"><span>CTET Answer Key — पेपर 1 व 2</span></a></li></ul><a class="col-more" href="#answerkey">View All Answer Keys &#8594;</a></div>
-    <div id="syllabus" style="display:contents"><div class="job-col"><h2 class="col-head col-syllabus">📚 Syllabus</h2><ul class="col-list"><li><a href="ssc-gd-constable.html"><span>SSC GD Syllabus — विषयवार अंक</span></a></li><li><a href="rrb-ntpc.html"><span>RRB NTPC Syllabus PDF</span></a></li><li><a href="#syllabus"><span>UP Police Syllabus 2026</span></a></li><li><a href="#syllabus"><span>CTET Syllabus — पेपर पैटर्न</span></a></li></ul><a class="col-more" href="#syllabus">View All Syllabus</a></div></div>
-    <div class="job-col"><h2 class="col-head col-admission" id="admission">🎓 Admission</h2><ul class="col-list"><li><a href="#admission"><span>ITI Admission 2026 — ऑनलाइन फॉर्म</span></a></li><li><a href="#admission"><span>Polytechnic Admission — काउंसलिंग</span></a></li><li><a href="#admission"><span>B.Ed Admission — प्रवेश परीक्षा</span></a></li><li><a href="#admission"><span>Nursing Admission — GNM/ANM</span></a></li></ul><a class="col-more" href="#admission">View All Admissions</a><h2 class="col-head col-diet" id="examdate">📅 Exam Date</h2><ul class="col-list"><li><a href="ssc-gd-constable.html"><span>SSC GD परीक्षा तिथि घोषित</span></a></li><li><a href="rrb-ntpc.html"><span>RRB NTPC CBT तिथि देखें</span></a></li><li><a href="#examdate"><span>UP Police परीक्षा कैलेंडर</span></a></li><li><a href="#examdate"><span>CTET परीक्षा तिथि 2026</span></a></li></ul><a class="col-more" href="#examdate">View All Exam Dates</a></div>
+    <div class="job-col"><h2 class="col-head col-answerkey">🔑 Answer Key</h2><ul class="col-list"><li><a href="#ssc-gd-constable"><span>SSC GD Answer Key जारी</span></a></li><li><a href="#rrb-ntpc"><span>RRB NTPC Answer Key — आपत्ति दर्ज करें</span></a></li><li><a href="#answerkey"><span>UP Police Answer Key PDF</span></a></li><li><a href="#answerkey"><span>CTET Answer Key — पेपर 1 व 2</span></a></li></ul><a class="col-more" href="#answerkey">View All Answer Keys &#8594;</a></div>
+    <div id="syllabus" style="display:contents"><div class="job-col"><h2 class="col-head col-syllabus">📚 Syllabus</h2><ul class="col-list"><li><a href="#ssc-gd-constable"><span>SSC GD Syllabus — विषयवार अंक</span></a></li><li><a href="#rrb-ntpc"><span>RRB NTPC Syllabus PDF</span></a></li><li><a href="#syllabus"><span>UP Police Syllabus 2026</span></a></li><li><a href="#syllabus"><span>CTET Syllabus — पेपर पैटर्न</span></a></li></ul><a class="col-more" href="#syllabus">View All Syllabus</a></div></div>
+    <div class="job-col"><h2 class="col-head col-admission" id="admission">🎓 Admission</h2><ul class="col-list"><li><a href="#admission"><span>ITI Admission 2026 — ऑनलाइन फॉर्म</span></a></li><li><a href="#admission"><span>Polytechnic Admission — काउंसलिंग</span></a></li><li><a href="#admission"><span>B.Ed Admission — प्रवेश परीक्षा</span></a></li><li><a href="#admission"><span>Nursing Admission — GNM/ANM</span></a></li></ul><a class="col-more" href="#admission">View All Admissions</a><h2 class="col-head col-diet" id="examdate">📅 Exam Date</h2><ul class="col-list"><li><a href="#ssc-gd-constable"><span>SSC GD परीक्षा तिथि घोषित</span></a></li><li><a href="#rrb-ntpc"><span>RRB NTPC CBT तिथि देखें</span></a></li><li><a href="#examdate"><span>UP Police परीक्षा कैलेंडर</span></a></li><li><a href="#examdate"><span>CTET परीक्षा तिथि 2026</span></a></li></ul><a class="col-more" href="#examdate">View All Exam Dates</a></div>
   </div>
 </div>
 
@@ -440,11 +468,378 @@ header+.join-bar{display:none!important}.join-btn{box-shadow:0 4px 0 rgba(0,0,0,
 <div class="content-wrap">
   <main class="main-col" style="width:100%;">
     <h2 class="section-title">Posts</h2>
-    <div class="update-list" id="updateList"><a class="update-row" href="cm-kamal-yojana.html"><span class="u-bullet">&#9656;</span><span class="u-title">CM Kamal Yojana 2026 — ₹20,000 की सहायता, आवेदन शुरू</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="pm-kisan-samman-nidhi.html"><span class="u-bullet">&#9656;</span><span class="u-title">PM Kisan Samman Nidhi — अगली किस्त की तारीख और स्टेटस</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="ayushman-card.html"><span class="u-bullet">&#9656;</span><span class="u-title">Ayushman Card — ₹5 लाख तक मुफ़्त इलाज, ऐसे बनवाएँ</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="ssc-gd-constable.html"><span class="u-bullet">&#9656;</span><span class="u-title">SSC GD Constable भर्ती — आवेदन, योग्यता और परीक्षा तिथि</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="rrb-ntpc.html"><span class="u-bullet">&#9656;</span><span class="u-title">RRB NTPC भर्ती — पद, योग्यता और अंतिम तिथि</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="ladli-behna-yojana.html"><span class="u-bullet">&#9656;</span><span class="u-title">Ladli Behna Yojana — हर महीने ₹1,250, पात्रता देखें</span><span class="row-open">Kholo &#8599;</span></a></div>
+    <div class="update-list" id="updateList"><a class="update-row" href="#cm-kamal-yojana"><span class="u-bullet">&#9656;</span><span class="u-title">CM Kamal Yojana 2026 — ₹20,000 की सहायता, आवेदन शुरू</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#pm-kisan-samman-nidhi"><span class="u-bullet">&#9656;</span><span class="u-title">PM Kisan Samman Nidhi — अगली किस्त की तारीख और स्टेटस</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#ayushman-card"><span class="u-bullet">&#9656;</span><span class="u-title">Ayushman Card — ₹5 लाख तक मुफ़्त इलाज, ऐसे बनवाएँ</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#ssc-gd-constable"><span class="u-bullet">&#9656;</span><span class="u-title">SSC GD Constable भर्ती — आवेदन, योग्यता और परीक्षा तिथि</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#rrb-ntpc"><span class="u-bullet">&#9656;</span><span class="u-title">RRB NTPC भर्ती — पद, योग्यता और अंतिम तिथि</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#ladli-behna-yojana"><span class="u-bullet">&#9656;</span><span class="u-title">Ladli Behna Yojana — हर महीने ₹1,250, पात्रता देखें</span><span class="row-open">Kholo &#8599;</span></a></div>
     <div class="disclaimer" id="disclaimer">⚠️ <b>Disclaimer:</b> यहाँ दी गई जानकारी केवल सूचना के लिए है। आवेदन से पहले हमेशा आधिकारिक नोटिफिकेशन (official notification) ज़रूर पढ़ें और वहीं से सत्यापित करें। किसी भी भर्ती या योजना के नाम पर पैसे माँगने वालों से सावधान रहें — सरकारी आवेदन में कोई दलाल नहीं होता।</div>
   </main>
 </div>
 
+</div>
+<section class="post-view" id="post-cm-kamal-yojana" hidden>
+<div class="post-wrap">
+  <a class="back-home" href="#home">&#8592; Wapas Home</a>
+  <article class="post-card">
+    <span class="post-cat">Sarkari Yojana</span>
+    <h1 class="post-title">CM Kamal Yojana 2026 — ₹20,000 की सहायता, आवेदन शुरू</h1>
+    <div class="post-meta">📅 15 December 2026 &nbsp;|&nbsp; ✍️ Sarkari Nama &nbsp;|&nbsp; 🏷️ Sarkari Yojana</div>
+    <div class="post-body">
+
+<p><b>CM Kamal Yojana</b> ke tahat patra parivaron ko kul <b>₹20,000 ki sahayata</b> do kishton mein di jayegi. Iske saath <b>₹5 lakh se ₹10 lakh tak ka byaaj-mukt (interest-free) loan</b> lene ki suvidha bhi yojana mein shamil hai, taaki log apna kaam-dhanda shuru ya badha sakein.</p>
+<h2>Kitna Milega?</h2>
+<table>
+<tr><th>Sahayata</th><th>Vivaran</th></tr>
+<tr><td>Pehli kist</td><td>₹10,000 — 25 December 2026 se pehle</td></tr>
+<tr><td>Dusri kist</td><td>₹10,000 — skill training poori karne ke baad</td></tr>
+<tr><td>Loan</td><td>₹5–10 lakh tak byaaj-mukt loan ki suvidha</td></tr>
+</table>
+<h2>Kis Ko Milega? (Patrata)</h2>
+<ul>
+<li>Aavedak ki umar <b>18 se 60 saal</b> ke beech honi chahiye.</li>
+<li>Aavedak ka naam <b>matdata suchi (voter list)</b> mein hona chahiye.</li>
+<li>Ek parivar se <b>sirf ek sadasya</b> hi yojana ka laabh le sakta hai.</li>
+</ul>
+<h2>Zaroori Documents</h2>
+<ul>
+<li><b>Aadhaar Card</b></li>
+<li><b>Voter ID</b>, ya voter list mein naam judwane ke liye bhare gaye <b>Form-6 ki raseed (receipt)</b></li>
+</ul>
+<p>Sirf yehi do documents chahiye — isse zyada koi kagaz maange to savdhaan ho jayein.</p>
+<h2>Kaise Apply Karein? (Step by Step)</h2>
+<ol>
+<li>Yojana ke <b>official portal</b> par jayein (link neeche diya hai).</li>
+<li>Apna mobile number daalkar registration karein — registration <b>15 December 2026</b> se shuru hai.</li>
+<li>Aadhaar aur Voter ID / Form-6 raseed ki jaankari bharein.</li>
+<li>Form submit karke registration number note kar lein.</li>
+<li>Patrata jaanch ke baad pehli kist seedhe bank khate mein aayegi.</li>
+</ol>
+<h2>Important Dates</h2>
+<table>
+<tr><th>Event</th><th>Tithi</th></tr>
+<tr><td>Registration shuru</td><td>15 December 2026</td></tr>
+<tr><td>Pehli kist (₹10,000)</td><td>25 December 2026 se pehle</td></tr>
+<tr><td>Dusri kist (₹10,000)</td><td>Skill training ke baad</td></tr>
+</table>
+<p><a class="official-btn" href="https://www.facebook.com/SarkariNamaOfficial/" target="_blank" rel="noopener">Official Jaankari Yahan Dekhein →</a></p>
+<p><i>Note: Registration ka official portal link Sarkari Nama Page par diya gaya hai. Kisi anya website par apni jaankari na bharein.</i></p>
+<h2>Aksar Poochhe Jaane Wale Sawaal (FAQ)</h2>
+<p class="faq-q">Sawaal: Kya ek parivar ke do log aavedan kar sakte hain?</p>
+<p>Jawaab: Nahi, ek parivar se sirf ek hi sadasya ko laabh milega.</p>
+<p class="faq-q">Sawaal: Dusri kist kab milegi?</p>
+<p>Jawaab: Dusri kist ₹10,000 skill training poori karne ke baad di jayegi.</p>
+<p class="faq-q">Sawaal: Voter ID nahi hai, kya karoon?</p>
+<p>Jawaab: Voter list mein naam judwane ke liye Form-6 bharkar uski raseed se bhi aavedan ho sakta hai.</p>
+<p class="faq-q">Sawaal: Aavedan ke liye kitni fees hai?</p>
+<p>Jawaab: Sarkari yojana mein aavedan ke naam par koi dalal paisa maange to woh galat hai — hamesha official portal se hi aavedan karein.</p>
+
+      <div class="warn-box">⚠️ <b>Scam se savdhaan:</b> Koi bhi sarkari yojana ya bharti ke naam par paise maange to turant samajh jayein ki woh dhokha hai. Aavedan hamesha sirf official website se karein, kisi dalal ko paisa na dein.</div>
+    </div>
+  </article>
+  <div class="more-posts">
+    <h2 class="section-title">Aur Jaankari</h2>
+    <div class="update-list"><a class="update-row" href="#pm-kisan-samman-nidhi"><span class="u-bullet">&#9656;</span><span class="u-title">PM Kisan Samman Nidhi — अगली किस्त की तारीख और स्टेटस</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#ayushman-card"><span class="u-bullet">&#9656;</span><span class="u-title">Ayushman Card — ₹5 लाख तक मुफ़्त इलाज, ऐसे बनवाएँ</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#ssc-gd-constable"><span class="u-bullet">&#9656;</span><span class="u-title">SSC GD Constable भर्ती — आवेदन, योग्यता और परीक्षा तिथि</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#rrb-ntpc"><span class="u-bullet">&#9656;</span><span class="u-title">RRB NTPC भर्ती — पद, योग्यता और अंतिम तिथि</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#ladli-behna-yojana"><span class="u-bullet">&#9656;</span><span class="u-title">Ladli Behna Yojana — हर महीने ₹1,250, पात्रता देखें</span><span class="row-open">Kholo &#8599;</span></a></div>
+  </div>
+
+  <a class="back-home back-home-bottom" href="#home">&#8592; Wapas Home</a>
+</div>
+</section>
+<section class="post-view" id="post-pm-kisan-samman-nidhi" hidden>
+<div class="post-wrap">
+  <a class="back-home" href="#home">&#8592; Wapas Home</a>
+  <article class="post-card">
+    <span class="post-cat">Sarkari Yojana</span>
+    <h1 class="post-title">PM Kisan Samman Nidhi — अगली किस्त की तारीख और स्टेटस</h1>
+    <div class="post-meta">📅 15 December 2026 &nbsp;|&nbsp; ✍️ Sarkari Nama &nbsp;|&nbsp; 🏷️ Sarkari Yojana</div>
+    <div class="post-body">
+
+<p><b>Pradhan Mantri Kisan Samman Nidhi (PM-KISAN)</b> kendra sarkar ki yojana hai jismein patra kisan parivaron ko har saal <b>₹6,000</b> ki aarthik sahayata seedhe bank khate mein di jaati hai.</p>
+<h2>Kitna Milega?</h2>
+<table>
+<tr><th>Kist</th><th>Rashi</th><th>Samay (aam taur par)</th></tr>
+<tr><td>Pehli kist</td><td>₹2,000</td><td>April – July</td></tr>
+<tr><td>Dusri kist</td><td>₹2,000</td><td>August – November</td></tr>
+<tr><td>Teesri kist</td><td>₹2,000</td><td>December – March</td></tr>
+</table>
+<p>Kist ki asal tithi sarkar ki ghoshna par nirbhar karti hai — sahi jaankari ke liye official website dekhein.</p>
+<h2>Kis Ko Milega? (Patrata)</h2>
+<ul>
+<li>Chhote aur seemant kisan parivar jinke naam par kheti ki zameen hai.</li>
+<li>Zameen ke record mein naam sahi darj hona chahiye.</li>
+<li>Aaykar dene wale, sarkari karmchari aur kuch anya shreniyan yojana se baahar hain — poori suchi official website par hai.</li>
+</ul>
+<h2>Zaroori Documents / Shartein</h2>
+<ul>
+<li>Aadhaar Card (bank khate se juda hua)</li>
+<li>Bank khata — <b>e-KYC</b> poori hona zaroori hai, warna kist ruk sakti hai</li>
+<li>Zameen ke kagaz (khatauni) mein naam sahi ho</li>
+</ul>
+<h2>Status Kaise Dekhein? (Step by Step)</h2>
+<ol>
+<li>Official website <b>pmkisan.gov.in</b> kholein.</li>
+<li>"Know Your Status" par click karein.</li>
+<li>Registration number ya mobile number daalkar OTP se login karein.</li>
+<li>Aapki kist, e-KYC aur zameen seeding ki sthiti dikh jayegi.</li>
+</ol>
+<h2>Important Dates</h2>
+<p>Har kist ki tithi kendra sarkar dwara ghoshit ki jaati hai. Galat tithi wali khabron par bharosa na karein — official website hi sahi strot hai.</p>
+<p><a class="official-btn" href="https://pmkisan.gov.in" target="_blank" rel="noopener">Official Website: pmkisan.gov.in →</a></p>
+<h2>Aksar Poochhe Jaane Wale Sawaal (FAQ)</h2>
+<p class="faq-q">Sawaal: Kist nahi aayi, kya karoon?</p>
+<p>Jawaab: Pehle e-KYC, Aadhaar-bank link aur zameen seeding ka status official website par check karein — adhiktar kist inhi karanon se rukti hai.</p>
+<p class="faq-q">Sawaal: Naya aavedan kaise hoga?</p>
+<p>Jawaab: pmkisan.gov.in par "New Farmer Registration" se, ya najdeeki CSC kendra se aavedan kar sakte hain.</p>
+<p class="faq-q">Sawaal: Saal mein kul kitna milta hai?</p>
+<p>Jawaab: ₹6,000 — teen kishton mein ₹2,000–₹2,000 karke.</p>
+
+      <div class="warn-box">⚠️ <b>Scam se savdhaan:</b> Koi bhi sarkari yojana ya bharti ke naam par paise maange to turant samajh jayein ki woh dhokha hai. Aavedan hamesha sirf official website se karein, kisi dalal ko paisa na dein.</div>
+    </div>
+  </article>
+  <div class="more-posts">
+    <h2 class="section-title">Aur Jaankari</h2>
+    <div class="update-list"><a class="update-row" href="#cm-kamal-yojana"><span class="u-bullet">&#9656;</span><span class="u-title">CM Kamal Yojana 2026 — ₹20,000 की सहायता, आवेदन शुरू</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#ayushman-card"><span class="u-bullet">&#9656;</span><span class="u-title">Ayushman Card — ₹5 लाख तक मुफ़्त इलाज, ऐसे बनवाएँ</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#ssc-gd-constable"><span class="u-bullet">&#9656;</span><span class="u-title">SSC GD Constable भर्ती — आवेदन, योग्यता और परीक्षा तिथि</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#rrb-ntpc"><span class="u-bullet">&#9656;</span><span class="u-title">RRB NTPC भर्ती — पद, योग्यता और अंतिम तिथि</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#ladli-behna-yojana"><span class="u-bullet">&#9656;</span><span class="u-title">Ladli Behna Yojana — हर महीने ₹1,250, पात्रता देखें</span><span class="row-open">Kholo &#8599;</span></a></div>
+  </div>
+
+  <a class="back-home back-home-bottom" href="#home">&#8592; Wapas Home</a>
+</div>
+</section>
+<section class="post-view" id="post-ayushman-card" hidden>
+<div class="post-wrap">
+  <a class="back-home" href="#home">&#8592; Wapas Home</a>
+  <article class="post-card">
+    <span class="post-cat">Sarkari Yojana</span>
+    <h1 class="post-title">Ayushman Card — ₹5 लाख तक मुफ़्त इलाज, ऐसे बनवाएँ</h1>
+    <div class="post-meta">📅 15 December 2026 &nbsp;|&nbsp; ✍️ Sarkari Nama &nbsp;|&nbsp; 🏷️ Sarkari Yojana</div>
+    <div class="post-body">
+
+<p><b>Ayushman Bharat – Pradhan Mantri Jan Arogya Yojana (PM-JAY)</b> ke tahat patra parivaron ko har saal <b>₹5 lakh tak ka muft ilaaj</b> sarkari aur suchibaddh niji aspatalon mein milta hai. Iske liye <b>Ayushman Card</b> banta hai.</p>
+<h2>Kitna Milega?</h2>
+<ul>
+<li>Prati parivar prati varsh <b>₹5,00,000 tak</b> ka cashless ilaaj.</li>
+<li>70 saal se adhik umar ke sabhi varishth nagrikon ke liye bhi ₹5 lakh ka cover ghoshit hai — apni patraata official website par jaanchein.</li>
+<li>Ilaaj mein bharti, operation, dawaai aur jaanch shamil hoti hai (yojana ke niyamon ke anusaar).</li>
+</ul>
+<h2>Kis Ko Milega? (Patrata)</h2>
+<ul>
+<li>Samajik-aarthik janganna (SECC) suchi mein shamil kamzor parivar.</li>
+<li>Ration card / parivar pehchan se patraata jaanchi ja sakti hai.</li>
+<li>Apna naam official website ya najdeeki CSC / aspatal ke Ayushman mitra se jaanchein.</li>
+</ul>
+<h2>Zaroori Documents</h2>
+<ul>
+<li>Aadhaar Card</li>
+<li>Ration Card / Parivar ID (jo uplabdh ho)</li>
+<li>Mobile number</li>
+</ul>
+<h2>Card Kaise Banwayein? (Step by Step)</h2>
+<ol>
+<li>Official website <b>pmjay.gov.in</b> ya Ayushman app par patraata jaanchein.</li>
+<li>Najdeeki <b>CSC kendra</b> ya suchibaddh aspatal mein Aadhaar lekar jayein.</li>
+<li>e-KYC ke baad card ban jata hai — print wahin se mil sakta hai.</li>
+<li>Ilaaj ke samay card aspatal ke Ayushman counter par dikhayein.</li>
+</ol>
+<h2>Important Dates</h2>
+<p>Yojana saal bhar chalti hai — card kabhi bhi banwaya ja sakta hai. Kisi antim tithi ke naam par paisa maangne walon se savdhaan rahein.</p>
+<p><a class="official-btn" href="https://pmjay.gov.in" target="_blank" rel="noopener">Official Website: pmjay.gov.in →</a></p>
+<h2>Aksar Poochhe Jaane Wale Sawaal (FAQ)</h2>
+<p class="faq-q">Sawaal: Card banwane ki fees kitni hai?</p>
+<p>Jawaab: Card muft banta hai. Koi zyada paisa maange to shikayat karein.</p>
+<p class="faq-q">Sawaal: Ilaaj kin aspatalon mein hoga?</p>
+<p>Jawaab: Yojana se jude (empanelled) sarkari aur niji aspatalon mein — suchi official website par hai.</p>
+<p class="faq-q">Sawaal: Mera naam suchi mein nahi hai, kya karoon?</p>
+<p>Jawaab: Rajya ki apni swasthya yojanaon mein bhi aap patra ho sakte hain — CSC ya jila aspatal se jaankari lein.</p>
+
+      <div class="warn-box">⚠️ <b>Scam se savdhaan:</b> Koi bhi sarkari yojana ya bharti ke naam par paise maange to turant samajh jayein ki woh dhokha hai. Aavedan hamesha sirf official website se karein, kisi dalal ko paisa na dein.</div>
+    </div>
+  </article>
+  <div class="more-posts">
+    <h2 class="section-title">Aur Jaankari</h2>
+    <div class="update-list"><a class="update-row" href="#cm-kamal-yojana"><span class="u-bullet">&#9656;</span><span class="u-title">CM Kamal Yojana 2026 — ₹20,000 की सहायता, आवेदन शुरू</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#pm-kisan-samman-nidhi"><span class="u-bullet">&#9656;</span><span class="u-title">PM Kisan Samman Nidhi — अगली किस्त की तारीख और स्टेटस</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#ssc-gd-constable"><span class="u-bullet">&#9656;</span><span class="u-title">SSC GD Constable भर्ती — आवेदन, योग्यता और परीक्षा तिथि</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#rrb-ntpc"><span class="u-bullet">&#9656;</span><span class="u-title">RRB NTPC भर्ती — पद, योग्यता और अंतिम तिथि</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#ladli-behna-yojana"><span class="u-bullet">&#9656;</span><span class="u-title">Ladli Behna Yojana — हर महीने ₹1,250, पात्रता देखें</span><span class="row-open">Kholo &#8599;</span></a></div>
+  </div>
+
+  <a class="back-home back-home-bottom" href="#home">&#8592; Wapas Home</a>
+</div>
+</section>
+<section class="post-view" id="post-ssc-gd-constable" hidden>
+<div class="post-wrap">
+  <a class="back-home" href="#home">&#8592; Wapas Home</a>
+  <article class="post-card">
+    <span class="post-cat">Latest Jobs</span>
+    <h1 class="post-title">SSC GD Constable भर्ती — आवेदन, योग्यता और परीक्षा तिथि</h1>
+    <div class="post-meta">📅 15 December 2026 &nbsp;|&nbsp; ✍️ Sarkari Nama &nbsp;|&nbsp; 🏷️ Latest Jobs</div>
+    <div class="post-body">
+
+<p><b>SSC GD Constable</b> bharti Staff Selection Commission (SSC) dwara nikali jaati hai. Isse BSF, CISF, CRPF, SSB, ITBP, Assam Rifles aur SSF jaise kendriya balon mein Constable (GD) ke pad bhare jaate hain.</p>
+<h2>Pad aur Vetan</h2>
+<ul>
+<li>Padon ki sankhya har bharti ke <b>official notification</b> mein di jaati hai.</li>
+<li>Vetan Level-3 pay scale ke anusaar milta hai, saath mein bhatte alag se.</li>
+</ul>
+<h2>Yogyata (Eligibility)</h2>
+<ul>
+<li><b>Shiksha:</b> Kisi manyata-praapt board se <b>10vi (Matric)</b> pass.</li>
+<li><b>Umar:</b> Aam taur par 18–23 saal (aarakshit vargon ko niyamanusaar chhoot).</li>
+<li><b>Sharirik mapdand:</b> Kad, chhati aur daud ke mapdand notification mein diye jaate hain.</li>
+</ul>
+<h2>Chayan Prakriya</h2>
+<ol>
+<li>Computer Based Exam (CBT) — 80 prashn, 160 ank (aam pattern)</li>
+<li>Sharirik Dakshata Pariksha (PET) — daud</li>
+<li>Sharirik Mapdand Pariksha (PST) — kad/chhati/vajan</li>
+<li>Medical pariksha aur document verification</li>
+</ol>
+<h2>Zaroori Documents</h2>
+<ul>
+<li>10vi ki marksheet aur certificate</li>
+<li>Aadhaar Card, photo, hastakshar</li>
+<li>Jaati / aarakshan praman patra (yadi laagu ho)</li>
+</ul>
+<h2>Kaise Apply Karein? (Step by Step)</h2>
+<ol>
+<li>Official website <b>ssc.gov.in</b> par jayein.</li>
+<li>One-Time Registration (OTR) karein.</li>
+<li>GD Constable bharti ka form bharein, photo-hastakshar upload karein.</li>
+<li>Fees online jama karke form submit karein aur print nikaal lein.</li>
+</ol>
+<h2>Important Dates</h2>
+<p>Aavedan ki antim tithi, pariksha tithi aur admit card ki jaankari sirf official notification se lein — yahan tithi ka anumaan nahi diya ja raha hai, kyunki galat tithi se aapka nuksan ho sakta hai.</p>
+<p><a class="official-btn" href="https://ssc.gov.in" target="_blank" rel="noopener">Official Website: ssc.gov.in →</a></p>
+<h2>Aksar Poochhe Jaane Wale Sawaal (FAQ)</h2>
+<p class="faq-q">Sawaal: Kya 12vi pass bhi aavedan kar sakta hai?</p>
+<p>Jawaab: Haan, nyuntam yogyata 10vi hai, usse upar padhe log bhi aavedan kar sakte hain.</p>
+<p class="faq-q">Sawaal: Form ki fees kitni hoti hai?</p>
+<p>Jawaab: Aam taur par ₹100 hoti hai; mahilaon aur aarakshit vargon ke liye chhoot hoti hai — notification dekhein.</p>
+<p class="faq-q">Sawaal: Admit card kahan milega?</p>
+<p>Jawaab: SSC ki official website se, pariksha se kuch din pehle download hota hai.</p>
+
+      <div class="warn-box">⚠️ <b>Scam se savdhaan:</b> Koi bhi sarkari yojana ya bharti ke naam par paise maange to turant samajh jayein ki woh dhokha hai. Aavedan hamesha sirf official website se karein, kisi dalal ko paisa na dein.</div>
+    </div>
+  </article>
+  <div class="more-posts">
+    <h2 class="section-title">Aur Jaankari</h2>
+    <div class="update-list"><a class="update-row" href="#cm-kamal-yojana"><span class="u-bullet">&#9656;</span><span class="u-title">CM Kamal Yojana 2026 — ₹20,000 की सहायता, आवेदन शुरू</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#pm-kisan-samman-nidhi"><span class="u-bullet">&#9656;</span><span class="u-title">PM Kisan Samman Nidhi — अगली किस्त की तारीख और स्टेटस</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#ayushman-card"><span class="u-bullet">&#9656;</span><span class="u-title">Ayushman Card — ₹5 लाख तक मुफ़्त इलाज, ऐसे बनवाएँ</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#rrb-ntpc"><span class="u-bullet">&#9656;</span><span class="u-title">RRB NTPC भर्ती — पद, योग्यता और अंतिम तिथि</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#ladli-behna-yojana"><span class="u-bullet">&#9656;</span><span class="u-title">Ladli Behna Yojana — हर महीने ₹1,250, पात्रता देखें</span><span class="row-open">Kholo &#8599;</span></a></div>
+  </div>
+
+  <a class="back-home back-home-bottom" href="#home">&#8592; Wapas Home</a>
+</div>
+</section>
+<section class="post-view" id="post-rrb-ntpc" hidden>
+<div class="post-wrap">
+  <a class="back-home" href="#home">&#8592; Wapas Home</a>
+  <article class="post-card">
+    <span class="post-cat">Latest Jobs</span>
+    <h1 class="post-title">RRB NTPC भर्ती — पद, योग्यता और अंतिम तिथि</h1>
+    <div class="post-meta">📅 15 December 2026 &nbsp;|&nbsp; ✍️ Sarkari Nama &nbsp;|&nbsp; 🏷️ Latest Jobs</div>
+    <div class="post-body">
+
+<p><b>RRB NTPC</b> (Non-Technical Popular Categories) bharti Railway Recruitment Board dwara nikali jaati hai. Ismein Station Master, Goods Train Manager, Senior Clerk, Ticket Supervisor jaise pad hote hain.</p>
+<h2>Pad aur Vetan</h2>
+<ul>
+<li>Padon ki sankhya aur vibhajan har bharti ke <b>official notification (CEN)</b> mein diya jaata hai.</li>
+<li>Vetan pad ke anusaar Level-2 se Level-6 tak hota hai.</li>
+</ul>
+<h2>Yogyata (Eligibility)</h2>
+<ul>
+<li><b>Undergraduate pad:</b> 12vi pass.</li>
+<li><b>Graduate pad:</b> Kisi manyata-praapt vishvavidyalaya se graduation.</li>
+<li><b>Umar:</b> Pad ke anusaar aam taur par 18–33 saal (aarakshan chhoot niyamanusaar).</li>
+</ul>
+<h2>Chayan Prakriya</h2>
+<ol>
+<li>CBT-1 (Computer Based Test, pehla charan)</li>
+<li>CBT-2 (dusra charan)</li>
+<li>Pad ke anusaar typing test / aptitude test</li>
+<li>Document verification aur medical</li>
+</ol>
+<h2>Zaroori Documents</h2>
+<ul>
+<li>12vi / graduation ki marksheet</li>
+<li>Aadhaar Card, photo, hastakshar</li>
+<li>Jaati / aarakshan praman patra (yadi laagu ho)</li>
+</ul>
+<h2>Kaise Apply Karein? (Step by Step)</h2>
+<ol>
+<li>Apne kshetra ke RRB ki official website par jayein (link indianrailways.gov.in se milte hain).</li>
+<li>NTPC bharti ke online aavedan link par registration karein.</li>
+<li>Form bharkar photo-hastakshar upload karein.</li>
+<li>Fees jama karke submit karein aur print surakshit rakhein.</li>
+</ol>
+<h2>Important Dates</h2>
+<p>Antim tithi aur pariksha tithi sirf official notification se lein. Yahan anumaanit tithi nahi di ja rahi hai taaki aap galat jaankari par bharosa na karein.</p>
+<p><a class="official-btn" href="https://indianrailways.gov.in" target="_blank" rel="noopener">Official Website: indianrailways.gov.in →</a></p>
+<h2>Aksar Poochhe Jaane Wale Sawaal (FAQ)</h2>
+<p class="faq-q">Sawaal: Kya 12vi pass NTPC mein aavedan kar sakta hai?</p>
+<p>Jawaab: Haan, undergraduate padon ke liye 12vi pass aavedan kar sakta hai.</p>
+<p class="faq-q">Sawaal: Ek se zyada RRB mein aavedan kar sakte hain?</p>
+<p>Jawaab: Nahi, aam taur par sirf ek RRB chunna hota hai — notification ke niyam padhein.</p>
+<p class="faq-q">Sawaal: Fees wapas milti hai kya?</p>
+<p>Jawaab: Pariksha mein baithne par fees ka ek hissa niyamanusaar wapas hota hai — vivaran notification mein hota hai.</p>
+
+      <div class="warn-box">⚠️ <b>Scam se savdhaan:</b> Koi bhi sarkari yojana ya bharti ke naam par paise maange to turant samajh jayein ki woh dhokha hai. Aavedan hamesha sirf official website se karein, kisi dalal ko paisa na dein.</div>
+    </div>
+  </article>
+  <div class="more-posts">
+    <h2 class="section-title">Aur Jaankari</h2>
+    <div class="update-list"><a class="update-row" href="#cm-kamal-yojana"><span class="u-bullet">&#9656;</span><span class="u-title">CM Kamal Yojana 2026 — ₹20,000 की सहायता, आवेदन शुरू</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#pm-kisan-samman-nidhi"><span class="u-bullet">&#9656;</span><span class="u-title">PM Kisan Samman Nidhi — अगली किस्त की तारीख और स्टेटस</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#ayushman-card"><span class="u-bullet">&#9656;</span><span class="u-title">Ayushman Card — ₹5 लाख तक मुफ़्त इलाज, ऐसे बनवाएँ</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#ssc-gd-constable"><span class="u-bullet">&#9656;</span><span class="u-title">SSC GD Constable भर्ती — आवेदन, योग्यता और परीक्षा तिथि</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#ladli-behna-yojana"><span class="u-bullet">&#9656;</span><span class="u-title">Ladli Behna Yojana — हर महीने ₹1,250, पात्रता देखें</span><span class="row-open">Kholo &#8599;</span></a></div>
+  </div>
+
+  <a class="back-home back-home-bottom" href="#home">&#8592; Wapas Home</a>
+</div>
+</section>
+<section class="post-view" id="post-ladli-behna-yojana" hidden>
+<div class="post-wrap">
+  <a class="back-home" href="#home">&#8592; Wapas Home</a>
+  <article class="post-card">
+    <span class="post-cat">Sarkari Yojana</span>
+    <h1 class="post-title">Ladli Behna Yojana — हर महीने ₹1,250, पात्रता देखें</h1>
+    <div class="post-meta">📅 15 December 2026 &nbsp;|&nbsp; ✍️ Sarkari Nama &nbsp;|&nbsp; 🏷️ Sarkari Yojana</div>
+    <div class="post-body">
+
+<p><b>Mukhyamantri Ladli Behna Yojana</b> Madhya Pradesh sarkar ki yojana hai, jismein patra mahilaon ko har mahine <b>₹1,250</b> ki sahayata seedhe bank khate mein di jaati hai.</p>
+<h2>Kitna Milega?</h2>
+<ul>
+<li>Har mahine <b>₹1,250</b> (saal ke ₹15,000).</li>
+<li>Rashi mahila ke apne bank khate mein DBT se aati hai.</li>
+</ul>
+<h2>Kis Ko Milega? (Patrata)</h2>
+<ul>
+<li>Madhya Pradesh ki niwasi mahila.</li>
+<li>Umar aam taur par <b>21 se 60 saal</b> ke beech.</li>
+<li>Parivar ki aay aur anya shartein yojana ke niyamon ke anusaar — jaise parivar mein aaykar data ya sarkari karmchari na ho.</li>
+</ul>
+<h2>Zaroori Documents</h2>
+<ul>
+<li>Aadhaar Card</li>
+<li>Samagra ID (parivar / sadasya)</li>
+<li>Bank khata — Aadhaar se juda aur DBT chalu hona chahiye</li>
+<li>Mobile number</li>
+</ul>
+<h2>Kaise Apply Karein? (Step by Step)</h2>
+<ol>
+<li>Najdeeki <b>Gram Panchayat / Nagar Nikay / aanganwadi kendra</b> par sampark karein.</li>
+<li>Form bharkar documents ki prati jama karein.</li>
+<li>Suchi mein naam aane par rashi khate mein aana shuru hoti hai.</li>
+<li>Status official portal <b>cmladlibahna.mp.gov.in</b> par dekha ja sakta hai.</li>
+</ol>
+<h2>Important Dates</h2>
+<p>Kist har mahine sarkar ke karyakram ke anusaar khate mein aati hai. Naye aavedan ke charan ki ghoshna rajya sarkar karti hai — sahi jaankari official portal se lein.</p>
+<p><a class="official-btn" href="https://cmladlibahna.mp.gov.in" target="_blank" rel="noopener">Official Website: cmladlibahna.mp.gov.in →</a></p>
+<h2>Aksar Poochhe Jaane Wale Sawaal (FAQ)</h2>
+<p class="faq-q">Sawaal: Kya dusre rajya ki mahila aavedan kar sakti hai?</p>
+<p>Jawaab: Nahi, yah Madhya Pradesh ki niwasi mahilaon ke liye hai.</p>
+<p class="faq-q">Sawaal: Kist ruk gayi hai, kya karoon?</p>
+<p>Jawaab: Bank khate ka DBT aur Aadhaar link check karwayein, phir sthaniya karyalaya mein sampark karein.</p>
+<p class="faq-q">Sawaal: Aavedan ke liye paisa lagta hai?</p>
+<p>Jawaab: Nahi. Koi paisa maange to woh dhokha hai — shikayat karein.</p>
+
+      <div class="warn-box">⚠️ <b>Scam se savdhaan:</b> Koi bhi sarkari yojana ya bharti ke naam par paise maange to turant samajh jayein ki woh dhokha hai. Aavedan hamesha sirf official website se karein, kisi dalal ko paisa na dein.</div>
+    </div>
+  </article>
+  <div class="more-posts">
+    <h2 class="section-title">Aur Jaankari</h2>
+    <div class="update-list"><a class="update-row" href="#cm-kamal-yojana"><span class="u-bullet">&#9656;</span><span class="u-title">CM Kamal Yojana 2026 — ₹20,000 की सहायता, आवेदन शुरू</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#pm-kisan-samman-nidhi"><span class="u-bullet">&#9656;</span><span class="u-title">PM Kisan Samman Nidhi — अगली किस्त की तारीख और स्टेटस</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#ayushman-card"><span class="u-bullet">&#9656;</span><span class="u-title">Ayushman Card — ₹5 लाख तक मुफ़्त इलाज, ऐसे बनवाएँ</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#ssc-gd-constable"><span class="u-bullet">&#9656;</span><span class="u-title">SSC GD Constable भर्ती — आवेदन, योग्यता और परीक्षा तिथि</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#rrb-ntpc"><span class="u-bullet">&#9656;</span><span class="u-title">RRB NTPC भर्ती — पद, योग्यता और अंतिम तिथि</span><span class="row-open">Kholo &#8599;</span></a></div>
+  </div>
+
+  <a class="back-home back-home-bottom" href="#home">&#8592; Wapas Home</a>
+</div>
+</section>
 <div class="join-bar">
   <div class="container join-inner">
     <span class="join-text">🔔 <b>Sarkari Nama</b> — job alerts sabse tez paayein!</span>
@@ -473,7 +868,7 @@ header+.join-bar{display:none!important}.join-btn{box-shadow:0 4px 0 rgba(0,0,0,
     </div>
   </div>
   <div class="footer-nav">
-    <a href="index.html">Home</a>
+    <a href="#home">Home</a>
     <a href="#tools">About Us</a>
     <a href="#tools">Contact</a>
     <a href="#disclaimer">Privacy Policy</a>
@@ -513,6 +908,62 @@ header+.join-bar{display:none!important}.join-btn{box-shadow:0 4px 0 rgba(0,0,0,
       el.style.display=(!q||el.textContent.toLowerCase().indexOf(q)>-1)?'':'none';
     });
     document.getElementById('updateList').scrollIntoView({behavior:'smooth'});
+  });
+})();
+</script>
+
+<script>
+(function(){
+  var POSTS = ["cm-kamal-yojana", "pm-kisan-samman-nidhi", "ayushman-card", "ssc-gd-constable", "rrb-ntpc", "ladli-behna-yojana"];
+  var TITLES = {
+    "cm-kamal-yojana": "CM Kamal Yojana 2026 — ₹20,000 की सहायता, आवेदन शुरू",
+    "pm-kisan-samman-nidhi": "PM Kisan Samman Nidhi — अगली किस्त की तारीख और स्टेटस",
+    "ayushman-card": "Ayushman Card — ₹5 लाख तक मुफ़्त इलाज, ऐसे बनवाएँ",
+    "ssc-gd-constable": "SSC GD Constable भर्ती — आवेदन, योग्यता और परीक्षा तिथि",
+    "rrb-ntpc": "RRB NTPC भर्ती — पद, योग्यता और अंतिम तिथि",
+    "ladli-behna-yojana": "Ladli Behna Yojana — हर महीने ₹1,250, पात्रता देखें"
+  };
+  var HOME_TITLE = document.title;
+  var homeView = document.getElementById('homeView');
+
+  function showHome(anchor){
+    POSTS.forEach(function(s){
+      document.getElementById('post-' + s).hidden = true;
+    });
+    homeView.hidden = false;
+    document.title = HOME_TITLE;
+    if(anchor){
+      var el = document.getElementById(anchor);
+      if(el){ el.scrollIntoView(); return; }
+    }
+    window.scrollTo(0, 0);
+  }
+
+  function showPost(slug){
+    homeView.hidden = true;
+    POSTS.forEach(function(s){
+      document.getElementById('post-' + s).hidden = (s !== slug);
+    });
+    if(TITLES[slug]) document.title = TITLES[slug] + ' | Sarkari Nama';
+    window.scrollTo(0, 0);
+  }
+
+  function route(){
+    var h = window.location.hash.replace('#', '');
+    if(POSTS.indexOf(h) > -1){ showPost(h); }
+    else if(h === '' || h === 'home'){ showHome(null); }
+    else { showHome(h); }
+    var nav = document.getElementById('navList');
+    if(nav) nav.classList.remove('show');
+  }
+
+  window.addEventListener('hashchange', route);
+  route();
+
+  // Search from a post view: come home first so results are visible
+  var f = document.getElementById('siteSearch');
+  if(f) f.addEventListener('submit', function(){
+    if(homeView.hidden){ showHome(null); }
   });
 })();
 </script>

@@ -2,29 +2,451 @@
 <html lang="hi">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Sarkari Nama</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sarkari Nama — सरकारी नौकरी की हर खबर, सबसे पहले</title>
+<meta name="description" content="Sarkari Nama — सरकारी नौकरी, भर्ती, एडमिट कार्ड, रिज़ल्ट, परीक्षा तिथि और सरकारी योजनाओं की सही जानकारी, सबसे पहले।">
+<meta property="og:title" content="Sarkari Nama — सरकारी नौकरी की हर खबर, सबसे पहले">
+<meta property="og:description" content="सरकारी नौकरी | भर्ती | एडमिट कार्ड | रिज़ल्ट | सरकारी योजनाएँ">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://sarkarinama.github.io/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23F59E0B'/%3E%3Ctext x='32' y='45' font-size='34' font-weight='800' text-anchor='middle' fill='%2312294D' font-family='sans-serif'%3E%E0%A4%B8%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Mukta:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
-body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:#f6f8fa;color:#1f2328;display:flex;min-height:100vh;align-items:center;justify-content:center;text-align:center;padding:24px;box-sizing:border-box}
-main{max-width:640px}
-h1{font-size:2.6rem;margin:0 0 12px}
-.tagline{font-size:1.4rem;font-weight:600;margin:0 0 10px}
-.sub{color:#57606a;margin:0 0 28px;line-height:1.6}
-nav{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
-nav a{display:inline-block;padding:12px 22px;border-radius:8px;background:#0969da;color:#fff;text-decoration:none;font-weight:600}
-nav a:hover{background:#0550ae}
+:root{
+  --navy:#1A3A6B; --navy-dark:#12294D; --navy-deep:#111C33;
+  --amber:#F59E0B; --crimson:#C62828; --cream:#F6F2EC;
+  --ink:#1F2937; --muted:#6B7280; --link:#1D4ED8; --line:#e7dfd2;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--cream);color:var(--ink);font-family:'Mukta','Noto Sans',Arial,sans-serif;font-size:15px;line-height:1.65}
+a{color:var(--link);text-decoration:none}
+a:hover{text-decoration:underline}
+.container{max-width:1180px;margin:0 auto;padding:0 16px}
+#progressBar{position:fixed;top:0;left:0;height:3px;width:0;background:var(--amber);z-index:9999}
+
+/* ---------- Top bar ---------- */
+.topbar{background:var(--navy-dark);color:#dbe4f0;font-size:13px}
+.topbar .container{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-top:6px;padding-bottom:6px}
+.topbar .t-date{font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.social-3d{display:inline-flex;gap:8px;align-items:center;flex-shrink:0}
+.s3d{width:30px;height:30px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;
+  box-shadow:0 3px 6px rgba(0,0,0,.35),inset 0 1px 1px rgba(255,255,255,.4),inset 0 -2px 3px rgba(0,0,0,.25);transition:transform .15s}
+.s3d:hover{transform:translateY(-2px) scale(1.08);text-decoration:none}
+.s3d:active{transform:translateY(1px) scale(.96)}
+.s3d svg{width:16px;height:16px;fill:#fff;filter:drop-shadow(0 1px 1px rgba(0,0,0,.3))}
+.s3d-yt{background:linear-gradient(145deg,#ff4e45,#c00)}
+.s3d-fb{background:linear-gradient(145deg,#4c7dcc,#2d5aa8)}
+.s3d-ig{background:linear-gradient(145deg,#ff8a00,#e91e63)}
+
+/* ---------- Header ---------- */
+.site-header{background:linear-gradient(180deg,var(--navy),var(--navy-dark))}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:18px 16px;max-width:1180px;margin:0 auto}
+.brand{display:flex;align-items:center;gap:12px;min-width:0}
+.brand-badge{width:54px;height:54px;border-radius:12px;background:linear-gradient(145deg,#ffb62e,var(--amber));color:var(--navy-dark);
+  display:flex;align-items:center;justify-content:center;font-size:28px;font-weight:800;flex-shrink:0;
+  box-shadow:inset 0 2px 0 rgba(255,255,255,.55),inset 0 -3px 0 rgba(0,0,0,.18),0 6px 14px rgba(0,0,0,.35)}
+.site-title{color:#fff;font-size:30px;font-weight:800;line-height:1.1}
+.site-title .en{color:var(--amber)}
+.site-tagline{color:#b9c7dd;font-size:13px}
+.header-search{display:flex;flex-shrink:0}
+.header-search input{border:none;border-radius:6px 0 0 6px;padding:10px 14px;font:inherit;width:220px;outline:none}
+.header-search button{border:none;background:var(--amber);color:var(--navy-dark);font-weight:700;border-radius:0 6px 6px 0;padding:0 18px;cursor:pointer;font:inherit}
+@media(max-width:640px){
+  .header-inner{flex-wrap:wrap;padding:14px 16px}
+  .site-title{font-size:24px}
+  .header-search{width:100%}
+  .header-search input{flex:1;width:auto;min-width:0}
+}
+
+/* ---------- Nav (glossy 3D pills, sticky) ---------- */
+.main-nav{background:var(--navy-dark);position:sticky;top:0;z-index:500;
+  box-shadow:0 4px 0 rgba(0,0,0,.25),0 10px 24px rgba(0,0,0,.25);border-bottom:3px solid rgba(255,255,255,.18)}
+.nav-list{list-style:none;display:flex;flex-wrap:wrap;max-width:1180px;margin:0 auto;padding:0 8px}
+.nav-list a{display:block;color:#fff;font-weight:600;padding:9px 16px;font-size:15px;margin:5px 4px;border-radius:10px;
+  background:linear-gradient(180deg,rgba(255,255,255,.22),rgba(255,255,255,0) 55%);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.35),inset 0 -3px 0 rgba(0,0,0,.25),0 4px 10px rgba(0,0,0,.3);
+  text-shadow:0 1px 2px rgba(0,0,0,.4);transition:transform .15s ease,box-shadow .15s ease}
+.nav-list a:hover{background:var(--amber);color:var(--navy-dark);text-decoration:none;transform:translateY(-2px);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.5),inset 0 -3px 0 rgba(0,0,0,.2),0 8px 16px rgba(0,0,0,.35);text-shadow:none}
+.nav-list a:active{transform:translateY(2px)}
+@media(max-width:640px){.nav-list{flex-wrap:nowrap;overflow-x:auto;-webkit-overflow-scrolling:touch}.nav-list a{white-space:nowrap;padding:8px 13px;font-size:14px}}
+
+/* ---------- Ticker ---------- */
+.ticker-wrap{background:#fff;border-bottom:3px solid var(--amber)}
+.ticker{display:flex;align-items:stretch;max-width:1180px;margin:0 auto}
+.ticker-label{background:var(--crimson);color:#fff;font-weight:700;padding:10px 18px;white-space:nowrap;display:flex;align-items:center}
+.ticker-view{overflow:hidden;flex:1;display:flex;align-items:center}
+.ticker-track{display:inline-flex;gap:48px;padding-left:24px;white-space:nowrap;animation:tick 60s linear infinite}
+.ticker-view:hover .ticker-track{animation-play-state:paused}
+.ticker-track a{color:var(--ink);font-weight:600;font-size:14px}
+.ticker-track a:hover{color:var(--crimson)}
+@keyframes tick{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+/* ---------- Hero ---------- */
+.hero{padding:30px 16px 8px;text-align:center}
+.hero h1{font-size:32px;font-weight:800;color:var(--navy-dark);line-height:1.3}
+.hero h1 .hl{color:var(--crimson)}
+.hero p{color:var(--muted);font-size:16px;max-width:640px;margin:8px auto 18px}
+.hero-btns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.btn-3d{display:inline-flex;align-items:center;gap:8px;color:#fff;font-weight:700;font-size:15px;padding:11px 24px;border-radius:999px;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.45),inset 0 -3px 0 rgba(0,0,0,.25),0 5px 12px rgba(0,0,0,.28);
+  transition:transform .15s ease,box-shadow .15s ease}
+.btn-3d:hover{color:#fff;text-decoration:none;transform:translateY(-2px);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.5),inset 0 -3px 0 rgba(0,0,0,.25),0 8px 16px rgba(0,0,0,.32)}
+.btn-3d:active{transform:translateY(2px)}
+.btn-3d svg{width:18px;height:18px;fill:#fff}
+.btn-fb{background:linear-gradient(180deg,rgba(255,255,255,.25),rgba(255,255,255,0) 50%),#1877F2}
+.btn-yt{background:linear-gradient(180deg,rgba(255,255,255,.25),rgba(255,255,255,0) 50%),#E62117}
+.btn-ig{background:linear-gradient(145deg,#ff8a00,#e91e63)}
+@media(max-width:640px){.hero h1{font-size:25px}}
+
+/* ---------- Section titles ---------- */
+.section{padding:26px 16px 6px;max-width:1180px;margin:0 auto}
+.section-title{font-size:24px;font-weight:800;color:var(--navy-dark);margin-bottom:16px;display:flex;align-items:center;gap:10px}
+.section-title::before{content:'';width:6px;height:26px;border-radius:3px;background:var(--amber);flex-shrink:0}
+
+/* ---------- Category quick boxes ---------- */
+.cat-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.cat-box{color:#fff!important;font-weight:700;font-size:16px;line-height:1.35;text-align:center;padding:18px 10px;border-radius:10px;
+  display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;min-height:96px;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.4),inset 0 -3px 0 rgba(0,0,0,.22),0 6px 14px rgba(0,0,0,.18);
+  transition:transform .15s ease,filter .15s ease}
+.cat-box:hover{filter:brightness(1.08);transform:translateY(-3px);text-decoration:none}
+.cat-box:active{transform:translateY(1px)}
+.cat-box .c-emoji{font-size:26px;animation:floaty 3s ease-in-out infinite}
+.cat-box small{font-weight:500;font-size:12px;opacity:.92}
+@keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
+.cat-jobs{background:linear-gradient(145deg,#1e6fd9,#1565C0)}
+.cat-yojana{background:linear-gradient(145deg,#35a047,#2E7D32)}
+.cat-admit{background:linear-gradient(145deg,#00a0ad,#00838F)}
+.cat-result{background:linear-gradient(145deg,#e53935,#C62828)}
+.cat-exam{background:linear-gradient(145deg,#7b1fa2,#6A1B9A)}
+.cat-last{background:linear-gradient(145deg,#e65c00,#C2410C)}
+@media(max-width:640px){.cat-grid{grid-template-columns:repeat(2,1fr)}.cat-box{font-size:15px;min-height:88px}}
+
+/* ---------- Update cards ---------- */
+.update-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.update-card{background:#fff;border-radius:12px;padding:18px;box-shadow:0 2px 10px rgba(0,0,0,.07);
+  border-top:4px solid var(--amber);display:flex;flex-direction:column;transition:transform .15s ease,box-shadow .15s ease}
+.update-card:hover{transform:translateY(-4px);box-shadow:0 12px 26px rgba(0,0,0,.13)}
+.chip{align-self:flex-start;color:#fff;font-size:12px;font-weight:700;padding:3px 12px;border-radius:999px;margin-bottom:10px}
+.chip-yojana{background:#2E7D32}.chip-jobs{background:#1565C0}.chip-admit{background:#00838F}.chip-result{background:#C62828}
+.update-card h3{font-size:17px;font-weight:700;color:var(--navy-dark);line-height:1.4;margin-bottom:6px}
+.update-card p{font-size:14px;color:var(--muted);flex:1}
+.card-open{align-self:flex-start;margin-top:14px;background:linear-gradient(180deg,rgba(255,255,255,.35),rgba(255,255,255,0) 50%),var(--amber);
+  color:#fff!important;font-size:13px;font-weight:700;padding:7px 16px;border-radius:999px;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.45),inset 0 -3px 0 rgba(0,0,0,.25),0 4px 10px rgba(0,0,0,.25);transition:transform .15s ease}
+.card-open:hover{transform:translateY(-2px);text-decoration:none}
+.no-result{display:none;text-align:center;color:var(--muted);padding:22px;font-size:15px}
+@media(max-width:900px){.update-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.update-grid{grid-template-columns:1fr}}
+
+/* ---------- Tools / useful links ---------- */
+.tools-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.tool-card{background:linear-gradient(180deg,#ffffff,#fdf6ea);border-radius:12px;padding:14px 10px;text-align:center;
+  box-shadow:inset 0 1px 0 #ffffff,0 6px 0 rgba(0,0,0,.06),0 12px 22px rgba(0,0,0,.12);
+  color:var(--ink);border:1px solid var(--line);border-top:4px solid var(--amber);
+  transition:transform .15s ease,box-shadow .15s ease}
+.tool-card:hover{text-decoration:none;transform:translateY(-4px);
+  box-shadow:inset 0 1px 0 #ffffff,0 10px 0 rgba(0,0,0,.06),0 18px 30px rgba(0,0,0,.16)}
+.tool-card:active{transform:translateY(2px)}
+.tool-icon{width:44px;height:44px;margin:0 auto;border-radius:14px;background:linear-gradient(180deg,#ffffff,#dbeafe);
+  display:flex;align-items:center;justify-content:center;
+  box-shadow:inset 0 1px 0 #ffffff,inset 0 -3px 0 rgba(0,0,0,.08),0 4px 8px rgba(0,0,0,.18)}
+.tool-icon svg{width:26px;height:26px;stroke:var(--navy);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.tool-card h3{font-size:14px;margin:8px 0 2px;color:var(--navy)}
+.tool-card p{font-size:12px;color:var(--muted)}
+@media(max-width:640px){.tools-grid{grid-template-columns:repeat(2,1fr);gap:8px}}
+
+/* ---------- Follow section ---------- */
+.follow-box{background:linear-gradient(90deg,#0f172a,#1e3a5f);border-radius:14px;color:#fff;text-align:center;
+  padding:30px 18px;margin-top:8px;box-shadow:0 12px 28px rgba(0,0,0,.25)}
+.follow-box h2{font-size:24px;font-weight:800;margin-bottom:6px}
+.follow-box p{color:#c3cede;font-size:15px;margin-bottom:18px}
+.follow-btns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+
+.disclaimer{background:#fff8e6;border:1px solid #f0d98c;border-left:5px solid var(--amber);border-radius:8px;
+  padding:14px 18px;margin:26px auto 34px;font-size:14px;max-width:1148px}
+
+/* ---------- Footer ---------- */
+.site-footer{background:var(--navy-deep);color:#c3cede}
+.footer-nav{text-align:center;padding:20px 16px 4px}
+.footer-nav a{color:#c3cede;font-size:15px;margin:0 12px;font-weight:600}
+.footer-nav a:hover{color:#fff}
+.footer-social{text-align:center;padding:16px 16px 6px}
+.footer-social h2{color:#fff;font-size:18px;letter-spacing:2px;margin-bottom:14px;font-weight:700}
+.social-icons{display:flex;justify-content:center;gap:16px}
+.social-icons a{width:50px;height:50px;border:2px solid #c3cede;border-radius:50%;display:flex;align-items:center;justify-content:center;transition:all .2s}
+.social-icons a:hover{border-color:#fff;background:rgba(255,255,255,.1);transform:scale(1.08);text-decoration:none}
+.social-icons svg{width:22px;height:22px;fill:#fff}
+.footer-about{text-align:center;max-width:640px;margin:14px auto 0;padding:0 16px;font-size:14px}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);padding:16px;margin-top:18px;text-align:center;font-size:13px;color:#93a0b8}
+
+/* ---------- Back to top ---------- */
+#toTop{position:fixed;right:18px;bottom:18px;width:54px;height:54px;border-radius:50%;
+  border:2px solid rgba(255,255,255,.85);background:linear-gradient(145deg,#ff8a00,#e91e63);color:#fff;
+  font-size:22px;font-weight:700;cursor:pointer;display:none;z-index:999;
+  box-shadow:inset 0 2px 0 rgba(255,255,255,.5),inset 0 -3px 0 rgba(0,0,0,.2),0 10px 22px rgba(0,0,0,.35);
+  transition:transform .15s ease}
+#toTop:hover{transform:scale(1.1)}
+#toTop:active{transform:scale(.94)}
 </style>
 </head>
 <body>
-<main>
-<h1>Sarkari Nama</h1>
-<p class="tagline">सरकारी नौकरी की हर खबर, सबसे पहले</p>
-<p class="sub">परीक्षा तिथि | अंतिम तिथि | एडमिट कार्ड | रिज़ल्ट | सरकारी योजनाएँ</p>
-<nav>
-<a href="https://www.facebook.com/SarkariNamaOfficial/">Facebook</a>
-<a href="https://www.youtube.com/@SarkariNama">YouTube</a>
-<a href="https://www.instagram.com/sarkarinama/">Instagram</a>
+<div id="progressBar"></div>
+
+<!-- Top bar -->
+<div class="topbar">
+  <div class="container">
+    <span class="t-date" id="todayDate">Sarkari Nama</span>
+    <span class="social-3d">
+      <a class="s3d s3d-fb" href="https://www.facebook.com/SarkariNamaOfficial/" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M13.5 21v-7h2.4l.4-3h-2.8V9.1c0-.9.3-1.5 1.6-1.5h1.3V4.9c-.3 0-1.1-.1-2-.1-2 0-3.4 1.2-3.4 3.5V11H8.5v3H11v7h2.5z"/></svg></a>
+      <a class="s3d s3d-yt" href="https://www.youtube.com/@SarkariNama" target="_blank" rel="noopener" aria-label="YouTube"><svg viewBox="0 0 24 24"><path d="M21.6 7.2a2.5 2.5 0 0 0-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4A2.5 2.5 0 0 0 2.4 7.2 26 26 0 0 0 2 12a26 26 0 0 0 .4 4.8 2.5 2.5 0 0 0 1.8 1.8c1.6.4 7.8.4 7.8.4s6.2 0 7.8-.4a2.5 2.5 0 0 0 1.8-1.8A26 26 0 0 0 22 12a26 26 0 0 0-.4-4.8zM10 15.2V8.8L15.5 12z"/></svg></a>
+      <a class="s3d s3d-ig" href="https://www.instagram.com/sarkarinama/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24"><path d="M12 2.2c3.2 0 3.6 0 4.8.1 3.3.1 4.8 1.7 4.9 4.9.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 3.2-1.7 4.8-4.9 4.9-1.3.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-3.3-.1-4.8-1.7-4.9-4.9-.1-1.3-.1-1.6-.1-4.8s0-3.6.1-4.8C2.4 4 4 2.4 7.2 2.3 8.4 2.2 8.8 2.2 12 2.2zm0 3.6a6.2 6.2 0 1 0 0 12.4 6.2 6.2 0 0 0 0-12.4zm0 10.2a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.4-11.8a1.4 1.4 0 1 0 0 2.9 1.4 1.4 0 0 0 0-2.9z"/></svg></a>
+    </span>
+  </div>
+</div>
+
+<!-- Header -->
+<header class="site-header">
+  <div class="header-inner">
+    <div class="brand">
+      <div class="brand-badge">स</div>
+      <div>
+        <div class="site-title">सरकारी नामा <span class="en">Sarkari Nama</span></div>
+        <div class="site-tagline">सरकारी नौकरी की हर खबर, सबसे पहले</div>
+      </div>
+    </div>
+    <form class="header-search" id="searchForm">
+      <input type="search" id="searchInput" placeholder="यहाँ खोजें… जैसे SSC, योजना" aria-label="खोजें">
+      <button type="submit">खोजें</button>
+    </form>
+  </div>
+</header>
+
+<!-- Nav -->
+<nav class="main-nav">
+  <ul class="nav-list">
+    <li><a href="#home">होम</a></li>
+    <li><a href="#updates">सरकारी नौकरी</a></li>
+    <li><a href="#updates">योजना</a></li>
+    <li><a href="#updates">एडमिट कार्ड</a></li>
+    <li><a href="#updates">रिज़ल्ट</a></li>
+    <li><a href="#links">काम के लिंक</a></li>
+  </ul>
 </nav>
-</main>
+
+<!-- Ticker -->
+<div class="ticker-wrap">
+  <div class="ticker">
+    <div class="ticker-label">ताज़ा अपडेट</div>
+    <div class="ticker-view">
+      <div class="ticker-track" id="tickerTrack">
+        <a href="https://www.facebook.com/SarkariNamaOfficial/" target="_blank" rel="noopener">CM Kamal Yojana — पंजीकरण शुरू, सिर्फ आधार और वोटर ID चाहिए</a>
+        <a href="https://www.facebook.com/SarkariNamaOfficial/" target="_blank" rel="noopener">PM Kisan — अगली किस्त की जानकारी और eKYC</a>
+        <a href="https://www.facebook.com/SarkariNamaOfficial/" target="_blank" rel="noopener">RRB NTPC — एडमिट कार्ड और परीक्षा तिथि</a>
+        <a href="https://www.facebook.com/SarkariNamaOfficial/" target="_blank" rel="noopener">SSC GD — भर्ती की पूरी जानकारी</a>
+        <a href="https://www.facebook.com/SarkariNamaOfficial/" target="_blank" rel="noopener">Ayushman Card — मुफ्त इलाज के लिए कार्ड बनवाएँ</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Hero -->
+<section class="hero container" id="home">
+  <h1>सरकारी नौकरी की हर खबर, <span class="hl">सबसे पहले</span></h1>
+  <p>भर्ती, एडमिट कार्ड, रिज़ल्ट, परीक्षा तिथि और सरकारी योजनाओं की सही जानकारी — रोज़, आसान भाषा में। कोई भर्ती या योजना की खबर छूटे नहीं, इसलिए हमें फॉलो करो।</p>
+  <div class="hero-btns">
+    <a class="btn-3d btn-fb" href="https://www.facebook.com/SarkariNamaOfficial/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M13.5 21v-7h2.4l.4-3h-2.8V9.1c0-.9.3-1.5 1.6-1.5h1.3V4.9c-.3 0-1.1-.1-2-.1-2 0-3.4 1.2-3.4 3.5V11H8.5v3H11v7h2.5z"/></svg>Facebook Follow करो</a>
+    <a class="btn-3d btn-yt" href="https://www.youtube.com/@SarkariNama" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M21.6 7.2a2.5 2.5 0 0 0-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4A2.5 2.5 0 0 0 2.4 7.2 26 26 0 0 0 2 12a26 26 0 0 0 .4 4.8 2.5 2.5 0 0 0 1.8 1.8c1.6.4 7.8.4 7.8.4s6.2 0 7.8-.4a2.5 2.5 0 0 0 1.8-1.8A26 26 0 0 0 22 12a26 26 0 0 0-.4-4.8zM10 15.2V8.8L15.5 12z"/></svg>YouTube Subscribe करो</a>
+  </div>
+</section>
+
+<!-- Categories -->
+<section class="section">
+  <h2 class="section-title">क्या चाहिए?</h2>
+  <div class="cat-grid">
+    <a class="cat-box cat-jobs" href="#updates"><span class="c-emoji">💼</span>सरकारी नौकरी<small>नई भर्ती की जानकारी</small></a>
+    <a class="cat-box cat-yojana" href="#updates"><span class="c-emoji">🎁</span>सरकारी योजना<small>योजनाओं का लाभ</small></a>
+    <a class="cat-box cat-admit" href="#updates"><span class="c-emoji">🪪</span>एडमिट कार्ड<small>परीक्षा का प्रवेश पत्र</small></a>
+    <a class="cat-box cat-result" href="#updates"><span class="c-emoji">🏆</span>रिज़ल्ट<small>परीक्षा परिणाम</small></a>
+    <a class="cat-box cat-exam" href="#updates"><span class="c-emoji">📅</span>परीक्षा तिथि<small>परीक्षा कब होगी</small></a>
+    <a class="cat-box cat-last" href="#updates"><span class="c-emoji">⏰</span>अंतिम तिथि<small>आवेदन की आखिरी तारीख</small></a>
+  </div>
+</section>
+
+<!-- Latest updates -->
+<section class="section" id="updates">
+  <h2 class="section-title">ताज़ा अपडेट</h2>
+  <div class="update-grid" id="updateGrid">
+    <article class="update-card" data-search="cm kamal yojana पंजीकरण योजना कमल">
+      <span class="chip chip-yojana">सरकारी योजना</span>
+      <h3>CM Kamal Yojana — पंजीकरण शुरू</h3>
+      <p>₹20,000 की सहायता दो किस्तों में और ब्याज-मुक्त ऋण की सुविधा। पंजीकरण के लिए सिर्फ आधार कार्ड और वोटर ID या Form-6 रसीद चाहिए। पूरी जानकारी वीडियो में देखें।</p>
+      <a class="card-open" href="https://www.facebook.com/SarkariNamaOfficial/" target="_blank" rel="noopener">पूरी जानकारी देखें →</a>
+    </article>
+    <article class="update-card" data-search="pm kisan kist eKYC किसान किस्त योजना">
+      <span class="chip chip-yojana">सरकारी योजना</span>
+      <h3>PM Kisan — अगली किस्त और eKYC</h3>
+      <p>किसान भाइयों के लिए अगली किस्त की जानकारी। किस्त अटक न जाए, इसके लिए eKYC और बैंक खाते की स्थिति समय पर जांच लें।</p>
+      <a class="card-open" href="https://www.facebook.com/SarkariNamaOfficial/" target="_blank" rel="noopener">पूरी जानकारी देखें →</a>
+    </article>
+    <article class="update-card" data-search="ayushman card आयुष्मान कार्ड मुफ्त इलाज योजना">
+      <span class="chip chip-yojana">सरकारी योजना</span>
+      <h3>Ayushman Card — मुफ्त इलाज का कार्ड</h3>
+      <p>आयुष्मान भारत योजना में पात्र परिवारों को अस्पताल में मुफ्त इलाज की सुविधा मिलती है। कार्ड कैसे बनेगा और पात्रता कैसे जांचें, जानिए।</p>
+      <a class="card-open" href="https://www.facebook.com/SarkariNamaOfficial/" target="_blank" rel="noopener">पूरी जानकारी देखें →</a>
+    </article>
+    <article class="update-card" data-search="ssc gd constable भर्ती नौकरी">
+      <span class="chip chip-jobs">सरकारी नौकरी</span>
+      <h3>SSC GD — भर्ती की पूरी जानकारी</h3>
+      <p>SSC GD कांस्टेबल भर्ती के पद, योग्यता, आवेदन प्रक्रिया और परीक्षा की तैयारी से जुड़ी हर जरूरी जानकारी आसान भाषा में।</p>
+      <a class="card-open" href="https://www.facebook.com/SarkariNamaOfficial/" target="_blank" rel="noopener">पूरी जानकारी देखें →</a>
+    </article>
+    <article class="update-card" data-search="rrb ntpc admit card रेलवे एडमिट कार्ड परीक्षा">
+      <span class="chip chip-admit">एडमिट कार्ड</span>
+      <h3>RRB NTPC — एडमिट कार्ड और परीक्षा तिथि</h3>
+      <p>रेलवे NTPC परीक्षा का एडमिट कार्ड कैसे डाउनलोड करें और परीक्षा तिथि की जानकारी। परीक्षा से पहले कार्ड जरूर जांच लें।</p>
+      <a class="card-open" href="https://www.facebook.com/SarkariNamaOfficial/" target="_blank" rel="noopener">पूरी जानकारी देखें →</a>
+    </article>
+    <article class="update-card" data-search="ladli behna लाड़ली बहना योजना महिला">
+      <span class="chip chip-yojana">सरकारी योजना</span>
+      <h3>Ladli Behna Yojana — महिलाओं के लिए</h3>
+      <p>लाड़ली बहना योजना में महिलाओं को हर महीने आर्थिक सहायता मिलती है। पात्रता, आवेदन और किस्त की जानकारी यहां देखें।</p>
+      <a class="card-open" href="https://www.facebook.com/SarkariNamaOfficial/" target="_blank" rel="noopener">पूरी जानकारी देखें →</a>
+    </article>
+  </div>
+  <div class="no-result" id="noResult">इस नाम से कोई अपडेट नहीं मिला। Facebook Page पर रोज़ नई जानकारी मिलती है — वहाँ देख लें।</div>
+</section>
+
+<!-- Useful links -->
+<section class="section" id="links">
+  <h2 class="section-title">काम के लिंक (आधिकारिक वेबसाइट)</h2>
+  <div class="tools-grid">
+    <a class="tool-card" href="https://ssc.gov.in/" target="_blank" rel="noopener">
+      <div class="tool-icon"><svg viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 13h18"/></svg></div>
+      <h3>SSC</h3><p>ssc.gov.in</p>
+    </a>
+    <a class="tool-card" href="https://upsc.gov.in/" target="_blank" rel="noopener">
+      <div class="tool-icon"><svg viewBox="0 0 24 24"><path d="M3 21h18M5 21V10M9.5 21V10M14.5 21V10M19 21V10M2 10l10-6 10 6z"/></svg></div>
+      <h3>UPSC</h3><p>upsc.gov.in</p>
+    </a>
+    <a class="tool-card" href="https://indianrailways.gov.in/" target="_blank" rel="noopener">
+      <div class="tool-icon"><svg viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="13" rx="3"/><path d="M5 10h14M8 20l2-4M16 20l-2-4"/><circle cx="9" cy="13" r=".6"/><circle cx="15" cy="13" r=".6"/></svg></div>
+      <h3>भारतीय रेलवे</h3><p>indianrailways.gov.in</p>
+    </a>
+    <a class="tool-card" href="https://pmkisan.gov.in/" target="_blank" rel="noopener">
+      <div class="tool-icon"><svg viewBox="0 0 24 24"><path d="M12 21v-8M12 13c0-4 3-7 8-7 0 5-3 8-8 7zM12 13c0-4-3-7-8-7 0 5 3 8 8 7z"/></svg></div>
+      <h3>PM Kisan</h3><p>pmkisan.gov.in</p>
+    </a>
+    <a class="tool-card" href="https://pmjay.gov.in/" target="_blank" rel="noopener">
+      <div class="tool-icon"><svg viewBox="0 0 24 24"><path d="M12 21s-7-4.5-9.3-9A5.4 5.4 0 0 1 12 6.5 5.4 5.4 0 0 1 21.3 12C19 16.5 12 21 12 21z"/><path d="M12 8v6M9 11h6"/></svg></div>
+      <h3>Ayushman Bharat</h3><p>pmjay.gov.in</p>
+    </a>
+    <a class="tool-card" href="https://www.ncs.gov.in/" target="_blank" rel="noopener">
+      <div class="tool-icon"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg></div>
+      <h3>राष्ट्रीय करियर सेवा</h3><p>ncs.gov.in</p>
+    </a>
+    <a class="tool-card" href="https://www.digilocker.gov.in/" target="_blank" rel="noopener">
+      <div class="tool-icon"><svg viewBox="0 0 24 24"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/><circle cx="12" cy="15.5" r="1.6"/></svg></div>
+      <h3>DigiLocker</h3><p>digilocker.gov.in</p>
+    </a>
+    <a class="tool-card" href="https://web.umang.gov.in/" target="_blank" rel="noopener">
+      <div class="tool-icon"><svg viewBox="0 0 24 24"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18.5h2"/></svg></div>
+      <h3>UMANG</h3><p>web.umang.gov.in</p>
+    </a>
+  </div>
+</section>
+
+<!-- Follow -->
+<section class="section">
+  <div class="follow-box">
+    <h2>रोज़ की जानकारी के लिए फॉलो करो 🔔</h2>
+    <p>Facebook, YouTube और Instagram — तीनों जगह रोज़ सरकारी नौकरी और योजनाओं की जानकारी मिलती है।</p>
+    <div class="follow-btns">
+      <a class="btn-3d btn-fb" href="https://www.facebook.com/SarkariNamaOfficial/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M13.5 21v-7h2.4l.4-3h-2.8V9.1c0-.9.3-1.5 1.6-1.5h1.3V4.9c-.3 0-1.1-.1-2-.1-2 0-3.4 1.2-3.4 3.5V11H8.5v3H11v7h2.5z"/></svg>Facebook</a>
+      <a class="btn-3d btn-yt" href="https://www.youtube.com/@SarkariNama" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M21.6 7.2a2.5 2.5 0 0 0-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4A2.5 2.5 0 0 0 2.4 7.2 26 26 0 0 0 2 12a26 26 0 0 0 .4 4.8 2.5 2.5 0 0 0 1.8 1.8c1.6.4 7.8.4 7.8.4s6.2 0 7.8-.4a2.5 2.5 0 0 0 1.8-1.8A26 26 0 0 0 22 12a26 26 0 0 0-.4-4.8zM10 15.2V8.8L15.5 12z"/></svg>YouTube</a>
+      <a class="btn-3d btn-ig" href="https://www.instagram.com/sarkarinama/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M12 2.2c3.2 0 3.6 0 4.8.1 3.3.1 4.8 1.7 4.9 4.9.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 3.2-1.7 4.8-4.9 4.9-1.3.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-3.3-.1-4.8-1.7-4.9-4.9-.1-1.3-.1-1.6-.1-4.8s0-3.6.1-4.8C2.4 4 4 2.4 7.2 2.3 8.4 2.2 8.8 2.2 12 2.2zm0 3.6a6.2 6.2 0 1 0 0 12.4 6.2 6.2 0 0 0 0-12.4zm0 10.2a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.4-11.8a1.4 1.4 0 1 0 0 2.9 1.4 1.4 0 0 0 0-2.9z"/></svg>Instagram</a>
+    </div>
+  </div>
+</section>
+
+<div class="container">
+  <div class="disclaimer"><strong>ध्यान दें:</strong> यहाँ दी गई जानकारी सामान्य जानकारी के लिए है। आवेदन करने से पहले संबंधित विभाग की आधिकारिक सूचना (notification) जरूर पढ़ें और तिथियाँ आधिकारिक वेबसाइट पर जांच लें। किसी भी भर्ती या योजना के नाम पर पैसे मांगने वालों से सावधान रहें — सरकारी आवेदन की जानकारी आधिकारिक वेबसाइट पर मुफ्त मिलती है।</div>
+</div>
+
+<!-- Footer -->
+<footer class="site-footer">
+  <div class="footer-nav">
+    <a href="#home">होम</a>
+    <a href="#updates">ताज़ा अपडेट</a>
+    <a href="#links">काम के लिंक</a>
+  </div>
+  <div class="footer-social">
+    <h2>हमें फॉलो करें</h2>
+    <div class="social-icons">
+      <a href="https://www.facebook.com/SarkariNamaOfficial/" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M13.5 21v-7h2.4l.4-3h-2.8V9.1c0-.9.3-1.5 1.6-1.5h1.3V4.9c-.3 0-1.1-.1-2-.1-2 0-3.4 1.2-3.4 3.5V11H8.5v3H11v7h2.5z"/></svg></a>
+      <a href="https://www.youtube.com/@SarkariNama" target="_blank" rel="noopener" aria-label="YouTube"><svg viewBox="0 0 24 24"><path d="M21.6 7.2a2.5 2.5 0 0 0-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4A2.5 2.5 0 0 0 2.4 7.2 26 26 0 0 0 2 12a26 26 0 0 0 .4 4.8 2.5 2.5 0 0 0 1.8 1.8c1.6.4 7.8.4 7.8.4s6.2 0 7.8-.4a2.5 2.5 0 0 0 1.8-1.8A26 26 0 0 0 22 12a26 26 0 0 0-.4-4.8zM10 15.2V8.8L15.5 12z"/></svg></a>
+      <a href="https://www.instagram.com/sarkarinama/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24"><path d="M12 2.2c3.2 0 3.6 0 4.8.1 3.3.1 4.8 1.7 4.9 4.9.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 3.2-1.7 4.8-4.9 4.9-1.3.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-3.3-.1-4.8-1.7-4.9-4.9-.1-1.3-.1-1.6-.1-4.8s0-3.6.1-4.8C2.4 4 4 2.4 7.2 2.3 8.4 2.2 8.8 2.2 12 2.2zm0 3.6a6.2 6.2 0 1 0 0 12.4 6.2 6.2 0 0 0 0-12.4zm0 10.2a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.4-11.8a1.4 1.4 0 1 0 0 2.9 1.4 1.4 0 0 0 0-2.9z"/></svg></a>
+    </div>
+  </div>
+  <p class="footer-about"><strong style="color:#fff">Sarkari Nama</strong> — सरकारी नौकरी, भर्ती, एडमिट कार्ड, रिज़ल्ट और सरकारी योजनाओं की सही जानकारी, सबसे पहले।</p>
+  <div class="footer-bottom">© <span id="year">2026</span> Sarkari Nama. सभी अधिकार सुरक्षित।</div>
+</footer>
+
+<button id="toTop" aria-label="ऊपर जाएँ">↑</button>
+
+<script>
+// आज की तारीख (हिंदी)
+(function(){
+  try{
+    var d=new Date();
+    document.getElementById('todayDate').textContent=
+      d.toLocaleDateString('hi-IN',{weekday:'long',day:'numeric',month:'long',year:'numeric'});
+    document.getElementById('year').textContent=d.getFullYear();
+  }catch(e){}
+})();
+// Ticker को दोहराकर बिना रुके चलाएँ
+(function(){
+  var t=document.getElementById('tickerTrack');
+  if(t){t.innerHTML+=t.innerHTML;}
+})();
+// खोज — अपडेट कार्ड छाँटें
+(function(){
+  var form=document.getElementById('searchForm'),
+      input=document.getElementById('searchInput'),
+      cards=document.querySelectorAll('.update-card'),
+      none=document.getElementById('noResult');
+  function filter(){
+    var q=input.value.trim().toLowerCase(),shown=0;
+    cards.forEach(function(c){
+      var hit=!q||(c.getAttribute('data-search')+' '+c.textContent).toLowerCase().indexOf(q)>-1;
+      c.style.display=hit?'':'none';
+      if(hit)shown++;
+    });
+    none.style.display=shown?'none':'block';
+  }
+  input.addEventListener('input',filter);
+  form.addEventListener('submit',function(e){
+    e.preventDefault();filter();
+    document.getElementById('updates').scrollIntoView({behavior:'smooth'});
+  });
+})();
+// Scroll progress + ऊपर बटन
+(function(){
+  var bar=document.getElementById('progressBar'),btn=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    var h=document.documentElement,
+        max=h.scrollHeight-h.clientHeight,
+        y=h.scrollTop||document.body.scrollTop;
+    bar.style.width=(max>0?(y/max*100):0)+'%';
+    btn.style.display=y>400?'block':'none';
+  },{passive:true});
+  btn.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+})();
+</script>
 </body>
 </html>

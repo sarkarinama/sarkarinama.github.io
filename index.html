@@ -1,516 +1,251 @@
 <!DOCTYPE html>
 <html lang="hi">
 <head>
-<meta charset="utf-8">
+<meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Sarkari Nama — सरकारी नौकरी की हर खबर, सबसे पहले</title>
-<meta name="description" content="Sarkari Nama — सरकारी नौकरी, भर्ती, एडमिट कार्ड, रिज़ल्ट और सरकारी योजनाओं की सही जानकारी सबसे पहले।">
-<link href="https://fonts.googleapis.com" rel="preconnect">
-<link crossorigin href="https://fonts.gstatic.com" rel="preconnect">
-<link href="https://fonts.googleapis.com/css2?family=Mukta:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+<title>Sarkari Nama — Sarkari Naukri, Results, Admit Card, Yojana</title>
+<meta name="description" content="Sarkari Nama — सरकारी नौकरी, रिज़ल्ट, एडमिट कार्ड, आंसर की, सिलेबस और सरकारी योजनाओं की सबसे तेज़ जानकारी।">
 <style>
-
-/* ============================================================
-   Sarkari Nama — Sarkari Result style professional theme
-   Customize: Blogger > Theme > Customize | Widgets: Layout
-   Job posts mein ye Labels use karein:
-   Result | Admit Card | Job | Answer Key | Syllabus | Admission
-   ============================================================ */
-
-
-
-
-
-
-/* ---------- Base ---------- */
-* { box-sizing: border-box; margin: 0; padding: 0; }
-html { scroll-behavior: smooth; }
-body { background: #EEF2F7; color: #1F2937; font: normal 400 15px Mukta, 'Noto Sans', Arial, sans-serif; line-height: 1.65; }
-img { max-width: 100%; height: auto; }
-a { color: #1D4ED8; text-decoration: none; }
-a:hover { text-decoration: underline; }
-h1, h2, h3, h4 { font: normal 700 20px Mukta, 'Noto Sans', sans-serif; line-height: 1.35; }
-.container { max-width: 1180px; margin: 0 auto; padding: 0 16px; }
-#progressBar { position: fixed; top: 0; left: 0; height: 3px; width: 0; background: #F59E0B; z-index: 9999; }
-#toTop { position: fixed; right: 18px; bottom: 18px; width: 56px; height: 56px; border-radius: 50%; border: 2px solid rgba(255,255,255,.85); background: linear-gradient(145deg, #ff8a00, #e91e63); color: #fff; font-size: 24px; font-weight: 700; cursor: pointer; display: none; box-shadow: inset 0 2px 0 rgba(255,255,255,.5), inset 0 -3px 0 rgba(0,0,0,.2); z-index: 999; transition: transform .15s ease; } #toTop:hover { transform: scale(1.1); } #toTop:active { transform: scale(.94); }
-  /* Ring-gadget fix (2026-10-30): the injected .toTop-ring SVG had no fill/stroke styles, so its
-     circles rendered solid black (SVG default) and overflowed below the button as a black disc.
-     Styled here as a proper white scroll-progress ring overlaying the button. */
-  #toTop .toTop-ring { position: absolute; inset: 0; width: 100%; height: 100%; transform: rotate(-90deg); pointer-events: none; }
-  #toTop .toTop-ring-track { fill: none; stroke: rgba(255,255,255,.35); stroke-width: 3; }
-  #toTop .toTop-ring-fill { fill: none; stroke: #fff; stroke-width: 3; stroke-linecap: round; stroke-dasharray: 119.4; }
-  #toTop .toTop-arrow { position: relative; z-index: 1; }
-  /* PageSpeed fixes (2026-10-30): */
-  /* (a) Contrast: only the #e65c00 quick box failed (3.56:1) -> darken it to 5.18:1, other palette colors untouched. */
-  a.quick-job-box[style*="#e65c00"] { background: #C2410C !important; }
-  /* (b) CLS skeletons: fixed-height placeholder rows so columns don't jump when feed posts load. */
-  .col-list li.skel { height: 46px; border-bottom: 1px dashed #e5e9f0; position: relative; }
-  .col-list li.skel::after { content: ""; position: absolute; left: 14px; right: 14px; top: 17px; height: 12px; background: #edf1f6; border-radius: 6px; }
-  /* PageSpeed round 2 (2026-10-30): reserve quick-jobs grid height (it fills via JS after load and
-     pushes everything below it down) + taller skeleton rows on phones where titles wrap to 2 lines. */
-  .quick-jobs-grid { min-height: 132px; }
-  @media (max-width: 768px) {
-    .quick-jobs-grid { min-height: 272px; }
-    .col-list li.skel { height: 56px; }
-    .col-list li.skel::after { top: 22px; }
-  } @keyframes toTopPulse { 0%,100% { box-shadow: inset 0 2px 0 rgba(255,255,255,.5), inset 0 -3px 0 rgba(0,0,0,.2), 0 10px 22px rgba(0,0,0,.35); } 50% { box-shadow: inset 0 2px 0 rgba(255,255,255,.5), inset 0 -3px 0 rgba(0,0,0,.2), 0 10px 30px rgba(233,30,99,.65); } } .post-emoji { display: inline-block; font-size: 1.05em; margin-right: 8px; vertical-align: -2px; animation: postEmojiFloat 3s ease-in-out infinite; } @keyframes postEmojiFloat { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-4px); } }
-
-/* ---------- Top bar ---------- */
-.topbar { background: #12294D; color: #dbe4f0; font-size: 13px; }
-.topbar .container { display: flex; align-items: center; justify-content: center; gap: 14px; padding-top: 7px; padding-bottom: 7px; }
-.topbar .container { display: flex; justify-content: space-between; align-items: center; padding-top: 6px; padding-bottom: 6px; }
-.topbar .social a { color: #dbe4f0; margin-left: 12px; font-weight: 600; }
-/* Footer contact form ko hide karo - ye sirf Contact Us page par dikhega */
-.site-footer .ContactForm, footer .ContactForm, .ContactForm.widget { display: none !important; }
-.social-3d { display: inline-flex; gap: 8px; align-items: center; vertical-align: middle; }
-.s3d { width: 30px; height: 30px; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center;
-  box-shadow: 0 3px 6px rgba(0,0,0,.35), inset 0 1px 1px rgba(255,255,255,.4), inset 0 -2px 3px rgba(0,0,0,.25);
-  transition: transform .15s; }
-.s3d:hover { transform: translateY(-2px) scale(1.08); }
-.s3d:active { transform: translateY(1px) scale(.96); box-shadow: 0 1px 3px rgba(0,0,0,.35), inset 0 1px 1px rgba(255,255,255,.4); }
-.s3d svg { width: 16px; height: 16px; fill: #fff; filter: drop-shadow(0 1px 1px rgba(0,0,0,.3)); }
-.s3d-yt { background: linear-gradient(145deg, #ff4e45, #c00); }
-.s3d-fb { background: linear-gradient(145deg, #4c7dcc, #2d5aa8); }
-.s3d-tg { background: linear-gradient(145deg, #3fb0e8, #1d8bc4); }
-.s3d-wa { background: linear-gradient(145deg, #35d06b, #1da851); }
-.s3d-x { background: linear-gradient(145deg, #3a3a3a, #000); }
-.join-bar { background: linear-gradient(90deg, #0f172a, #1e3a5f); color: #fff; padding: 8px 0; font-size: 14px; }
-.join-inner { display: flex; align-items: center; justify-content: center; gap: 14px; flex-wrap: wrap; }
-.join-btn { display: inline-flex; align-items: center; gap: 6px; padding: 6px 16px; border-radius: 20px; color: #fff; font-weight: 700; text-decoration: none; box-shadow: 0 2px 6px rgba(0,0,0,.3), inset 0 1px 1px rgba(255,255,255,.35); }
-.join-btn:hover { color: #fff; text-decoration: none; transform: translateY(-1px); }
-.join-tg { background: linear-gradient(145deg, #3fb0e8, #1d8bc4); }
-.join-wa { background: linear-gradient(145deg, #35d06b, #1da851); }
-@media (max-width: 560px) { .join-text { display: none; } }
-.topbar .social a:hover { color: #F59E0B; }
-
-/* ---------- Header ---------- */
-.site-header { background: #1A3A6B; }
-.header-inner { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 18px 16px; }
-.brand { display: flex; align-items: center; gap: 12px; }
-.brand-logo { width: 52px; height: 52px; border-radius: 12px; flex-shrink: 0; margin-top: -7px; }
-.brand-badge { width: 52px; height: 52px; border-radius: 12px; background: #F59E0B; color: #12294D; display: flex; align-items: center; justify-content: center; font: normal 700 20px Mukta, 'Noto Sans', sans-serif; font-size: 26px; font-weight: 800; flex-shrink: 0; }
-.site-title { color: #FFFFFF; font-size: 30px; font-weight: 800; line-height: 1.1; }
-.site-title a { color: #FFFFFF; }
-.site-title a:hover { text-decoration: none; }
-.site-tagline { color: #b9c7dd; font-size: 13px; }
-.header-search { display: flex; flex-shrink: 0; }
-.header-search input { border: none; border-radius: 6px 0 0 6px; padding: 10px 14px; font: normal 400 15px Mukta, 'Noto Sans', Arial, sans-serif; width: 230px; outline: none; }
-.header-search button { border: none; background: #F59E0B; color: #12294D; font-weight: 700; border-radius: 0 6px 6px 0; padding: 0 18px; cursor: pointer; font: normal 400 15px Mukta, 'Noto Sans', Arial, sans-serif; }
-
-/* ---------- Nav ---------- */
-.main-nav { background: #12294D; position: sticky; top: 0; z-index: 500; box-shadow: 0 4px 0 rgba(0,0,0,.25), 0 10px 24px rgba(0,0,0,.25); border-bottom: 3px solid rgba(255,255,255,.18); }
-.nav-list { list-style: none; display: flex; flex-wrap: wrap; }
-.nav-list > li { position: relative; }
-.nav-list > li > a { display: block; color: #fff; font-weight: 600; padding: 11px 16px; font-size: 15px; margin: 5px 4px; border-radius: 10px; background: linear-gradient(180deg, rgba(255,255,255,.22), rgba(255,255,255,0) 55%); box-shadow: inset 0 1px 0 rgba(255,255,255,.35), inset 0 -3px 0 rgba(0,0,0,.25), 0 4px 10px rgba(0,0,0,.3); text-shadow: 0 1px 2px rgba(0,0,0,.4); transition: transform .15s ease, box-shadow .15s ease; }
-.nav-list > li > a:hover, .nav-list > li:hover > a { background: #F59E0B; color: #12294D; text-decoration: none; transform: translateY(-2px); box-shadow: inset 0 1px 0 rgba(255,255,255,.5), inset 0 -3px 0 rgba(0,0,0,.2), 0 8px 16px rgba(0,0,0,.35); } .nav-list > li > a:active { transform: translateY(2px); box-shadow: inset 0 1px 0 rgba(255,255,255,.25), inset 0 -1px 0 rgba(0,0,0,.25), 0 2px 5px rgba(0,0,0,.3); }
-.nav-list > li.kids-link > a { background: #7C3AED; color: #fff; font-weight: 700; }
-.nav-list > li.kids-link > a:hover { background: #6D28D9; color: #fff; }
-.has-dropdown > a::after { content: ' \25BE'; font-size: 12px; }
-.dropdown { display: none; position: absolute; top: 100%; left: 0; background: #fff; min-width: 220px; list-style: none; box-shadow: 0 8px 24px rgba(0,0,0,.18); border-radius: 0 0 10px 10px; overflow: hidden; z-index: 600; }
-.has-dropdown:hover .dropdown, .has-dropdown.open .dropdown { display: block; }
-.dropdown a { display: block; padding: 11px 18px; color: #1F2937; font-size: 14px; font-weight: 500; }
-.dropdown a:hover { background: #f1f5fb; color: #1A3A6B; text-decoration: none; }
-.nav-toggle { display: none; background: none; border: none; color: #fff; font-size: 26px; padding: 10px 16px; cursor: pointer; }
-
-/* ---------- Ticker ---------- */
-.ticker-wrap { background: #fff; border-bottom: 3px solid #F59E0B; }
-.ticker { display: flex; align-items: stretch; }
-.ticker-label { background: #C62828; color: #fff; font-weight: 700; padding: 10px 18px; white-space: nowrap; display: flex; align-items: center; }
-.ticker-view { overflow: hidden; flex: 1; display: flex; align-items: center; }
-.ticker-track { display: inline-flex; gap: 48px; padding-left: 24px; white-space: nowrap; animation: tick 70s linear infinite; }
-.ticker-view:hover .ticker-track { animation-play-state: paused; }
-.ticker-track a { color: #1F2937; font-weight: 600; font-size: 14px; }
-.ticker-track a:hover { color: #C62828; }
-/* Colorful quick boxes: latest posts auto (SarkariResult style) */
-.quick-jobs-wrap { padding: 10px 0 2px; }
-.quick-jobs-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; }
-.quick-job-box { color: #fff !important; font-weight: 700; font-size: 13px; line-height: 1.35; text-align: center; padding: 12px 8px; border-radius: 4px; display: flex; align-items: center; justify-content: center; min-height: 62px; }
-.quick-job-box:hover { filter: brightness(1.08); color: #fff !important; }
-@media (max-width: 768px) { .quick-jobs-grid { grid-template-columns: repeat(2, 1fr); } }
-@keyframes tick { from { transform: translateX(0); } to { transform: translateX(-50%); } }
-
-/* ---------- Job columns ---------- */
-.job-columns { padding: 26px 16px 6px; }
-.col-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-bottom: 18px; }
-.job-col { background: #FFFFFF; border-radius: 10px; overflow: hidden; box-shadow: 0 2px 10px rgba(0,0,0,.07); display: flex; flex-direction: column; }
-.col-head { color: #fff; font-size: 18px; text-align: center; padding: 11px; font-weight: 700; border-radius: 10px; margin: 12px 10px 0; }
-
-.col-results { background: #C62828; } .col-admit { background: #2E7D32; } .col-jobs { background: #1565C0; }
-.col-answerkey { background: #C2410C; } .col-syllabus { background: #6A1B9A; } .col-admission { background: #00838F; }
-.col-diet { background: #3E6B22; }
-.col-list { list-style: none; padding: 8px 0; flex: 1; }
-.col-list li { border-bottom: 1px dashed #e5e9f0; }
-.col-list li:last-child { border-bottom: none; }
-.col-list li a { display: flex; justify-content: space-between; gap: 8px; padding: 9px 14px; font-size: 14px; color: #1F2937; font-weight: 500; }
-.col-list li a:hover { color: #1D4ED8; background: #f6f9fd; text-decoration: none; }
-.col-list .c-date { color: #6B7280; font-size: 12px; white-space: nowrap; }
-.col-list .empty, .col-list .loading { padding: 16px; text-align: center; color: #6B7280; font-size: 14px; }
-.col-more { display: block; text-align: center; font-weight: 700; font-size: 15px; padding: 12px; margin: 12px 14px; border-radius: 999px; background: linear-gradient(180deg, rgba(255,255,255,.35), rgba(255,255,255,0) 50%), #F59E0B; color: #fff; box-shadow: inset 0 1px 0 rgba(255,255,255,.45), inset 0 -3px 0 rgba(0,0,0,.25), 0 5px 12px rgba(0,0,0,.28); transition: transform .15s ease, box-shadow .15s ease; }
-.col-more:hover { background: linear-gradient(180deg, rgba(255,255,255,.4), rgba(255,255,255,0) 50%), #F59E0B; color: #fff; text-decoration: none; transform: translateY(-2px); box-shadow: inset 0 1px 0 rgba(255,255,255,.5), inset 0 -3px 0 rgba(0,0,0,.25), 0 8px 16px rgba(0,0,0,.32); }
-.col-more:active { transform: translateY(2px); box-shadow: inset 0 1px 0 rgba(255,255,255,.3), inset 0 -1px 0 rgba(0,0,0,.25), 0 2px 6px rgba(0,0,0,.25); }
-
-/* ---------- Tools ---------- */
-.tools-section { padding: 10px 16px 26px; }
-.section-title { font-size: 24px; margin-bottom: 16px; display: flex; align-items: center; gap: 10px; }
-.section-title::before { content: ''; width: 6px; height: 26px; border-radius: 3px; background: #F59E0B; }
-.tools-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 10px; }
-@media (max-width: 640px) {
-  .tools-grid { grid-template-columns: repeat(2, 1fr); gap: 8px; }
-  .tool-card { padding: 14px 8px; }
-  .tool-card .t-icon { width: 44px; height: 44px; font-size: 22px; }
-  .tool-card h4 { font-size: 13px; }
-  .tool-card p { font-size: 11px; }
-}
-.tool-card { background: linear-gradient(180deg, #ffffff, #eef2f7); border-radius: 12px; padding: 14px 10px; text-align: center; box-shadow: inset 0 1px 0 #ffffff, 0 6px 0 rgba(0,0,0,.08), 0 12px 22px rgba(0,0,0,.14); color: #1F2937; border: 1px solid #dde5ee; border-top: 4px solid #F59E0B; transition: transform .15s ease, box-shadow .15s ease; }
-.tool-card:hover { text-decoration: none; transform: translateY(-4px); box-shadow: inset 0 1px 0 #ffffff, 0 10px 0 rgba(0,0,0,.08), 0 18px 30px rgba(0,0,0,.18); } .tool-card:active { transform: translateY(2px); box-shadow: inset 0 1px 0 #ffffff, 0 2px 0 rgba(0,0,0,.08), 0 6px 12px rgba(0,0,0,.12); }
-.tool-card h3 { font-size: 14px; margin: 8px 0 4px; color: #1A3A6B; }
-.tool-card p { font-size: 12px; color: #6B7280; }
-.tool-icon { width: 40px; height: 40px; margin: 0 auto; border-radius: 14px; background: linear-gradient(180deg, #ffffff, #dbeafe); display: flex; align-items: center; justify-content: center; box-shadow: inset 0 1px 0 #ffffff, inset 0 -3px 0 rgba(0,0,0,.08), 0 4px 8px rgba(0,0,0,.18); }
-.tool-icon svg { width: 28px; height: 28px; stroke: #1A3A6B; }
-
-/* ---------- Content layout ---------- */
-.content-wrap { display: flex; gap: 22px; align-items: flex-start; padding: 6px 16px 50px; max-width: 1180px; margin: 0 auto; }
-.main-col { flex: 1; min-width: 0; background: #FFFFFF; border-radius: 10px; padding: 24px; box-shadow: 0 2px 10px rgba(0,0,0,.06); }
-.sidebar { width: 300px; flex-shrink: 0; }
-.sidebar .widget { background: #FFFFFF; border-radius: 10px; padding: 18px; margin-bottom: 18px; box-shadow: 0 2px 10px rgba(0,0,0,.06); }
-.sidebar .widget h2 { font-size: 17px; margin-bottom: 12px; padding-bottom: 8px; border-bottom: 3px solid #F59E0B; }
-.sidebar ul { list-style: none; }
-.sidebar ul li { padding: 7px 0; border-bottom: 1px dashed #e5e9f0; font-size: 14px; }
-.sidebar ul li:last-child { border: none; }
-.sidebar .search-form { display: flex; }
-.sidebar .search-form input { flex: 1; min-width: 0; border: 2px solid #e5e9f0; border-radius: 6px 0 0 6px; padding: 9px 12px; font: normal 400 15px Mukta, 'Noto Sans', Arial, sans-serif; outline: none; }
-.sidebar .search-form button { border: none; background: #1A3A6B; color: #fff; border-radius: 0 6px 6px 0; padding: 0 16px; font-weight: 700; cursor: pointer; }
-
-/* ---------- Update list (Blog widget index) ---------- */
-.update-list { display: flex; flex-direction: column; }
-.update-row { display: flex; align-items: center; gap: 10px; padding: 12px 6px; border-bottom: 1px solid #eef1f6; color: #1F2937; font-weight: 500; }
-.update-row:hover { background: #f6f9fd; text-decoration: none; }
-.update-row .u-bullet { color: #C62828; font-weight: 700; }
-.update-row .u-date { margin-left: auto; font-size: 12px; color: #6B7280; white-space: nowrap; } .update-row .u-title { flex: 1; } .row-open { margin-left: auto; white-space: nowrap; flex-shrink: 0; background: linear-gradient(180deg, rgba(255,255,255,.35), rgba(255,255,255,0) 50%), #F59E0B; color: #fff; font-size: 13px; font-weight: 700; padding: 7px 14px; border-radius: 999px; box-shadow: inset 0 1px 0 rgba(255,255,255,.45), inset 0 -3px 0 rgba(0,0,0,.25), 0 4px 10px rgba(0,0,0,.25); transition: transform .15s ease, box-shadow .15s ease; } .update-row:hover .row-open { transform: translateY(-2px); box-shadow: inset 0 1px 0 rgba(255,255,255,.5), inset 0 -3px 0 rgba(0,0,0,.25), 0 7px 14px rgba(0,0,0,.3); } .copy-link-btn { border: none; cursor: pointer; background: linear-gradient(180deg, rgba(255,255,255,.35), rgba(255,255,255,0) 50%), #1A3A6B; color: #fff; font-size: 14px; font-weight: 700; padding: 9px 16px; border-radius: 999px; box-shadow: inset 0 1px 0 rgba(255,255,255,.45), inset 0 -3px 0 rgba(0,0,0,.25), 0 4px 10px rgba(0,0,0,.25); transition: transform .15s ease, box-shadow .15s ease; } .copy-link-btn:hover { transform: translateY(-2px); box-shadow: inset 0 1px 0 rgba(255,255,255,.5), inset 0 -3px 0 rgba(0,0,0,.25), 0 7px 14px rgba(0,0,0,.3); } .copy-link-btn:active { transform: translateY(2px); box-shadow: inset 0 1px 0 rgba(255,255,255,.3), inset 0 -1px 0 rgba(0,0,0,.25), 0 2px 5px rgba(0,0,0,.25); } .modal-pagebar { padding: 16px 24px 0; } .modal-pagebtn { display: block; text-align: center; background: linear-gradient(180deg, rgba(255,255,255,.35), rgba(255,255,255,0) 50%), #F59E0B; color: #fff; font-size: 14px; font-weight: 700; padding: 10px; border-radius: 12px; text-decoration: none; box-shadow: inset 0 1px 0 rgba(255,255,255,.45), inset 0 -3px 0 rgba(0,0,0,.25), 0 6px 14px rgba(0,0,0,.28); transition: transform .15s ease, box-shadow .15s ease; } .modal-pagebtn:hover { color: #fff; text-decoration: none; transform: translateY(-2px); box-shadow: inset 0 1px 0 rgba(255,255,255,.5), inset 0 -3px 0 rgba(0,0,0,.25), 0 10px 20px rgba(0,0,0,.32); } .modal-pagebtn:active { transform: translateY(2px); } .col-emoji { display: inline-block; margin-right: 6px; animation: postEmojiFloat 3s ease-in-out infinite; } 
-
-/* ---------- Single post ---------- */
-.post-full h1.post-title { font-size: 30px; margin-bottom: 8px; color: #1A3A6B; }
-.post-byline { font-size: 13px; color: #6B7280; margin-bottom: 18px; padding-bottom: 14px; border-bottom: 2px solid #eef1f6; }
-.post-body { font-size: 16px; }
-.post-body p { margin-bottom: 14px; }
-.post-body h2, .post-body h3 { margin: 22px 0 10px; color: #1A3A6B; }
-/* SarkariResult-style blue section headers */
-.post-body h3 { background: #1a237e; color: #fff !important; padding: 10px 14px; font-size: 16px; border-radius: 3px; margin: 20px 0 12px; }
-/* You May Also Check box */
-.also-check { border: 1px solid #d7dee9; background: #fffde7; border-radius: 4px; padding: 12px 14px; margin: 20px 0; font-size: 15px; }
-.also-check .ac-label { color: #b71c1c; font-weight: 700; }
-.also-check a.ac-link { font-weight: 700; color: #111; display: block; margin-top: 6px; }
-.also-check a.ac-link:hover { color: #1a237e; }
-/* FAQ box */
-.post-sec-head { background: #1a237e; color: #fff; padding: 10px 14px; font-size: 16px; font-weight: 700; border-radius: 3px; margin: 20px 0 0; }
-.faq-box { border: 1px solid #d7dee9; border-top: none; border-radius: 0 0 4px 4px; margin: 0 0 20px; }
-.faq-box p { padding: 10px 14px; margin: 0; border-bottom: 1px solid #eee; font-size: 14px; }
-.faq-box p:last-child { border-bottom: none; }
-.faq-box p:nth-child(even) { background: #f8fafc; }
-.post-body table { border-collapse: collapse; width: 100%; margin: 16px 0; font-size: 14px; }
-.post-body th, .post-body td { border: 1px solid #d7dee9; padding: 9px 12px; text-align: left; }
-.post-body th { background: #1A3A6B; color: #fff; }
-.post-body a { font-weight: 600; }
-.disclaimer { background: #fff8e6; border: 1px solid #f0d98c; border-left: 5px solid #F59E0B; border-radius: 8px; padding: 14px 18px; margin: 22px 0; font-size: 14px; }
-.post-labels { margin-top: 20px; }
-.share-box { margin-top: 18px; padding: 16px; background: #f6f9fd; border-radius: 10px; display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
-.share-btn { padding: 8px 18px; border-radius: 999px; color: #fff; font-weight: 700; font-size: 13px; }
-.share-btn:hover { opacity: .88; color: #fff; text-decoration: none; }
-.share-wa { background: #25D366; } .share-fb { background: #1877F2; } .share-x { background: #111; } .share-tg { background: #229ED9; }
-
-/* ---------- Footer ---------- */
-.site-footer { background: #111C33; color: #c3cede; margin-top: 10px; }
-.footer-grid { display: grid; grid-template-columns: 1.4fr 1fr; gap: 32px; padding: 44px 16px 26px; max-width: 1180px; margin: 0 auto; }
-.site-footer h2 { color: #fff; font-size: 18px; margin-bottom: 14px; }
-.site-footer ul { list-style: none; }
-.site-footer ul li { margin-bottom: 8px; font-size: 14px; }
-.site-footer a { color: #c3cede; }
-.site-footer a:hover { color: #F59E0B; }
-.site-footer p { font-size: 14px; }
-.footer-bottom { border-top: 1px solid rgba(255,255,255,.12); padding: 16px; text-align: center; font-size: 13px; color: #93a0b8; }
-.footer-nav { text-align: center; padding: 18px 16px 4px; }
-.footer-nav a { color: #c3cede; font-size: 15px; margin: 0 14px; font-weight: 600; }
-.footer-nav a:hover { color: #fff; text-decoration: underline; }
-/* AdSense ad slots - responsive */
-.ads-section { text-align: center; padding: 8px 0; overflow: hidden; }
-.ads-section:empty { display: none; }
-.ad-slot-mid { margin: 6px auto; max-width: 1180px; }
-.ad-in-article { margin: 20px 0; text-align: center; overflow: hidden; }
-/* Hide orphaned Blogger Label/Categories widget (not used in this design) */
-.widget.Label { display: none !important; }
-/* Around The Web - social icons */
-.footer-social { text-align: center; padding: 20px 16px 6px; }
-.footer-social h2 { color: #fff; font-size: 20px; letter-spacing: 2px; margin-bottom: 16px; font-weight: 700; }
-.social-icons { display: flex; justify-content: center; gap: 18px; }
-.social-icons a { width: 52px; height: 52px; border: 2px solid #c3cede; border-radius: 50%; display: flex; align-items: center; justify-content: center; transition: all .2s; }
-.social-icons a:hover { border-color: #fff; background: rgba(255,255,255,.1); transform: scale(1.08); }
-.social-icons svg { width: 24px; height: 24px; fill: #fff; }
-
-/* ---------- Modals (same-page view, no refresh) ---------- */
-.modal-overlay { position: fixed; inset: 0; background: rgba(10,20,40,.72); z-index: 2000; display: none; align-items: flex-start; justify-content: center; padding: 4vh 14px; }
-.modal-overlay.open { display: flex; }
-.modal-box { background: #fff; border-radius: 14px; max-width: 840px; width: 100%; max-height: 92vh; overflow-y: auto; box-shadow: 0 20px 60px rgba(0,0,0,.35); animation: mpop .25s ease; }
-@keyframes mpop { from { transform: translateY(26px); opacity: 0; } }
-.modal-head { position: sticky; top: 0; background: #1A3A6B; color: #fff; padding: 12px 18px; display: flex; align-items: center; gap: 10px; border-radius: 14px 14px 0 0; z-index: 2; }
-.modal-head h3 { flex: 1; font-size: 17px; color: #fff; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-.modal-close { background: rgba(255,255,255,.16); border: none; color: #fff; font-size: 20px; width: 36px; height: 36px; border-radius: 50%; cursor: pointer; flex-shrink: 0; }
-.modal-close:hover { background: #C62828; }
-.modal-body { padding: 24px; }
-.modal-loading { padding: 60px 20px; text-align: center; color: #6B7280; }
-.modal-error { padding: 40px 20px; text-align: center; color: #C62828; }
-#toolFrame { width: 100%; height: 76vh; border: none; display: block; border-radius: 0 0 14px 14px; background: #fff; }
-.tool-share { background: #25D366; color: #fff; font-weight: 700; font-size: 13px; padding: 8px 16px; border-radius: 999px; white-space: nowrap; flex-shrink: 0; }
-.tool-share:hover { color: #fff; text-decoration: none; opacity: .9; }
-
-/* ---------- Responsive ---------- */
-@media (max-width: 960px) {
-  .col-grid { grid-template-columns: 1fr; }
-  .content-wrap { flex-direction: column; }
-  .sidebar { width: 100%; }
-  .header-inner { flex-wrap: wrap; }
-  .header-search { width: 100%; } .header-search input { flex: 1; }
-  .footer-grid { grid-template-columns: 1fr; }
-  .nav-toggle { display: block; }
-  .nav-list { display: none; flex-direction: column; width: 100%; }
-  .nav-list.show { display: flex; }
-  .dropdown { position: static; box-shadow: none; border-radius: 0; }
-  .topbar .t-date { display: none; }
-}
-
-/* Footer promo join buttons: SMALL CIRCULAR icon-only buttons, keep 3D depth + press effect from existing CSS */
-.join-bar .join-btn{
-width:36px!important;
-height:36px!important;
-min-width:36px!important;
-padding:0!important;
-border-radius:50%!important;
-display:inline-flex!important;
-align-items:center!important;
-justify-content:center!important;
-font-size:0!important;
-line-height:1!important;
-}
-.join-bar .join-btn svg{
-width:18px!important;
-height:18px!important;
-fill:#fff!important;
-filter:drop-shadow(0 1px 1px rgba(0,0,0,.3));
-}
-/* Top date bar: social icons flush against the viewport's right edge (desktop + mobile).
-Two-part cause of the gap: (1) .container{max-width:1180px;margin:0 auto} centered the
-topbar row, and (2) the theme centers the row content, so the icons sat mid-row — the
-earlier padding-right:0 alone could never move them. A full-width row plus
-margin-left:auto on the icon group pins the icons to the viewport's right edge at every
-width. The date stays on the left on desktop (the theme hides it below 961px). */
-.topbar .container{max-width:none!important;padding-right:0!important;}
-.topbar .container .social-3d{margin-left:auto!important;margin-right:0!important;}
-@media (min-width:961px){
-.topbar .container .t-date{flex:1 1 auto!important;display:flex!important;align-items:center!important;}
-}
-/* Header compaction: make the header block (logo + title + tagline + search) visibly
-shorter. Reduces logo size, title/tagline font sizes, search height/padding, and the
-header vertical padding. All elements stay visible and functional; layout unchanged. */
-.header-inner{padding:8px 16px!important;gap:12px!important;}
-.brand{gap:8px!important;}
-.brand-logo{width:36px!important;height:36px!important;border-radius:8px!important;margin-top:0!important;}
-.brand-badge{width:36px!important;height:36px!important;border-radius:8px!important;font-size:18px!important;}
-.site-title{font-size:21px!important;line-height:1.15!important;}
-.site-tagline{font-size:11.5px!important;}
-.header-search input{padding:7px 12px!important;font-size:13px!important;}
-.header-search button{padding:0 14px!important;font-size:13px!important;}
-/* Mobile nav: Tools dropdown becomes a reliable tap-toggle, full-width single column */
-@media (max-width:960px){
-#navList .has-dropdown>a{display:flex;align-items:center;justify-content:space-between;width:100%;cursor:pointer;}
-#navList .has-dropdown.open>ul.dropdown{display:block!important;}
-#navList ul.dropdown{position:static!important;width:100%!important;max-width:100%!important;min-width:0!important;column-count:1!important;column-gap:0!important;margin:0;padding:0;border-radius:0!important;box-shadow:none!important;}
-#navList ul.dropdown>li{break-inside:avoid;}
-#navList ul.dropdown>li>a{display:block;padding:12px 22px;font-size:14px;font-weight:500;color:#1f2937;border-top:1px solid #e7ecf3;text-decoration:none;}
-#navList ul.dropdown>li>a:hover,#navList ul.dropdown>li>a:active{background:#eaf1fd;color:#1A3A6B;}
-}
-/* On touch devices, rely on the tap toggle (not hover emulation) */
-@media (max-width:960px) and (hover:none){
-#navList .has-dropdown:hover>ul.dropdown{display:none;}
-#navList .has-dropdown.open:hover>ul.dropdown{display:block!important;}
-}
-/* Nav + ticker compaction: make the dark nav strip and the Latest Updates ticker strip shorter. Reduces nav link padding/font size and ticker label/track padding/font sizes. The 160s ticker animation speed, hover-pause, and looping are untouched. */
-.main-nav .nav-list>li>a{padding:7px 12px!important;font-size:14px!important;}
-.ticker-label{padding:6px 14px!important;font-size:13px!important;}
-.ticker-track{padding-left:16px!important;gap:36px!important;}
-.ticker-track a{font-size:13px!important;}
-/* Footer compaction: make the footer area visibly shorter. Reduces section padding, gaps between footer blocks, and font sizes slightly. All elements stay visible and functional; back-to-top button untouched. */
-.site-footer{margin-top:8px!important;}
-.footer-grid{padding:24px 16px 16px!important;gap:24px!important;}
-.site-footer h2{font-size:16px!important;margin-bottom:10px!important;}
-.site-footer ul li{margin-bottom:6px!important;font-size:13px!important;}
-.site-footer p{font-size:13px!important;}
-.footer-nav{padding:12px 16px 2px!important;}
-.footer-nav a{font-size:14px!important;margin:0 10px!important;}
-.footer-social{padding:14px 16px 4px!important;}
-.footer-social h2{font-size:17px!important;margin-bottom:10px!important;}
-.footer-bottom{padding:10px 16px!important;font-size:12px!important;}
-header+.join-bar{display:none!important}.join-btn{box-shadow:0 4px 0 rgba(0,0,0,.25),0 6px 12px rgba(0,0,0,.3),inset 0 1px 1px rgba(255,255,255,.35)!important}.join-btn:active{transform:translateY(3px)!important;box-shadow:0 1px 0 rgba(0,0,0,.25),inset 0 1px 1px rgba(255,255,255,.35)!important}.topbar .container{padding-top:2px!important;padding-bottom:2px!important}.nav-list>li>a{padding:10px 14px!important}.topbar .container{padding-right:0!important}ul.dropdown{min-width:660px!important;column-count:3;column-gap:0}ul.dropdown li{break-inside:avoid}@media(max-width:768px){ul.dropdown{min-width:220px!important;column-count:1}}
-/* Sarkari Nama branding only: Instagram icon gradient (theme had Telegram slot) */
-.s3d-ig { background: linear-gradient(145deg, #feda75, #d62976 55%, #962fbf); }
-.join-fb { background: linear-gradient(145deg, #4c7dcc, #2d5aa8); }
-.join-yt { background: linear-gradient(145deg, #ff4e45, #c00); }
-</style>
-<style>
-/* Post page (blog-post layout, theme colours) */
-.post-wrap{max-width:900px;margin:18px auto;padding:0 14px}
-.post-card{background:#fff;border-radius:10px;box-shadow:0 2px 10px rgba(18,41,77,.12);padding:26px 28px;border-top:5px solid #F59E0B}
-.post-cat{display:inline-block;background:#1A3A6B;color:#fff;font-weight:700;font-size:13px;padding:4px 14px;border-radius:20px;margin-bottom:12px}
-.post-title{color:#12294D;font-size:28px;line-height:1.35;margin:0 0 8px}
-.post-meta{color:#5b6b80;font-size:13.5px;border-bottom:1px dashed #c9d4e4;padding-bottom:12px;margin-bottom:16px}
-.post-body{font-size:16.5px;line-height:1.85;color:#22314a}
-.post-body h2{color:#1A3A6B;font-size:21px;margin:26px 0 8px;border-left:5px solid #F59E0B;padding-left:10px}
-.post-body ul,.post-body ol{margin:6px 0 14px 22px}
-.post-body li{margin-bottom:6px}
-.post-body table{width:100%;border-collapse:collapse;margin:10px 0 16px}
-.post-body th,.post-body td{border:1px solid #c9d4e4;padding:9px 12px;text-align:left;font-size:15.5px}
-.post-body th{background:#1A3A6B;color:#fff}
-.post-body tr:nth-child(even) td{background:#EEF2F7}
-.official-btn{display:inline-block;background:linear-gradient(180deg,#ffb42e,#F59E0B);color:#12294D!important;font-weight:800;padding:12px 26px;border-radius:8px;text-decoration:none;box-shadow:0 4px 0 #b96f00;margin:10px 0}
-.warn-box{background:#fff8e1;border-left:5px solid #F59E0B;padding:14px 16px;border-radius:6px;margin:20px 0}
-.faq-q{font-weight:800;color:#12294D;margin-top:16px}
-.more-posts{margin-top:26px}
-.more-posts .update-row{margin-bottom:8px}
-.back-home{display:inline-block;margin:16px 0 4px;font-weight:800;color:#1A3A6B;text-decoration:none}
-@media(max-width:640px){.post-card{padding:18px 16px}.post-title{font-size:22px}}
-
-/* Single-page views */
-.post-view[hidden],.category-view[hidden],#homeView[hidden]{display:none!important}
-.u-date,.u-cat{display:block;font-size:12.5px;color:#5b6b7f;font-weight:600;margin-top:2px}
-.back-home-bottom{display:inline-block;margin:22px 0 10px;background:#1A3A6B;color:#fff!important;padding:11px 24px;border-radius:8px}
+*{box-sizing:border-box}body{margin:0;font-family:'Segoe UI',Arial,Helvetica,sans-serif;background:#eef1f6;color:#1a1a2e;font-size:15px;line-height:1.55}
+a{color:#0d47a1;text-decoration:none}a:hover{text-decoration:underline;color:#c62828}
+.wrap{max-width:1180px;margin:0 auto;padding:0 10px}
+#progressBar{position:fixed;top:0;left:0;height:3px;background:#ffb300;width:0;z-index:99}
+.top-strip{background:#111827;color:#cbd5e1;font-size:12.5px;padding:5px 0}
+.top-strip .wrap{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.top-strip a{color:#fbbf24;font-weight:600}
+header.site{background:linear-gradient(120deg,#7f1d3a,#a4133c 55%,#c9184a);color:#fff;padding:18px 0 16px}
+header.site .wrap{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+.logo-badge{width:64px;height:64px;border-radius:50%;background:#fff;color:#a4133c;display:flex;align-items:center;justify-content:center;font-size:30px;font-weight:800;border:3px solid #ffb300;flex:none;box-shadow:0 4px 14px rgba(0,0,0,.3)}
+.site-name{font-size:34px;font-weight:800;letter-spacing:.5px;line-height:1.1}
+.site-name small{display:block;font-size:14px;font-weight:600;color:#ffd6e0;letter-spacing:1.5px}
+.tagline{margin-left:auto;text-align:right;font-size:14px;color:#ffe4ec;max-width:340px}
+nav.main{background:#111827;position:sticky;top:0;z-index:50;box-shadow:0 2px 8px rgba(0,0,0,.25)}
+nav.main .wrap{display:flex;align-items:center;gap:2px;flex-wrap:wrap}
+nav.main a{color:#fff;font-weight:700;font-size:14px;padding:11px 13px;display:block}
+nav.main a:hover{background:#a4133c;text-decoration:none}
+#navList{display:contents}
+#navToggle{display:none;background:none;border:0;color:#fff;font-size:20px;padding:9px 12px;cursor:pointer}
+.search-bar{margin-left:auto;display:flex;padding:6px 0}
+.search-bar input{border:0;border-radius:20px 0 0 20px;padding:8px 14px;width:190px;font-size:14px;outline:none}
+.search-bar button{border:0;background:#ffb300;color:#111827;font-weight:800;border-radius:0 20px 20px 0;padding:8px 16px;cursor:pointer}
+.ticker{background:#fff;border-bottom:2px solid #a4133c;display:flex;align-items:stretch;overflow:hidden}
+.ticker-label{background:#a4133c;color:#fff;font-weight:800;padding:8px 14px;flex:none;font-size:13.5px}
+.ticker-track{white-space:nowrap;overflow:hidden;display:flex;align-items:center}
+.ticker-inner{display:inline-block;padding-left:20px;animation:tick 45s linear infinite}
+.ticker:hover .ticker-inner{animation-play-state:paused}
+@keyframes tick{from{transform:translateX(0)}to{transform:translateX(-60%)}}
+.ticker a{font-weight:600;font-size:14px}
+.cat-boxes{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:16px 0}
+.cat-box{color:#fff!important;font-weight:800;font-size:17px;text-align:center;padding:20px 8px;border-radius:10px;box-shadow:0 3px 10px rgba(0,0,0,.18);transition:transform .15s}
+.cat-box:hover{transform:translateY(-3px);text-decoration:none}
+.cols{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:14px 0}
+.col-box{background:#fff;border:1px solid #d7dde8;border-radius:10px;overflow:hidden;box-shadow:0 2px 8px rgba(15,23,42,.06);display:flex;flex-direction:column}
+.col-head{margin:0;color:#fff;font-size:17px;text-align:center;padding:10px}
+.col-head a{color:#fff}
+.link-list{list-style:none;margin:0;padding:8px 12px;flex:1}
+.link-list li{padding:6px 0 6px 16px;border-bottom:1px dashed #e2e8f0;position:relative;font-size:14.5px}
+.link-list li:before{content:"▸";position:absolute;left:0;color:#a4133c;font-weight:800}
+.link-list a{font-weight:600}
+.view-more{display:block;text-align:center;font-weight:800;color:#a4133c;padding:9px;background:#fdf2f5;border-top:1px solid #f3d7df}
+.section-head{background:linear-gradient(90deg,#7f1d3a,#a4133c);color:#fff;font-size:18px;padding:10px 14px;border-radius:10px 10px 0 0;margin:20px 0 0}
+.update-list{background:#fff;border:1px solid #d7dde8;border-top:0;border-radius:0 0 10px 10px;padding:6px 14px}
+.update-row{display:flex;justify-content:space-between;gap:10px;padding:9px 2px;border-bottom:1px dashed #e2e8f0;font-weight:600;font-size:14.5px}
+.u-date,.u-cat{display:block;font-size:12px;color:#64748b;font-weight:500}
+.row-open{color:#a4133c;font-weight:800;flex:none}
+.join-bar{display:flex;gap:10px;flex-wrap:wrap;margin:18px 0}
+.join-bar a{flex:1;min-width:150px;text-align:center;color:#fff!important;font-weight:800;padding:13px;border-radius:10px}
+.tools{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:14px 0}
+.tool{background:#fff;border:1px solid #d7dde8;border-top:4px solid #ffb300;border-radius:10px;padding:14px;font-weight:700;text-align:center}
+.disclaimer{background:#fff8e1;border:1px solid #ffe082;border-left:5px solid #ffb300;border-radius:8px;padding:12px 16px;font-size:13.5px;margin:18px 0}
+footer.site{background:#111827;color:#cbd5e1;margin-top:26px;padding:26px 0 14px;font-size:14px}
+footer.site .cols{margin:0}
+footer.site h3{color:#fff;margin:0 0 10px;font-size:16px}
+footer.site a{color:#cbd5e1;display:block;padding:3px 0}
+.copy{text-align:center;border-top:1px solid #1f2937;margin-top:18px;padding-top:12px;font-size:13px}
+.post-wrap{max-width:920px;margin:16px auto;background:#fff;border:1px solid #d7dde8;border-radius:12px;padding:20px 22px;box-shadow:0 2px 10px rgba(15,23,42,.07)}
+.back-home{display:inline-block;font-weight:800;color:#a4133c;margin-bottom:14px}
+.back-home-bottom{margin:18px 0 0;background:#a4133c;color:#fff!important;padding:10px 20px;border-radius:24px}
+.info-table{width:100%;border-collapse:collapse;margin-bottom:16px}
+.info-table td{border:1px solid #cbd5e1;padding:9px 12px;vertical-align:top}
+.info-label{font-weight:800;width:190px;background:#fdf2f5;color:#7f1d3a}
+.post-title-cell{font-weight:800;color:#a4133c;font-size:19px;line-height:1.4}
+.short-box{border:2px solid #a4133c;border-radius:10px;text-align:center;padding:16px 12px;margin-bottom:18px;background:#fff7f9}
+.short-org{font-size:20px;font-weight:800;color:#7f1d3a}
+.short-title{font-size:17px;font-weight:700;color:#1b5e20;margin:4px 0}
+.short-sub{font-weight:700;color:#374151}
+.short-site{font-weight:800;color:#a4133c;letter-spacing:1px;margin-top:6px}
+.post-body h2{background:#fdf2f5;color:#7f1d3a;font-size:17px;padding:9px 12px;border-left:5px solid #a4133c;border-radius:6px;margin:22px 0 10px}
+.post-body table{width:100%;border-collapse:collapse;margin:10px 0}
+.post-body th,.post-body td{border:1px solid #cbd5e1;padding:8px 11px;text-align:left;font-size:14.5px}
+.post-body th{background:#7f1d3a;color:#fff}
+.post-body tr:nth-child(even) td{background:#f8fafc}
+.official-btn{display:inline-block;background:linear-gradient(135deg,#2e7d32,#43a047);color:#fff!important;font-weight:800;padding:12px 26px;border-radius:8px;margin:8px 0;box-shadow:0 3px 8px rgba(46,125,50,.35)}
+.faq-q{font-weight:800;color:#7f1d3a;margin-top:14px}
+.warn-box{background:#fff3e0;border:1px solid #ffcc80;border-left:5px solid #ef6c00;border-radius:8px;padding:12px 16px;margin:16px 0;font-size:14px}
+.cat-page-head{border-radius:10px;margin-bottom:0}
+#toTop{position:fixed;right:16px;bottom:16px;background:#a4133c;color:#fff;border:0;width:46px;height:46px;border-radius:50%;font-size:20px;cursor:pointer;display:none;z-index:60;box-shadow:0 4px 12px rgba(0,0,0,.3)}
+@media(max-width:900px){.cols{grid-template-columns:1fr 1fr}.cat-boxes{grid-template-columns:1fr 1fr}.tools{grid-template-columns:1fr 1fr}.tagline{display:none}}
+@media(max-width:620px){.cols{grid-template-columns:1fr}.site-name{font-size:25px}.logo-badge{width:50px;height:50px;font-size:23px}
+#navToggle{display:block}nav.main .wrap{flex-wrap:wrap}#navList{display:none;width:100%;flex-direction:column}#navList.show{display:flex}
+.search-bar{margin:0;width:100%;padding:0 0 10px}.search-bar input{flex:1;width:auto}.info-label{width:120px}.post-wrap{padding:14px}}
 </style>
 </head>
 <body>
 <div id="progressBar"></div>
-<button id="toTop" onclick="window.scrollTo({top:0,behavior:'smooth'})" title="Upar jayein">&#8593;</button>
+<div class="top-strip"><div class="wrap"><span id="todayDate"></span><span>सरकारी नौकरी की हर खबर, सबसे पहले &nbsp;|&nbsp; <a href="https://www.facebook.com/SarkariNamaOfficial/" target="_blank" rel="noopener">Facebook</a> · <a href="https://www.youtube.com/@SarkariNama" target="_blank" rel="noopener">YouTube</a> · <a href="https://www.instagram.com/sarkarinama/" target="_blank" rel="noopener">Instagram</a></span></div></div>
+<header class="site"><div class="wrap">
+  <div class="logo-badge">स</div>
+  <div class="site-name">SARKARI NAMA<small>SARKARINAMA.GITHUB.IO</small></div>
+  <div class="tagline">सरकारी नौकरी की हर खबर, सबसे पहले<br>परीक्षा तिथि | अंतिम तिथि | एडमिट कार्ड | रिज़ल्ट | सरकारी योजनाएँ</div>
+</div></header>
+<nav class="main"><div class="wrap">
+  <button id="navToggle" aria-label="Menu">☰</button>
+  <div id="navList"><a href="#home">Home</a><a href="#category-results">Results</a><a href="#category-admit-card">Admit Card</a><a href="#category-latest-jobs">Latest Jobs</a><a href="#category-answer-key">Answer Key</a><a href="#category-syllabus">Syllabus</a><a href="#category-admission">Admission</a><a href="#category-sarkari-yojana">Sarkari Yojana</a><a href="#category-exam-date">Exam Date</a></div>
+  <form class="search-bar" id="siteSearch"><input name="q" placeholder="Search karein…"><button type="submit">Search</button></form>
+</div></nav>
 
-<!-- Top bar -->
-<div class="topbar">
-  <div class="container">
-    <span class="t-date" id="todayDate"></span>
-    <span class="social-3d">
-<a aria-label="YouTube" class="s3d s3d-yt" href="https://www.youtube.com/@SarkariNama" rel="noopener" target="_blank" title="YouTube"><svg viewBox="0 0 24 24"><path d="M21.6 7.2c-.2-1.4-1.1-2.3-2.5-2.5C17.7 4.5 12 4.5 12 4.5s-5.7 0-7.1.2c-1.4.2-2.3 1.1-2.5 2.5C2.2 8.6 2.2 12 2.2 12s0 3.4.2 4.8c.2 1.4 1.1 2.3 2.5 2.5 1.4.2 7.1.2 7.1.2s5.7 0 7.1-.2c1.4-.2 2.3-1.1 2.5-2.5.2-1.4.2-4.8.2-4.8s0-3.4-.2-4.8zM10 15.2V8.8L15.5 12 10 15.2z"/></svg></a>
-<a aria-label="Facebook" class="s3d s3d-fb" href="https://www.facebook.com/SarkariNamaOfficial/" rel="noopener" target="_blank" title="Facebook"><svg viewBox="0 0 24 24"><path d="M13.5 21v-7h2.4l.4-3h-2.8V9.1c0-.9.3-1.5 1.6-1.5h1.3V4.9c-.3 0-1.1-.1-2.1-.1-2.1 0-3.6 1.3-3.6 3.7V11H8.2v3h2.5v7h2.8z"/></svg></a>
-<a aria-label="Instagram" class="s3d s3d-ig" href="https://www.instagram.com/sarkarinama/" rel="noopener" target="_blank" title="Instagram"><svg viewBox="0 0 24 24"><path d="M12 2.2c3.2 0 3.6 0 4.9.1 3.3.1 4.8 1.7 4.9 4.9.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 3.2-1.7 4.8-4.9 4.9-1.3.1-1.6.1-4.9.1-3.2 0-3.6 0-4.8-.1-3.3-.1-4.8-1.7-4.9-4.9-.1-1.3-.1-1.6-.1-4.8s0-3.6.1-4.8C2.4 4 4 2.4 7.2 2.3 8.4 2.2 8.8 2.2 12 2.2zM12 0C8.7 0 8.3 0 7.1.1 2.7.3.3 2.7.1 7.1 0 8.3 0 8.7 0 12s0 3.7.1 4.9c.2 4.4 2.6 6.8 7 7 1.2.1 1.6.1 4.9.1s3.7 0 4.9-.1c4.4-.2 6.8-2.6 7-7 .1-1.2.1-1.6.1-4.9s0-3.7-.1-4.9c-.2-4.4-2.6-6.8-7-7C15.7 0 15.3 0 12 0zm0 5.9A6.1 6.1 0 1 0 18.1 12 6.1 6.1 0 0 0 12 5.9zm0 10.1A4 4 0 1 1 16 12a4 4 0 0 1-4 4zm7.9-10.4a1.4 1.4 0 1 1-2.9 0 1.4 1.4 0 0 1 2.9 0z"/></svg></a>
-</span>
-  </div>
-</div>
-
-<!-- Header -->
-<header class="site-header">
-  <div class="container header-inner">
-    <div class="brand">
-      <div class="brand-badge">स</div>
-      <div>
-        <h1 class="site-title">सरकारी नामा Sarkari Nama</h1>
-        <p class="site-tagline">सरकारी नौकरी की हर खबर, सबसे पहले</p>
-      </div>
-    </div>
-    <form class="header-search" id="siteSearch">
-      <input name="q" placeholder="🔍 Search jobs, results..." type="text">
-      <button type="submit">🔍 Search</button>
-    </form>
-  </div>
-</header>
-
-<!-- Nav -->
-<nav class="main-nav">
-  <div class="container">
-    <button aria-label="Menu" class="nav-toggle" id="navToggle">&#9776;</button>
-    <ul class="nav-list" id="navList">
-      <li><a href="#home">Home</a></li>
-      <li><a href="#category-latest-jobs">Latest Jobs</a></li>
-      <li><a href="#category-sarkari-yojana">Sarkari Yojana</a></li>
-      <li><a href="#category-admit-card">Admit Card</a></li>
-      <li><a href="#category-results">Results</a></li>
-      <li><a href="#category-answer-key">Answer Key</a></li>
-      <li><a href="#category-syllabus">Syllabus</a></li>
-    </ul>
-  </div>
-</nav>
-
-<!-- Ticker -->
 <div id="homeView">
-<div class="ticker-wrap">
-  <div class="container ticker">
-    <span class="ticker-label">📢 Latest Updates</span>
-    <div class="ticker-view"><div class="ticker-track" id="tickerTrack"><a href="#cm-kamal-yojana">CM Kamal Yojana 2026 — ₹20,000 की सहायता, आवेदन शुरू</a><a href="#pm-kisan-samman-nidhi">PM Kisan Samman Nidhi — अगली किस्त की तारीख और स्टेटस</a><a href="#ayushman-card">Ayushman Card — ₹5 लाख तक मुफ़्त इलाज, ऐसे बनवाएँ</a><a href="#ssc-gd-constable">SSC GD Constable भर्ती — आवेदन, योग्यता और परीक्षा तिथि</a><a href="#rrb-ntpc">RRB NTPC भर्ती — पद, योग्यता और अंतिम तिथि</a><a href="#ladli-behna-yojana">Ladli Behna Yojana — हर महीने ₹1,250, पात्रता देखें</a><a href="#cm-kamal-yojana">CM Kamal Yojana 2026 — ₹20,000 की सहायता, आवेदन शुरू</a><a href="#pm-kisan-samman-nidhi">PM Kisan Samman Nidhi — अगली किस्त की तारीख और स्टेटस</a><a href="#ayushman-card">Ayushman Card — ₹5 लाख तक मुफ़्त इलाज, ऐसे बनवाएँ</a><a href="#ssc-gd-constable">SSC GD Constable भर्ती — आवेदन, योग्यता और परीक्षा तिथि</a><a href="#rrb-ntpc">RRB NTPC भर्ती — पद, योग्यता और अंतिम तिथि</a><a href="#ladli-behna-yojana">Ladli Behna Yojana — हर महीने ₹1,250, पात्रता देखें</a></div></div>
+<div class="ticker"><div class="ticker-label">📢 Latest Updates</div><div class="ticker-track"><div class="ticker-inner" id="tickerTrack"><a href="#cm-kamal-yojana">CM Kamal Yojana 2026 — ₹20,000 की सहायता, आवेदन शुरू</a> &nbsp;•&nbsp; <a href="#pm-kisan-samman-nidhi">PM Kisan Samman Nidhi — अगली किस्त की तारीख और स्टेटस</a> &nbsp;•&nbsp; <a href="#ayushman-card">Ayushman Card — ₹5 लाख तक मुफ़्त इलाज, ऐसे बनवाएँ</a> &nbsp;•&nbsp; <a href="#ssc-gd-constable">SSC GD Constable भर्ती — आवेदन, योग्यता और परीक्षा तिथि</a> &nbsp;•&nbsp; <a href="#rrb-ntpc">RRB NTPC भर्ती — पद, योग्यता और अंतिम तिथि</a> &nbsp;•&nbsp; <a href="#ladli-behna-yojana">Ladli Behna Yojana — हर महीने ₹1,250, पात्रता देखें</a> &nbsp;•&nbsp; <a href="#ssc-gd-admit-card">SSC GD Admit Card — डाउनलोड लिंक और जानकारी</a> &nbsp;•&nbsp; <a href="#rrb-ntpc-admit-card">RRB NTPC Admit Card — परीक्षा शहर और डाउनलोड जानकारी</a></div></div></div>
+<div class="wrap">
+  <!-- DAILY POST: nayi post ka link ticker + uski category column + archiveList mein SABSE UPAR jodein. -->
+  <div class="cat-boxes" id="quickJobsGrid">
+<a class="cat-box" style="background:linear-gradient(135deg,#d32f2f,#d32f2fcc)" href="#category-results">Results</a>
+<a class="cat-box" style="background:linear-gradient(135deg,#1565c0,#1565c0cc)" href="#category-admit-card">Admit Card</a>
+<a class="cat-box" style="background:linear-gradient(135deg,#2e7d32,#2e7d32cc)" href="#category-latest-jobs">Latest Jobs</a>
+<a class="cat-box" style="background:linear-gradient(135deg,#6a1b9a,#6a1b9acc)" href="#category-answer-key">Answer Key</a>
+<a class="cat-box" style="background:linear-gradient(135deg,#ef6c00,#ef6c00cc)" href="#category-syllabus">Syllabus</a>
+<a class="cat-box" style="background:linear-gradient(135deg,#00838f,#00838fcc)" href="#category-admission">Admission</a>
+<a class="cat-box" style="background:linear-gradient(135deg,#ad1457,#ad1457cc)" href="#category-sarkari-yojana">Sarkari Yojana</a>
+<a class="cat-box" style="background:linear-gradient(135deg,#283593,#283593cc)" href="#category-exam-date">Exam Date</a>
+
   </div>
-</div>
-
-<!-- Colorful quick boxes -->
-<div class="quick-jobs-wrap container">
-  <div class="quick-jobs-grid" id="quickJobsGrid"><a class="quick-job-box" style="background:#1565C0" href="#cm-kamal-yojana">CM Kamal Yojana 2026 — ₹20,000 की सहायता, आवेदन शुरू</a><a class="quick-job-box" style="background:#2E7D32" href="#pm-kisan-samman-nidhi">PM Kisan Samman Nidhi — अगली किस्त की तारीख और स्टेटस</a><a class="quick-job-box" style="background:#C62828" href="#ayushman-card">Ayushman Card — ₹5 लाख तक मुफ़्त इलाज, ऐसे बनवाएँ</a><a class="quick-job-box" style="background:#6A1B9A" href="#ssc-gd-constable">SSC GD Constable भर्ती — आवेदन, योग्यता और परीक्षा तिथि</a><a class="quick-job-box" style="background:#00838F" href="#rrb-ntpc">RRB NTPC भर्ती — पद, योग्यता और अंतिम तिथि</a><a class="quick-job-box" style="background:#C2410C" href="#ladli-behna-yojana">Ladli Behna Yojana — हर महीने ₹1,250, पात्रता देखें</a><a class="quick-job-box" style="background:#3E6B22" href="#category-latest-jobs">सरकारी नौकरी — ताज़ा भर्ती अपडेट</a><a class="quick-job-box" style="background:#1A3A6B" href="#category-admit-card">एडमिट कार्ड व रिज़ल्ट — सबसे पहले</a></div>
-</div>
-
-<!-- Job columns (homepage) -->
-<div class="job-columns container" role="main">
-  <div class="col-grid" id="results">
-    <div class="job-col"><h2 class="col-head col-results">📊 Results</h2><ul class="col-list"><li><a href="#ssc-gd-result"><span>SSC GD Result — स्कोरकार्ड डाउनलोड करें</span></a></li><li><a href="#rrb-ntpc-result"><span>RRB NTPC Result — मेरिट लिस्ट देखें</span></a></li><li><a href="#category-results"><span>UP Police Result — कट-ऑफ जारी</span></a></li><li><a href="#category-results"><span>Board Result 2026 — रोल नंबर से देखें</span></a></li><li><a href="#category-results"><span>CTET Result — सर्टिफिकेट डाउनलोड</span></a></li></ul><a class="col-more" href="#category-results">View All Results &#8594;</a></div>
-    <div id="admit" style="display:contents"><div class="job-col"><h2 class="col-head col-admit">🎫 Admit Card</h2><ul class="col-list"><li><a href="#ssc-gd-admit-card"><span>SSC GD Admit Card — डाउनलोड लिंक</span></a></li><li><a href="#rrb-ntpc-admit-card"><span>RRB NTPC Admit Card — परीक्षा शहर देखें</span></a></li><li><a href="#category-admit-card"><span>UP Police Admit Card जारी</span></a></li><li><a href="#category-admit-card"><span>CTET Admit Card — हॉल टिकट</span></a></li><li><a href="#category-admit-card"><span>Army Agniveer Admit Card</span></a></li></ul><a class="col-more" href="#category-admit-card">View All Admit Cards &#8594;</a></div></div>
-    <div id="jobs" style="display:contents"><div class="job-col"><h2 class="col-head col-jobs">💼 Latest Jobs</h2><ul class="col-list"><li><a href="#ssc-gd-constable"><span>SSC GD Constable भर्ती 2026</span></a></li><li><a href="#rrb-ntpc"><span>RRB NTPC भर्ती — ऑनलाइन आवेदन</span></a></li><li><a href="#category-latest-jobs"><span>UP Police Constable भर्ती</span></a></li><li><a href="#category-latest-jobs"><span>Army Agniveer Rally भर्ती</span></a></li><li><a href="#category-latest-jobs"><span>Bank Clerk भर्ती — आवेदन शुरू</span></a></li></ul><a class="col-more" href="#category-latest-jobs">View All Jobs &#8594;</a><h2 class="col-head col-admission" id="yojana">🏠 Sarkari Yojana</h2><ul class="col-list"><li><a href="#cm-kamal-yojana"><span>CM Kamal Yojana 2026 — ₹20,000 की सहायता, आवेदन शुरू</span></a></li><li><a href="#pm-kisan-samman-nidhi"><span>PM Kisan Samman Nidhi — अगली किस्त की तारीख और स्टेटस</span></a></li><li><a href="#ayushman-card"><span>Ayushman Card — ₹5 लाख तक मुफ़्त इलाज, ऐसे बनवाएँ</span></a></li><li><a href="#ladli-behna-yojana"><span>Ladli Behna Yojana — हर महीने ₹1,250, पात्रता देखें</span></a></li><li><a href="#category-sarkari-yojana"><span>PM Awas Yojana — लिस्ट में नाम देखें</span></a></li></ul><a class="col-more" href="#category-sarkari-yojana">View All Yojana &#8594;</a></div></div>
-  </div>
-  <div class="col-grid" id="answerkey">
-    <div class="job-col"><h2 class="col-head col-answerkey">🔑 Answer Key</h2><ul class="col-list"><li><a href="#ssc-gd-answer-key"><span>SSC GD Answer Key जारी</span></a></li><li><a href="#rrb-ntpc-answer-key"><span>RRB NTPC Answer Key — आपत्ति दर्ज करें</span></a></li><li><a href="#category-answer-key"><span>UP Police Answer Key PDF</span></a></li><li><a href="#category-answer-key"><span>CTET Answer Key — पेपर 1 व 2</span></a></li></ul><a class="col-more" href="#category-answer-key">View All Answer Keys &#8594;</a></div>
-    <div id="syllabus" style="display:contents"><div class="job-col"><h2 class="col-head col-syllabus">📚 Syllabus</h2><ul class="col-list"><li><a href="#ssc-gd-syllabus"><span>SSC GD Syllabus — विषयवार अंक</span></a></li><li><a href="#rrb-ntpc-syllabus"><span>RRB NTPC Syllabus PDF</span></a></li><li><a href="#category-syllabus"><span>UP Police Syllabus 2026</span></a></li><li><a href="#category-syllabus"><span>CTET Syllabus — पेपर पैटर्न</span></a></li></ul><a class="col-more" href="#category-syllabus">View All Syllabus</a></div></div>
-    <div class="job-col"><h2 class="col-head col-admission" id="admission">🎓 Admission</h2><ul class="col-list"><li><a href="#iti-admission"><span>ITI Admission 2026 — ऑनलाइन फॉर्म</span></a></li><li><a href="#polytechnic-admission"><span>Polytechnic Admission — काउंसलिंग</span></a></li><li><a href="#category-admission"><span>B.Ed Admission — प्रवेश परीक्षा</span></a></li><li><a href="#category-admission"><span>Nursing Admission — GNM/ANM</span></a></li></ul><a class="col-more" href="#category-admission">View All Admissions</a><h2 class="col-head col-diet" id="examdate">📅 Exam Date</h2><ul class="col-list"><li><a href="#ssc-gd-exam-date"><span>SSC GD परीक्षा तिथि घोषित</span></a></li><li><a href="#rrb-ntpc-exam-date"><span>RRB NTPC CBT तिथि देखें</span></a></li><li><a href="#category-exam-date"><span>UP Police परीक्षा कैलेंडर</span></a></li><li><a href="#category-exam-date"><span>CTET परीक्षा तिथि 2026</span></a></li></ul><a class="col-more" href="#category-exam-date">View All Exam Dates</a></div>
-  </div>
-</div>
-
-<!-- Tools -->
-<div class="tools-section container" id="tools">
-  <h2 class="section-title">🛠️ Useful Tools</h2>
-  <div class="tools-grid"><a class="tool-card" href="https://ssc.gov.in" target="_blank" rel="noopener"><div class="tool-icon" style="font-size:32px">🏛️</div><h3>SSC</h3><p>ssc.gov.in — SSC की आधिकारिक वेबसाइट</p></a><a class="tool-card" href="https://upsc.gov.in" target="_blank" rel="noopener"><div class="tool-icon" style="font-size:32px">🏛️</div><h3>UPSC</h3><p>upsc.gov.in — UPSC की आधिकारिक वेबसाइट</p></a><a class="tool-card" href="https://indianrailways.gov.in" target="_blank" rel="noopener"><div class="tool-icon" style="font-size:32px">🚂</div><h3>Indian Railways</h3><p>indianrailways.gov.in — रेलवे भर्ती व जानकारी</p></a><a class="tool-card" href="https://pmkisan.gov.in" target="_blank" rel="noopener"><div class="tool-icon" style="font-size:32px">🌾</div><h3>PM Kisan</h3><p>pmkisan.gov.in — किस्त व स्टेटस देखें</p></a><a class="tool-card" href="https://pmjay.gov.in" target="_blank" rel="noopener"><div class="tool-icon" style="font-size:32px">🏥</div><h3>Ayushman Bharat</h3><p>pmjay.gov.in — आयुष्मान कार्ड जानकारी</p></a><a class="tool-card" href="https://www.digilocker.gov.in" target="_blank" rel="noopener"><div class="tool-icon" style="font-size:32px">📱</div><h3>DigiLocker</h3><p>digilocker.gov.in — दस्तावेज़ ऑनलाइन रखें</p></a></div>
-</div>
-
-<div class="content-wrap">
-  <main class="main-col" style="width:100%;">
-    <h2 class="section-title">Posts</h2>
-    <div class="update-list" id="updateList"><a class="update-row" href="#cm-kamal-yojana"><span class="u-bullet">&#9656;</span><span class="u-title">CM Kamal Yojana 2026 — ₹20,000 की सहायता, आवेदन शुरू</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#pm-kisan-samman-nidhi"><span class="u-bullet">&#9656;</span><span class="u-title">PM Kisan Samman Nidhi — अगली किस्त की तारीख और स्टेटस</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#ayushman-card"><span class="u-bullet">&#9656;</span><span class="u-title">Ayushman Card — ₹5 लाख तक मुफ़्त इलाज, ऐसे बनवाएँ</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#ssc-gd-constable"><span class="u-bullet">&#9656;</span><span class="u-title">SSC GD Constable भर्ती — आवेदन, योग्यता और परीक्षा तिथि</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#rrb-ntpc"><span class="u-bullet">&#9656;</span><span class="u-title">RRB NTPC भर्ती — पद, योग्यता और अंतिम तिथि</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#ladli-behna-yojana"><span class="u-bullet">&#9656;</span><span class="u-title">Ladli Behna Yojana — हर महीने ₹1,250, पात्रता देखें</span><span class="row-open">Kholo &#8599;</span></a></div>
-
-    <h2 class="section-title">📚 Purani Posts / Saari Posts</h2>
-    <!-- DAILY POST (roz wali post ke liye): nayi post ka row yahan archiveList ke SABSE UPAR jodein
-         (purani posts neeche rehti hain, kabhi delete na karein). Row ka pattern:
-         <a class="update-row" href="#<slug>"><span class="u-bullet">&#9656;</span><span class="u-title">TITLE<span class="u-date">📅 DATE</span><span class="u-cat">CATEGORY</span></span><span class="row-open">Kholo &#8599;</span></a>
-         Saath mein: nayi post ka <section class="post-view" id="post-<slug>" hidden> jodein, slug ko
-         neeche POSTS + TITLES mein jodein, aur uski category ke category-view list mein bhi row sabse upar jodein. -->
-    <div class="update-list" id="archiveList">
-<a class="update-row" href="#cm-kamal-yojana"><span class="u-bullet">&#9656;</span><span class="u-title">CM Kamal Yojana 2026 — ₹20,000 की सहायता, आवेदन शुरू<span class="u-date">📅 15 December 2026</span><span class="u-cat">Sarkari Yojana</span></span><span class="row-open">Kholo &#8599;</span></a>
-<a class="update-row" href="#pm-kisan-samman-nidhi"><span class="u-bullet">&#9656;</span><span class="u-title">PM Kisan Samman Nidhi — अगली किस्त की तारीख और स्टेटस<span class="u-date">📅 15 December 2026</span><span class="u-cat">Sarkari Yojana</span></span><span class="row-open">Kholo &#8599;</span></a>
-<a class="update-row" href="#ayushman-card"><span class="u-bullet">&#9656;</span><span class="u-title">Ayushman Card — ₹5 लाख तक मुफ़्त इलाज, ऐसे बनवाएँ<span class="u-date">📅 15 December 2026</span><span class="u-cat">Sarkari Yojana</span></span><span class="row-open">Kholo &#8599;</span></a>
-<a class="update-row" href="#ssc-gd-constable"><span class="u-bullet">&#9656;</span><span class="u-title">SSC GD Constable भर्ती — आवेदन, योग्यता और परीक्षा तिथि<span class="u-date">📅 15 December 2026</span><span class="u-cat">Latest Jobs</span></span><span class="row-open">Kholo &#8599;</span></a>
-<a class="update-row" href="#rrb-ntpc"><span class="u-bullet">&#9656;</span><span class="u-title">RRB NTPC भर्ती — पद, योग्यता और अंतिम तिथि<span class="u-date">📅 15 December 2026</span><span class="u-cat">Latest Jobs</span></span><span class="row-open">Kholo &#8599;</span></a>
-<a class="update-row" href="#ladli-behna-yojana"><span class="u-bullet">&#9656;</span><span class="u-title">Ladli Behna Yojana — हर महीने ₹1,250, पात्रता देखें<span class="u-date">📅 15 December 2026</span><span class="u-cat">Sarkari Yojana</span></span><span class="row-open">Kholo &#8599;</span></a>
-<a class="update-row" href="#ssc-gd-admit-card"><span class="u-bullet">&#9656;</span><span class="u-title">SSC GD Admit Card — डाउनलोड लिंक और जानकारी<span class="u-date">📅 15 December 2026</span><span class="u-cat">Admit Card</span></span><span class="row-open">Kholo &#8599;</span></a>
-<a class="update-row" href="#rrb-ntpc-admit-card"><span class="u-bullet">&#9656;</span><span class="u-title">RRB NTPC Admit Card — परीक्षा शहर और डाउनलोड जानकारी<span class="u-date">📅 15 December 2026</span><span class="u-cat">Admit Card</span></span><span class="row-open">Kholo &#8599;</span></a>
-<a class="update-row" href="#ssc-gd-result"><span class="u-bullet">&#9656;</span><span class="u-title">SSC GD Result — स्कोरकार्ड डाउनलोड जानकारी<span class="u-date">📅 15 December 2026</span><span class="u-cat">Results</span></span><span class="row-open">Kholo &#8599;</span></a>
-<a class="update-row" href="#rrb-ntpc-result"><span class="u-bullet">&#9656;</span><span class="u-title">RRB NTPC Result — मेरिट लिस्ट जानकारी<span class="u-date">📅 15 December 2026</span><span class="u-cat">Results</span></span><span class="row-open">Kholo &#8599;</span></a>
-<a class="update-row" href="#ssc-gd-answer-key"><span class="u-bullet">&#9656;</span><span class="u-title">SSC GD Answer Key — आपत्ति दर्ज करने की जानकारी<span class="u-date">📅 15 December 2026</span><span class="u-cat">Answer Key</span></span><span class="row-open">Kholo &#8599;</span></a>
-<a class="update-row" href="#rrb-ntpc-answer-key"><span class="u-bullet">&#9656;</span><span class="u-title">RRB NTPC Answer Key — आपत्ति दर्ज करने की जानकारी<span class="u-date">📅 15 December 2026</span><span class="u-cat">Answer Key</span></span><span class="row-open">Kholo &#8599;</span></a>
-<a class="update-row" href="#ssc-gd-syllabus"><span class="u-bullet">&#9656;</span><span class="u-title">SSC GD Syllabus — विषयवार जानकारी<span class="u-date">📅 15 December 2026</span><span class="u-cat">Syllabus</span></span><span class="row-open">Kholo &#8599;</span></a>
-<a class="update-row" href="#rrb-ntpc-syllabus"><span class="u-bullet">&#9656;</span><span class="u-title">RRB NTPC Syllabus — विषयवार जानकारी<span class="u-date">📅 15 December 2026</span><span class="u-cat">Syllabus</span></span><span class="row-open">Kholo &#8599;</span></a>
-<a class="update-row" href="#ssc-gd-exam-date"><span class="u-bullet">&#9656;</span><span class="u-title">SSC GD परीक्षा तिथि — जानकारी<span class="u-date">📅 15 December 2026</span><span class="u-cat">Exam Date</span></span><span class="row-open">Kholo &#8599;</span></a>
-<a class="update-row" href="#rrb-ntpc-exam-date"><span class="u-bullet">&#9656;</span><span class="u-title">RRB NTPC परीक्षा तिथि — जानकारी<span class="u-date">📅 15 December 2026</span><span class="u-cat">Exam Date</span></span><span class="row-open">Kholo &#8599;</span></a>
-<a class="update-row" href="#iti-admission"><span class="u-bullet">&#9656;</span><span class="u-title">ITI Admission — ऑनलाइन फॉर्म जानकारी<span class="u-date">📅 15 December 2026</span><span class="u-cat">Admission</span></span><span class="row-open">Kholo &#8599;</span></a>
-<a class="update-row" href="#polytechnic-admission"><span class="u-bullet">&#9656;</span><span class="u-title">Polytechnic Admission — काउंसलिंग जानकारी<span class="u-date">📅 15 December 2026</span><span class="u-cat">Admission</span></span><span class="row-open">Kholo &#8599;</span></a>
+  <div class="cols">
+<div class="col-box" id="col-results">
+      <h2 class="col-head" style="background:#c62828"><a href="#category-results">Results</a></h2>
+      <ul class="link-list">
+<li><a href="#ssc-gd-result">SSC GD Result — स्कोरकार्ड डाउनलोड जानकारी</a></li>
+<li><a href="#rrb-ntpc-result">RRB NTPC Result — मेरिट लिस्ट जानकारी</a></li>
+      </ul>
+      <a class="view-more" href="#category-results">View More &raquo;</a>
     </div>
-    <div class="disclaimer" id="disclaimer">⚠️ <b>Disclaimer:</b> यहाँ दी गई जानकारी केवल सूचना के लिए है। आवेदन से पहले हमेशा आधिकारिक नोटिफिकेशन (official notification) ज़रूर पढ़ें और वहीं से सत्यापित करें। किसी भी भर्ती या योजना के नाम पर पैसे माँगने वालों से सावधान रहें — सरकारी आवेदन में कोई दलाल नहीं होता।</div>
-  </main>
+<div class="col-box" id="col-admit-card">
+      <h2 class="col-head" style="background:#1565c0"><a href="#category-admit-card">Admit Card</a></h2>
+      <ul class="link-list">
+<li><a href="#ssc-gd-admit-card">SSC GD Admit Card — डाउनलोड लिंक और जानकारी</a></li>
+<li><a href="#rrb-ntpc-admit-card">RRB NTPC Admit Card — परीक्षा शहर और डाउनलोड जानकारी</a></li>
+      </ul>
+      <a class="view-more" href="#category-admit-card">View More &raquo;</a>
+    </div>
+<div class="col-box" id="col-latest-jobs">
+      <h2 class="col-head" style="background:#2e7d32"><a href="#category-latest-jobs">Latest Jobs</a></h2>
+      <ul class="link-list">
+<li><a href="#ssc-gd-constable">SSC GD Constable भर्ती — आवेदन, योग्यता और परीक्षा तिथि</a></li>
+<li><a href="#rrb-ntpc">RRB NTPC भर्ती — पद, योग्यता और अंतिम तिथि</a></li>
+      </ul>
+      <a class="view-more" href="#category-latest-jobs">View More &raquo;</a>
+    </div>
+<div class="col-box" id="col-answer-key">
+      <h2 class="col-head" style="background:#6a1b9a"><a href="#category-answer-key">Answer Key</a></h2>
+      <ul class="link-list">
+<li><a href="#ssc-gd-answer-key">SSC GD Answer Key — आपत्ति दर्ज करने की जानकारी</a></li>
+<li><a href="#rrb-ntpc-answer-key">RRB NTPC Answer Key — आपत्ति दर्ज करने की जानकारी</a></li>
+      </ul>
+      <a class="view-more" href="#category-answer-key">View More &raquo;</a>
+    </div>
+<div class="col-box" id="col-syllabus">
+      <h2 class="col-head" style="background:#ef6c00"><a href="#category-syllabus">Syllabus</a></h2>
+      <ul class="link-list">
+<li><a href="#ssc-gd-syllabus">SSC GD Syllabus — विषयवार जानकारी</a></li>
+<li><a href="#rrb-ntpc-syllabus">RRB NTPC Syllabus — विषयवार जानकारी</a></li>
+      </ul>
+      <a class="view-more" href="#category-syllabus">View More &raquo;</a>
+    </div>
+<div class="col-box" id="col-admission">
+      <h2 class="col-head" style="background:#00838f"><a href="#category-admission">Admission</a></h2>
+      <ul class="link-list">
+<li><a href="#iti-admission">ITI Admission — ऑनलाइन फॉर्म जानकारी</a></li>
+<li><a href="#polytechnic-admission">Polytechnic Admission — काउंसलिंग जानकारी</a></li>
+      </ul>
+      <a class="view-more" href="#category-admission">View More &raquo;</a>
+    </div>
+<div class="col-box" id="col-sarkari-yojana">
+      <h2 class="col-head" style="background:#ad1457"><a href="#category-sarkari-yojana">Sarkari Yojana</a></h2>
+      <ul class="link-list">
+<li><a href="#cm-kamal-yojana">CM Kamal Yojana 2026 — ₹20,000 की सहायता, आवेदन शुरू</a></li>
+<li><a href="#pm-kisan-samman-nidhi">PM Kisan Samman Nidhi — अगली किस्त की तारीख और स्टेटस</a></li>
+<li><a href="#ayushman-card">Ayushman Card — ₹5 लाख तक मुफ़्त इलाज, ऐसे बनवाएँ</a></li>
+<li><a href="#ladli-behna-yojana">Ladli Behna Yojana — हर महीने ₹1,250, पात्रता देखें</a></li>
+      </ul>
+      <a class="view-more" href="#category-sarkari-yojana">View More &raquo;</a>
+    </div>
+<div class="col-box" id="col-exam-date">
+      <h2 class="col-head" style="background:#4527a0"><a href="#category-exam-date">Exam Date</a></h2>
+      <ul class="link-list">
+<li><a href="#ssc-gd-exam-date">SSC GD परीक्षा तिथि — जानकारी</a></li>
+<li><a href="#rrb-ntpc-exam-date">RRB NTPC परीक्षा तिथि — जानकारी</a></li>
+      </ul>
+      <a class="view-more" href="#category-exam-date">View More &raquo;</a>
+    </div>
+
+  </div>
+  <div class="join-bar">
+    <a style="background:#1877f2" href="https://www.facebook.com/SarkariNamaOfficial/" target="_blank" rel="noopener">Facebook Page Follow Karein</a>
+    <a style="background:#c62828" href="https://www.youtube.com/@SarkariNama" target="_blank" rel="noopener">YouTube Subscribe Karein</a>
+    <a style="background:linear-gradient(45deg,#f09433,#e6683c,#dc2743,#cc2366,#bc1888)" href="https://www.instagram.com/sarkarinama/" target="_blank" rel="noopener">Instagram Follow Karein</a>
+  </div>
+  <h2 class="section-head">📚 Purani Posts / Saari Posts</h2>
+  <!-- DAILY POST (roz wali post): nayi post ka row archiveList ke SABSE UPAR jodein (purani posts kabhi delete na karein).
+       Row pattern: <a class="update-row" href="#<slug>"><span class="u-title">TITLE<span class="u-date">📅 DATE</span><span class="u-cat">CATEGORY</span></span><span class="row-open">Kholo &#8599;</span></a>
+       Saath mein: <section class="post-view" id="post-<slug>" hidden> (info-table + short-box + post-body pattern),
+       slug POSTS + TITLES mein, category-view list + category column link-list mein row sabse upar. -->
+  <div class="update-list" id="archiveList">
+<a class="update-row" href="#cm-kamal-yojana"><span class="u-title">CM Kamal Yojana 2026 — ₹20,000 की सहायता, आवेदन शुरू<span class="u-date">📅 15 December 2026</span><span class="u-cat">Sarkari Yojana</span></span><span class="row-open">Kholo &#8599;</span></a>
+<a class="update-row" href="#pm-kisan-samman-nidhi"><span class="u-title">PM Kisan Samman Nidhi — अगली किस्त की तारीख और स्टेटस<span class="u-date">📅 15 December 2026</span><span class="u-cat">Sarkari Yojana</span></span><span class="row-open">Kholo &#8599;</span></a>
+<a class="update-row" href="#ayushman-card"><span class="u-title">Ayushman Card — ₹5 लाख तक मुफ़्त इलाज, ऐसे बनवाएँ<span class="u-date">📅 15 December 2026</span><span class="u-cat">Sarkari Yojana</span></span><span class="row-open">Kholo &#8599;</span></a>
+<a class="update-row" href="#ssc-gd-constable"><span class="u-title">SSC GD Constable भर्ती — आवेदन, योग्यता और परीक्षा तिथि<span class="u-date">📅 15 December 2026</span><span class="u-cat">Latest Jobs</span></span><span class="row-open">Kholo &#8599;</span></a>
+<a class="update-row" href="#rrb-ntpc"><span class="u-title">RRB NTPC भर्ती — पद, योग्यता और अंतिम तिथि<span class="u-date">📅 15 December 2026</span><span class="u-cat">Latest Jobs</span></span><span class="row-open">Kholo &#8599;</span></a>
+<a class="update-row" href="#ladli-behna-yojana"><span class="u-title">Ladli Behna Yojana — हर महीने ₹1,250, पात्रता देखें<span class="u-date">📅 15 December 2026</span><span class="u-cat">Sarkari Yojana</span></span><span class="row-open">Kholo &#8599;</span></a>
+<a class="update-row" href="#ssc-gd-admit-card"><span class="u-title">SSC GD Admit Card — डाउनलोड लिंक और जानकारी<span class="u-date">📅 15 December 2026</span><span class="u-cat">Admit Card</span></span><span class="row-open">Kholo &#8599;</span></a>
+<a class="update-row" href="#rrb-ntpc-admit-card"><span class="u-title">RRB NTPC Admit Card — परीक्षा शहर और डाउनलोड जानकारी<span class="u-date">📅 15 December 2026</span><span class="u-cat">Admit Card</span></span><span class="row-open">Kholo &#8599;</span></a>
+<a class="update-row" href="#ssc-gd-result"><span class="u-title">SSC GD Result — स्कोरकार्ड डाउनलोड जानकारी<span class="u-date">📅 15 December 2026</span><span class="u-cat">Results</span></span><span class="row-open">Kholo &#8599;</span></a>
+<a class="update-row" href="#rrb-ntpc-result"><span class="u-title">RRB NTPC Result — मेरिट लिस्ट जानकारी<span class="u-date">📅 15 December 2026</span><span class="u-cat">Results</span></span><span class="row-open">Kholo &#8599;</span></a>
+<a class="update-row" href="#ssc-gd-answer-key"><span class="u-title">SSC GD Answer Key — आपत्ति दर्ज करने की जानकारी<span class="u-date">📅 15 December 2026</span><span class="u-cat">Answer Key</span></span><span class="row-open">Kholo &#8599;</span></a>
+<a class="update-row" href="#rrb-ntpc-answer-key"><span class="u-title">RRB NTPC Answer Key — आपत्ति दर्ज करने की जानकारी<span class="u-date">📅 15 December 2026</span><span class="u-cat">Answer Key</span></span><span class="row-open">Kholo &#8599;</span></a>
+<a class="update-row" href="#ssc-gd-syllabus"><span class="u-title">SSC GD Syllabus — विषयवार जानकारी<span class="u-date">📅 15 December 2026</span><span class="u-cat">Syllabus</span></span><span class="row-open">Kholo &#8599;</span></a>
+<a class="update-row" href="#rrb-ntpc-syllabus"><span class="u-title">RRB NTPC Syllabus — विषयवार जानकारी<span class="u-date">📅 15 December 2026</span><span class="u-cat">Syllabus</span></span><span class="row-open">Kholo &#8599;</span></a>
+<a class="update-row" href="#ssc-gd-exam-date"><span class="u-title">SSC GD परीक्षा तिथि — जानकारी<span class="u-date">📅 15 December 2026</span><span class="u-cat">Exam Date</span></span><span class="row-open">Kholo &#8599;</span></a>
+<a class="update-row" href="#rrb-ntpc-exam-date"><span class="u-title">RRB NTPC परीक्षा तिथि — जानकारी<span class="u-date">📅 15 December 2026</span><span class="u-cat">Exam Date</span></span><span class="row-open">Kholo &#8599;</span></a>
+<a class="update-row" href="#iti-admission"><span class="u-title">ITI Admission — ऑनलाइन फॉर्म जानकारी<span class="u-date">📅 15 December 2026</span><span class="u-cat">Admission</span></span><span class="row-open">Kholo &#8599;</span></a>
+<a class="update-row" href="#polytechnic-admission"><span class="u-title">Polytechnic Admission — काउंसलिंग जानकारी<span class="u-date">📅 15 December 2026</span><span class="u-cat">Admission</span></span><span class="row-open">Kholo &#8599;</span></a>
+  </div>
+  <h2 class="section-head">🔗 Kaam Ke Sarkari Link</h2>
+  <div class="tools" id="tools">
+    <a class="tool" href="https://ssc.gov.in" target="_blank" rel="noopener">SSC — ssc.gov.in</a>
+    <a class="tool" href="https://upsc.gov.in" target="_blank" rel="noopener">UPSC — upsc.gov.in</a>
+    <a class="tool" href="https://indianrailways.gov.in" target="_blank" rel="noopener">Railway — indianrailways.gov.in</a>
+    <a class="tool" href="https://pmkisan.gov.in" target="_blank" rel="noopener">PM Kisan — pmkisan.gov.in</a>
+    <a class="tool" href="https://pmjay.gov.in" target="_blank" rel="noopener">Ayushman — pmjay.gov.in</a>
+    <a class="tool" href="https://digilocker.gov.in" target="_blank" rel="noopener">DigiLocker — digilocker.gov.in</a>
+  </div>
+  <div class="disclaimer" id="disclaimer"><b>Disclaimer:</b> Sarkari Nama par di gayi jaankari sirf aapki suvidha ke liye hai. Aavedan se pehle sambandhit vibhag ki official notification zaroor padhein aur wahin se satyapit karein. Kisi bhi bharti ya yojana ke naam par paise maangne walon se savdhaan rahein — sarkari aavedan mein koi dalal nahi hota.</div>
+</div>
 </div>
 
-</div>
 <section class="post-view" id="post-cm-kamal-yojana" hidden>
 <div class="post-wrap">
   <a class="back-home" href="#home">&#8592; Wapas Home</a>
-  <article class="post-card">
-    <span class="post-cat">Sarkari Yojana</span>
-    <h1 class="post-title">CM Kamal Yojana 2026 — ₹20,000 की सहायता, आवेदन शुरू</h1>
-    <div class="post-meta">📅 15 December 2026 &nbsp;|&nbsp; ✍️ Sarkari Nama &nbsp;|&nbsp; 🏷️ Sarkari Yojana</div>
-    <div class="post-body">
-
+  <table class="info-table">
+    <tr><td class="info-label">Name of Post :</td><td class="post-title-cell">CM Kamal Yojana 2026 — ₹20,000 की सहायता, आवेदन शुरू</td></tr>
+    <tr><td class="info-label">Post Date / Update :</td><td>15 December 2026</td></tr>
+    <tr><td class="info-label">Category :</td><td>Sarkari Yojana</td></tr>
+  </table>
+  <div class="short-box">
+    <div class="short-org">Sarkari Nama</div>
+    <div class="short-title">CM Kamal Yojana 2026 — ₹20,000 की सहायता, आवेदन शुरू</div>
+    <div class="short-sub">Short Details of Notification</div>
+    <div class="short-site">SARKARINAMA.GITHUB.IO</div>
+  </div>
+  <div class="post-body">
 <p><b>CM Kamal Yojana</b> ke tahat patra parivaron ko kul <b>₹20,000 ki sahayata</b> do kishton mein di jayegi. Iske saath <b>₹5 lakh se ₹10 lakh tak ka byaaj-mukt (interest-free) loan</b> lene ki suvidha bhi yojana mein shamil hai, taaki log apna kaam-dhanda shuru ya badha sakein.</p>
 <h2>Kitna Milega?</h2>
 <table>
@@ -559,25 +294,28 @@ header+.join-bar{display:none!important}.join-btn{box-shadow:0 4px 0 rgba(0,0,0,
 <p>Jawaab: Sarkari yojana mein aavedan ke naam par koi dalal paisa maange to woh galat hai — hamesha official portal se hi aavedan karein.</p>
 
       <div class="warn-box">⚠️ <b>Scam se savdhaan:</b> Koi bhi sarkari yojana ya bharti ke naam par paise maange to turant samajh jayein ki woh dhokha hai. Aavedan hamesha sirf official website se karein, kisi dalal ko paisa na dein.</div>
-    </div>
-  </article>
-  <div class="more-posts">
-    <h2 class="section-title">Aur Jaankari</h2>
-    <div class="update-list"><a class="update-row" href="#pm-kisan-samman-nidhi"><span class="u-bullet">&#9656;</span><span class="u-title">PM Kisan Samman Nidhi — अगली किस्त की तारीख और स्टेटस</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#ayushman-card"><span class="u-bullet">&#9656;</span><span class="u-title">Ayushman Card — ₹5 लाख तक मुफ़्त इलाज, ऐसे बनवाएँ</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#ssc-gd-constable"><span class="u-bullet">&#9656;</span><span class="u-title">SSC GD Constable भर्ती — आवेदन, योग्यता और परीक्षा तिथि</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#rrb-ntpc"><span class="u-bullet">&#9656;</span><span class="u-title">RRB NTPC भर्ती — पद, योग्यता और अंतिम तिथि</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#ladli-behna-yojana"><span class="u-bullet">&#9656;</span><span class="u-title">Ladli Behna Yojana — हर महीने ₹1,250, पात्रता देखें</span><span class="row-open">Kholo &#8599;</span></a></div>
+    
   </div>
-
+  <h2 class="section-head" style="border-radius:10px 10px 0 0">Aur Jaankari</h2>
+  <div class="update-list"><a class="update-row" href="#pm-kisan-samman-nidhi"><span class="u-title">PM Kisan Samman Nidhi — अगली किस्त की तारीख और स्टेटस</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#ayushman-card"><span class="u-title">Ayushman Card — ₹5 लाख तक मुफ़्त इलाज, ऐसे बनवाएँ</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#ssc-gd-constable"><span class="u-title">SSC GD Constable भर्ती — आवेदन, योग्यता और परीक्षा तिथि</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#rrb-ntpc"><span class="u-title">RRB NTPC भर्ती — पद, योग्यता और अंतिम तिथि</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#ladli-behna-yojana"><span class="u-title">Ladli Behna Yojana — हर महीने ₹1,250, पात्रता देखें</span><span class="row-open">Kholo &#8599;</span></a></div>
   <a class="back-home back-home-bottom" href="#home">&#8592; Wapas Home</a>
 </div>
 </section>
 <section class="post-view" id="post-pm-kisan-samman-nidhi" hidden>
 <div class="post-wrap">
   <a class="back-home" href="#home">&#8592; Wapas Home</a>
-  <article class="post-card">
-    <span class="post-cat">Sarkari Yojana</span>
-    <h1 class="post-title">PM Kisan Samman Nidhi — अगली किस्त की तारीख और स्टेटस</h1>
-    <div class="post-meta">📅 15 December 2026 &nbsp;|&nbsp; ✍️ Sarkari Nama &nbsp;|&nbsp; 🏷️ Sarkari Yojana</div>
-    <div class="post-body">
-
+  <table class="info-table">
+    <tr><td class="info-label">Name of Post :</td><td class="post-title-cell">PM Kisan Samman Nidhi — अगली किस्त की तारीख और स्टेटस</td></tr>
+    <tr><td class="info-label">Post Date / Update :</td><td>15 December 2026</td></tr>
+    <tr><td class="info-label">Category :</td><td>Sarkari Yojana</td></tr>
+  </table>
+  <div class="short-box">
+    <div class="short-org">Sarkari Nama</div>
+    <div class="short-title">PM Kisan Samman Nidhi — अगली किस्त की तारीख और स्टेटस</div>
+    <div class="short-sub">Short Details of Notification</div>
+    <div class="short-site">SARKARINAMA.GITHUB.IO</div>
+  </div>
+  <div class="post-body">
 <p><b>Pradhan Mantri Kisan Samman Nidhi (PM-KISAN)</b> kendra sarkar ki yojana hai jismein patra kisan parivaron ko har saal <b>₹6,000</b> ki aarthik sahayata seedhe bank khate mein di jaati hai.</p>
 <h2>Kitna Milega?</h2>
 <table>
@@ -618,25 +356,28 @@ header+.join-bar{display:none!important}.join-btn{box-shadow:0 4px 0 rgba(0,0,0,
 <p>Jawaab: ₹6,000 — teen kishton mein ₹2,000–₹2,000 karke.</p>
 
       <div class="warn-box">⚠️ <b>Scam se savdhaan:</b> Koi bhi sarkari yojana ya bharti ke naam par paise maange to turant samajh jayein ki woh dhokha hai. Aavedan hamesha sirf official website se karein, kisi dalal ko paisa na dein.</div>
-    </div>
-  </article>
-  <div class="more-posts">
-    <h2 class="section-title">Aur Jaankari</h2>
-    <div class="update-list"><a class="update-row" href="#cm-kamal-yojana"><span class="u-bullet">&#9656;</span><span class="u-title">CM Kamal Yojana 2026 — ₹20,000 की सहायता, आवेदन शुरू</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#ayushman-card"><span class="u-bullet">&#9656;</span><span class="u-title">Ayushman Card — ₹5 लाख तक मुफ़्त इलाज, ऐसे बनवाएँ</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#ssc-gd-constable"><span class="u-bullet">&#9656;</span><span class="u-title">SSC GD Constable भर्ती — आवेदन, योग्यता और परीक्षा तिथि</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#rrb-ntpc"><span class="u-bullet">&#9656;</span><span class="u-title">RRB NTPC भर्ती — पद, योग्यता और अंतिम तिथि</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#ladli-behna-yojana"><span class="u-bullet">&#9656;</span><span class="u-title">Ladli Behna Yojana — हर महीने ₹1,250, पात्रता देखें</span><span class="row-open">Kholo &#8599;</span></a></div>
+    
   </div>
-
+  <h2 class="section-head" style="border-radius:10px 10px 0 0">Aur Jaankari</h2>
+  <div class="update-list"><a class="update-row" href="#cm-kamal-yojana"><span class="u-title">CM Kamal Yojana 2026 — ₹20,000 की सहायता, आवेदन शुरू</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#ayushman-card"><span class="u-title">Ayushman Card — ₹5 लाख तक मुफ़्त इलाज, ऐसे बनवाएँ</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#ssc-gd-constable"><span class="u-title">SSC GD Constable भर्ती — आवेदन, योग्यता और परीक्षा तिथि</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#rrb-ntpc"><span class="u-title">RRB NTPC भर्ती — पद, योग्यता और अंतिम तिथि</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#ladli-behna-yojana"><span class="u-title">Ladli Behna Yojana — हर महीने ₹1,250, पात्रता देखें</span><span class="row-open">Kholo &#8599;</span></a></div>
   <a class="back-home back-home-bottom" href="#home">&#8592; Wapas Home</a>
 </div>
 </section>
 <section class="post-view" id="post-ayushman-card" hidden>
 <div class="post-wrap">
   <a class="back-home" href="#home">&#8592; Wapas Home</a>
-  <article class="post-card">
-    <span class="post-cat">Sarkari Yojana</span>
-    <h1 class="post-title">Ayushman Card — ₹5 लाख तक मुफ़्त इलाज, ऐसे बनवाएँ</h1>
-    <div class="post-meta">📅 15 December 2026 &nbsp;|&nbsp; ✍️ Sarkari Nama &nbsp;|&nbsp; 🏷️ Sarkari Yojana</div>
-    <div class="post-body">
-
+  <table class="info-table">
+    <tr><td class="info-label">Name of Post :</td><td class="post-title-cell">Ayushman Card — ₹5 लाख तक मुफ़्त इलाज, ऐसे बनवाएँ</td></tr>
+    <tr><td class="info-label">Post Date / Update :</td><td>15 December 2026</td></tr>
+    <tr><td class="info-label">Category :</td><td>Sarkari Yojana</td></tr>
+  </table>
+  <div class="short-box">
+    <div class="short-org">Sarkari Nama</div>
+    <div class="short-title">Ayushman Card — ₹5 लाख तक मुफ़्त इलाज, ऐसे बनवाएँ</div>
+    <div class="short-sub">Short Details of Notification</div>
+    <div class="short-site">SARKARINAMA.GITHUB.IO</div>
+  </div>
+  <div class="post-body">
 <p><b>Ayushman Bharat – Pradhan Mantri Jan Arogya Yojana (PM-JAY)</b> ke tahat patra parivaron ko har saal <b>₹5 lakh tak ka muft ilaaj</b> sarkari aur suchibaddh niji aspatalon mein milta hai. Iske liye <b>Ayushman Card</b> banta hai.</p>
 <h2>Kitna Milega?</h2>
 <ul>
@@ -675,25 +416,28 @@ header+.join-bar{display:none!important}.join-btn{box-shadow:0 4px 0 rgba(0,0,0,
 <p>Jawaab: Rajya ki apni swasthya yojanaon mein bhi aap patra ho sakte hain — CSC ya jila aspatal se jaankari lein.</p>
 
       <div class="warn-box">⚠️ <b>Scam se savdhaan:</b> Koi bhi sarkari yojana ya bharti ke naam par paise maange to turant samajh jayein ki woh dhokha hai. Aavedan hamesha sirf official website se karein, kisi dalal ko paisa na dein.</div>
-    </div>
-  </article>
-  <div class="more-posts">
-    <h2 class="section-title">Aur Jaankari</h2>
-    <div class="update-list"><a class="update-row" href="#cm-kamal-yojana"><span class="u-bullet">&#9656;</span><span class="u-title">CM Kamal Yojana 2026 — ₹20,000 की सहायता, आवेदन शुरू</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#pm-kisan-samman-nidhi"><span class="u-bullet">&#9656;</span><span class="u-title">PM Kisan Samman Nidhi — अगली किस्त की तारीख और स्टेटस</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#ssc-gd-constable"><span class="u-bullet">&#9656;</span><span class="u-title">SSC GD Constable भर्ती — आवेदन, योग्यता और परीक्षा तिथि</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#rrb-ntpc"><span class="u-bullet">&#9656;</span><span class="u-title">RRB NTPC भर्ती — पद, योग्यता और अंतिम तिथि</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#ladli-behna-yojana"><span class="u-bullet">&#9656;</span><span class="u-title">Ladli Behna Yojana — हर महीने ₹1,250, पात्रता देखें</span><span class="row-open">Kholo &#8599;</span></a></div>
+    
   </div>
-
+  <h2 class="section-head" style="border-radius:10px 10px 0 0">Aur Jaankari</h2>
+  <div class="update-list"><a class="update-row" href="#cm-kamal-yojana"><span class="u-title">CM Kamal Yojana 2026 — ₹20,000 की सहायता, आवेदन शुरू</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#pm-kisan-samman-nidhi"><span class="u-title">PM Kisan Samman Nidhi — अगली किस्त की तारीख और स्टेटस</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#ssc-gd-constable"><span class="u-title">SSC GD Constable भर्ती — आवेदन, योग्यता और परीक्षा तिथि</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#rrb-ntpc"><span class="u-title">RRB NTPC भर्ती — पद, योग्यता और अंतिम तिथि</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#ladli-behna-yojana"><span class="u-title">Ladli Behna Yojana — हर महीने ₹1,250, पात्रता देखें</span><span class="row-open">Kholo &#8599;</span></a></div>
   <a class="back-home back-home-bottom" href="#home">&#8592; Wapas Home</a>
 </div>
 </section>
 <section class="post-view" id="post-ssc-gd-constable" hidden>
 <div class="post-wrap">
   <a class="back-home" href="#home">&#8592; Wapas Home</a>
-  <article class="post-card">
-    <span class="post-cat">Latest Jobs</span>
-    <h1 class="post-title">SSC GD Constable भर्ती — आवेदन, योग्यता और परीक्षा तिथि</h1>
-    <div class="post-meta">📅 15 December 2026 &nbsp;|&nbsp; ✍️ Sarkari Nama &nbsp;|&nbsp; 🏷️ Latest Jobs</div>
-    <div class="post-body">
-
+  <table class="info-table">
+    <tr><td class="info-label">Name of Post :</td><td class="post-title-cell">SSC GD Constable भर्ती — आवेदन, योग्यता और परीक्षा तिथि</td></tr>
+    <tr><td class="info-label">Post Date / Update :</td><td>15 December 2026</td></tr>
+    <tr><td class="info-label">Category :</td><td>Latest Jobs</td></tr>
+  </table>
+  <div class="short-box">
+    <div class="short-org">Sarkari Nama</div>
+    <div class="short-title">SSC GD Constable भर्ती — आवेदन, योग्यता और परीक्षा तिथि</div>
+    <div class="short-sub">Short Details of Notification</div>
+    <div class="short-site">SARKARINAMA.GITHUB.IO</div>
+  </div>
+  <div class="post-body">
 <p><b>SSC GD Constable</b> bharti Staff Selection Commission (SSC) dwara nikali jaati hai. Isse BSF, CISF, CRPF, SSB, ITBP, Assam Rifles aur SSF jaise kendriya balon mein Constable (GD) ke pad bhare jaate hain.</p>
 <h2>Pad aur Vetan</h2>
 <ul>
@@ -738,25 +482,28 @@ header+.join-bar{display:none!important}.join-btn{box-shadow:0 4px 0 rgba(0,0,0,
 <p>Jawaab: SSC ki official website se, pariksha se kuch din pehle download hota hai.</p>
 
       <div class="warn-box">⚠️ <b>Scam se savdhaan:</b> Koi bhi sarkari yojana ya bharti ke naam par paise maange to turant samajh jayein ki woh dhokha hai. Aavedan hamesha sirf official website se karein, kisi dalal ko paisa na dein.</div>
-    </div>
-  </article>
-  <div class="more-posts">
-    <h2 class="section-title">Aur Jaankari</h2>
-    <div class="update-list"><a class="update-row" href="#cm-kamal-yojana"><span class="u-bullet">&#9656;</span><span class="u-title">CM Kamal Yojana 2026 — ₹20,000 की सहायता, आवेदन शुरू</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#pm-kisan-samman-nidhi"><span class="u-bullet">&#9656;</span><span class="u-title">PM Kisan Samman Nidhi — अगली किस्त की तारीख और स्टेटस</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#ayushman-card"><span class="u-bullet">&#9656;</span><span class="u-title">Ayushman Card — ₹5 लाख तक मुफ़्त इलाज, ऐसे बनवाएँ</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#rrb-ntpc"><span class="u-bullet">&#9656;</span><span class="u-title">RRB NTPC भर्ती — पद, योग्यता और अंतिम तिथि</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#ladli-behna-yojana"><span class="u-bullet">&#9656;</span><span class="u-title">Ladli Behna Yojana — हर महीने ₹1,250, पात्रता देखें</span><span class="row-open">Kholo &#8599;</span></a></div>
+    
   </div>
-
+  <h2 class="section-head" style="border-radius:10px 10px 0 0">Aur Jaankari</h2>
+  <div class="update-list"><a class="update-row" href="#cm-kamal-yojana"><span class="u-title">CM Kamal Yojana 2026 — ₹20,000 की सहायता, आवेदन शुरू</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#pm-kisan-samman-nidhi"><span class="u-title">PM Kisan Samman Nidhi — अगली किस्त की तारीख और स्टेटस</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#ayushman-card"><span class="u-title">Ayushman Card — ₹5 लाख तक मुफ़्त इलाज, ऐसे बनवाएँ</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#rrb-ntpc"><span class="u-title">RRB NTPC भर्ती — पद, योग्यता और अंतिम तिथि</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#ladli-behna-yojana"><span class="u-title">Ladli Behna Yojana — हर महीने ₹1,250, पात्रता देखें</span><span class="row-open">Kholo &#8599;</span></a></div>
   <a class="back-home back-home-bottom" href="#home">&#8592; Wapas Home</a>
 </div>
 </section>
 <section class="post-view" id="post-rrb-ntpc" hidden>
 <div class="post-wrap">
   <a class="back-home" href="#home">&#8592; Wapas Home</a>
-  <article class="post-card">
-    <span class="post-cat">Latest Jobs</span>
-    <h1 class="post-title">RRB NTPC भर्ती — पद, योग्यता और अंतिम तिथि</h1>
-    <div class="post-meta">📅 15 December 2026 &nbsp;|&nbsp; ✍️ Sarkari Nama &nbsp;|&nbsp; 🏷️ Latest Jobs</div>
-    <div class="post-body">
-
+  <table class="info-table">
+    <tr><td class="info-label">Name of Post :</td><td class="post-title-cell">RRB NTPC भर्ती — पद, योग्यता और अंतिम तिथि</td></tr>
+    <tr><td class="info-label">Post Date / Update :</td><td>15 December 2026</td></tr>
+    <tr><td class="info-label">Category :</td><td>Latest Jobs</td></tr>
+  </table>
+  <div class="short-box">
+    <div class="short-org">Sarkari Nama</div>
+    <div class="short-title">RRB NTPC भर्ती — पद, योग्यता और अंतिम तिथि</div>
+    <div class="short-sub">Short Details of Notification</div>
+    <div class="short-site">SARKARINAMA.GITHUB.IO</div>
+  </div>
+  <div class="post-body">
 <p><b>RRB NTPC</b> (Non-Technical Popular Categories) bharti Railway Recruitment Board dwara nikali jaati hai. Ismein Station Master, Goods Train Manager, Senior Clerk, Ticket Supervisor jaise pad hote hain.</p>
 <h2>Pad aur Vetan</h2>
 <ul>
@@ -801,25 +548,28 @@ header+.join-bar{display:none!important}.join-btn{box-shadow:0 4px 0 rgba(0,0,0,
 <p>Jawaab: Pariksha mein baithne par fees ka ek hissa niyamanusaar wapas hota hai — vivaran notification mein hota hai.</p>
 
       <div class="warn-box">⚠️ <b>Scam se savdhaan:</b> Koi bhi sarkari yojana ya bharti ke naam par paise maange to turant samajh jayein ki woh dhokha hai. Aavedan hamesha sirf official website se karein, kisi dalal ko paisa na dein.</div>
-    </div>
-  </article>
-  <div class="more-posts">
-    <h2 class="section-title">Aur Jaankari</h2>
-    <div class="update-list"><a class="update-row" href="#cm-kamal-yojana"><span class="u-bullet">&#9656;</span><span class="u-title">CM Kamal Yojana 2026 — ₹20,000 की सहायता, आवेदन शुरू</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#pm-kisan-samman-nidhi"><span class="u-bullet">&#9656;</span><span class="u-title">PM Kisan Samman Nidhi — अगली किस्त की तारीख और स्टेटस</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#ayushman-card"><span class="u-bullet">&#9656;</span><span class="u-title">Ayushman Card — ₹5 लाख तक मुफ़्त इलाज, ऐसे बनवाएँ</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#ssc-gd-constable"><span class="u-bullet">&#9656;</span><span class="u-title">SSC GD Constable भर्ती — आवेदन, योग्यता और परीक्षा तिथि</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#ladli-behna-yojana"><span class="u-bullet">&#9656;</span><span class="u-title">Ladli Behna Yojana — हर महीने ₹1,250, पात्रता देखें</span><span class="row-open">Kholo &#8599;</span></a></div>
+    
   </div>
-
+  <h2 class="section-head" style="border-radius:10px 10px 0 0">Aur Jaankari</h2>
+  <div class="update-list"><a class="update-row" href="#cm-kamal-yojana"><span class="u-title">CM Kamal Yojana 2026 — ₹20,000 की सहायता, आवेदन शुरू</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#pm-kisan-samman-nidhi"><span class="u-title">PM Kisan Samman Nidhi — अगली किस्त की तारीख और स्टेटस</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#ayushman-card"><span class="u-title">Ayushman Card — ₹5 लाख तक मुफ़्त इलाज, ऐसे बनवाएँ</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#ssc-gd-constable"><span class="u-title">SSC GD Constable भर्ती — आवेदन, योग्यता और परीक्षा तिथि</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#ladli-behna-yojana"><span class="u-title">Ladli Behna Yojana — हर महीने ₹1,250, पात्रता देखें</span><span class="row-open">Kholo &#8599;</span></a></div>
   <a class="back-home back-home-bottom" href="#home">&#8592; Wapas Home</a>
 </div>
 </section>
 <section class="post-view" id="post-ladli-behna-yojana" hidden>
 <div class="post-wrap">
   <a class="back-home" href="#home">&#8592; Wapas Home</a>
-  <article class="post-card">
-    <span class="post-cat">Sarkari Yojana</span>
-    <h1 class="post-title">Ladli Behna Yojana — हर महीने ₹1,250, पात्रता देखें</h1>
-    <div class="post-meta">📅 15 December 2026 &nbsp;|&nbsp; ✍️ Sarkari Nama &nbsp;|&nbsp; 🏷️ Sarkari Yojana</div>
-    <div class="post-body">
-
+  <table class="info-table">
+    <tr><td class="info-label">Name of Post :</td><td class="post-title-cell">Ladli Behna Yojana — हर महीने ₹1,250, पात्रता देखें</td></tr>
+    <tr><td class="info-label">Post Date / Update :</td><td>15 December 2026</td></tr>
+    <tr><td class="info-label">Category :</td><td>Sarkari Yojana</td></tr>
+  </table>
+  <div class="short-box">
+    <div class="short-org">Sarkari Nama</div>
+    <div class="short-title">Ladli Behna Yojana — हर महीने ₹1,250, पात्रता देखें</div>
+    <div class="short-sub">Short Details of Notification</div>
+    <div class="short-site">SARKARINAMA.GITHUB.IO</div>
+  </div>
+  <div class="post-body">
 <p><b>Mukhyamantri Ladli Behna Yojana</b> Madhya Pradesh sarkar ki yojana hai, jismein patra mahilaon ko har mahine <b>₹1,250</b> ki sahayata seedhe bank khate mein di jaati hai.</p>
 <h2>Kitna Milega?</h2>
 <ul>
@@ -858,25 +608,28 @@ header+.join-bar{display:none!important}.join-btn{box-shadow:0 4px 0 rgba(0,0,0,
 <p>Jawaab: Nahi. Koi paisa maange to woh dhokha hai — shikayat karein.</p>
 
       <div class="warn-box">⚠️ <b>Scam se savdhaan:</b> Koi bhi sarkari yojana ya bharti ke naam par paise maange to turant samajh jayein ki woh dhokha hai. Aavedan hamesha sirf official website se karein, kisi dalal ko paisa na dein.</div>
-    </div>
-  </article>
-  <div class="more-posts">
-    <h2 class="section-title">Aur Jaankari</h2>
-    <div class="update-list"><a class="update-row" href="#cm-kamal-yojana"><span class="u-bullet">&#9656;</span><span class="u-title">CM Kamal Yojana 2026 — ₹20,000 की सहायता, आवेदन शुरू</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#pm-kisan-samman-nidhi"><span class="u-bullet">&#9656;</span><span class="u-title">PM Kisan Samman Nidhi — अगली किस्त की तारीख और स्टेटस</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#ayushman-card"><span class="u-bullet">&#9656;</span><span class="u-title">Ayushman Card — ₹5 लाख तक मुफ़्त इलाज, ऐसे बनवाएँ</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#ssc-gd-constable"><span class="u-bullet">&#9656;</span><span class="u-title">SSC GD Constable भर्ती — आवेदन, योग्यता और परीक्षा तिथि</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#rrb-ntpc"><span class="u-bullet">&#9656;</span><span class="u-title">RRB NTPC भर्ती — पद, योग्यता और अंतिम तिथि</span><span class="row-open">Kholo &#8599;</span></a></div>
+    
   </div>
-
+  <h2 class="section-head" style="border-radius:10px 10px 0 0">Aur Jaankari</h2>
+  <div class="update-list"><a class="update-row" href="#cm-kamal-yojana"><span class="u-title">CM Kamal Yojana 2026 — ₹20,000 की सहायता, आवेदन शुरू</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#pm-kisan-samman-nidhi"><span class="u-title">PM Kisan Samman Nidhi — अगली किस्त की तारीख और स्टेटस</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#ayushman-card"><span class="u-title">Ayushman Card — ₹5 लाख तक मुफ़्त इलाज, ऐसे बनवाएँ</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#ssc-gd-constable"><span class="u-title">SSC GD Constable भर्ती — आवेदन, योग्यता और परीक्षा तिथि</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#rrb-ntpc"><span class="u-title">RRB NTPC भर्ती — पद, योग्यता और अंतिम तिथि</span><span class="row-open">Kholo &#8599;</span></a></div>
   <a class="back-home back-home-bottom" href="#home">&#8592; Wapas Home</a>
 </div>
 </section>
 <section class="post-view" id="post-ssc-gd-admit-card" hidden>
 <div class="post-wrap">
   <a class="back-home" href="#home">&#8592; Wapas Home</a>
-  <article class="post-card">
-    <span class="post-cat">Admit Card</span>
-    <h1 class="post-title">SSC GD Admit Card — डाउनलोड लिंक और जानकारी</h1>
-    <div class="post-meta">📅 15 December 2026 &nbsp;|&nbsp; ✍️ Sarkari Nama &nbsp;|&nbsp; 🏷️ Admit Card</div>
-    <div class="post-body">
-
+  <table class="info-table">
+    <tr><td class="info-label">Name of Post :</td><td class="post-title-cell">SSC GD Admit Card — डाउनलोड लिंक और जानकारी</td></tr>
+    <tr><td class="info-label">Post Date / Update :</td><td>15 December 2026</td></tr>
+    <tr><td class="info-label">Category :</td><td>Admit Card</td></tr>
+  </table>
+  <div class="short-box">
+    <div class="short-org">Sarkari Nama</div>
+    <div class="short-title">SSC GD Admit Card — डाउनलोड लिंक और जानकारी</div>
+    <div class="short-sub">Short Details of Notification</div>
+    <div class="short-site">SARKARINAMA.GITHUB.IO</div>
+  </div>
+  <div class="post-body">
 <p><b>SSC GD Constable Admit Card</b> official website par jaari hote hi yahan update kar diya jayega. Admit card bina pariksha kendra mein pravesh nahi milega, isliye samay par download karke print nikaal lein.</p>
 <h2>Admit Card Kab Aayega?</h2>
 <p>Admit card aam taur par pariksha se kuch din pehle jaari hota hai. Pakki tithi official notification / official website par hi ghoshit hoti hai — jaari hote hi is page par jaankari update ho jayegi.</p>
@@ -903,24 +656,28 @@ header+.join-bar{display:none!important}.join-btn{box-shadow:0 4px 0 rgba(0,0,0,
 <p class="faq-q">Sawaal: Kya mobile mein admit card dikhana chalega?</p>
 <p>Jawaab: Aam taur par print kiya hua admit card hi maanga jata hai. Risk na lein, print zaroor le jayein.</p>
 <div class="warn-box">⚠️ <b>Scam se savdhaan:</b> Koi bhi sarkari yojana ya bharti ke naam par paise maange to turant samajh jayein ki woh dhokha hai. Aavedan hamesha sirf official website se karein, kisi dalal ko paisa na dein.</div>
-    </div>
-  </article>
-  <div class="more-posts">
-    <h2 class="section-title">Aur Jaankari</h2>
-    <div class="update-list"><a class="update-row" href="#rrb-ntpc-admit-card"><span class="u-bullet">&#9656;</span><span class="u-title">RRB NTPC Admit Card — परीक्षा शहर और डाउनलोड जानकारी</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#cm-kamal-yojana"><span class="u-bullet">&#9656;</span><span class="u-title">CM Kamal Yojana 2026 — ₹20,000 की सहायता, आवेदन शुरू</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#pm-kisan-samman-nidhi"><span class="u-bullet">&#9656;</span><span class="u-title">PM Kisan Samman Nidhi — अगली किस्त की तारीख और स्टेटस</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#ayushman-card"><span class="u-bullet">&#9656;</span><span class="u-title">Ayushman Card — ₹5 लाख तक मुफ़्त इलाज, ऐसे बनवाएँ</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#ssc-gd-constable"><span class="u-bullet">&#9656;</span><span class="u-title">SSC GD Constable भर्ती — आवेदन, योग्यता और परीक्षा तिथि</span><span class="row-open">Kholo &#8599;</span></a></div>
+    
   </div>
+  <h2 class="section-head" style="border-radius:10px 10px 0 0">Aur Jaankari</h2>
+  <div class="update-list"><a class="update-row" href="#cm-kamal-yojana"><span class="u-title">CM Kamal Yojana 2026 — ₹20,000 की सहायता, आवेदन शुरू</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#pm-kisan-samman-nidhi"><span class="u-title">PM Kisan Samman Nidhi — अगली किस्त की तारीख और स्टेटस</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#ayushman-card"><span class="u-title">Ayushman Card — ₹5 लाख तक मुफ़्त इलाज, ऐसे बनवाएँ</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#ssc-gd-constable"><span class="u-title">SSC GD Constable भर्ती — आवेदन, योग्यता और परीक्षा तिथि</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#rrb-ntpc"><span class="u-title">RRB NTPC भर्ती — पद, योग्यता और अंतिम तिथि</span><span class="row-open">Kholo &#8599;</span></a></div>
   <a class="back-home back-home-bottom" href="#home">&#8592; Wapas Home</a>
 </div>
 </section>
 <section class="post-view" id="post-rrb-ntpc-admit-card" hidden>
 <div class="post-wrap">
   <a class="back-home" href="#home">&#8592; Wapas Home</a>
-  <article class="post-card">
-    <span class="post-cat">Admit Card</span>
-    <h1 class="post-title">RRB NTPC Admit Card — परीक्षा शहर और डाउनलोड जानकारी</h1>
-    <div class="post-meta">📅 15 December 2026 &nbsp;|&nbsp; ✍️ Sarkari Nama &nbsp;|&nbsp; 🏷️ Admit Card</div>
-    <div class="post-body">
-
+  <table class="info-table">
+    <tr><td class="info-label">Name of Post :</td><td class="post-title-cell">RRB NTPC Admit Card — परीक्षा शहर और डाउनलोड जानकारी</td></tr>
+    <tr><td class="info-label">Post Date / Update :</td><td>15 December 2026</td></tr>
+    <tr><td class="info-label">Category :</td><td>Admit Card</td></tr>
+  </table>
+  <div class="short-box">
+    <div class="short-org">Sarkari Nama</div>
+    <div class="short-title">RRB NTPC Admit Card — परीक्षा शहर और डाउनलोड जानकारी</div>
+    <div class="short-sub">Short Details of Notification</div>
+    <div class="short-site">SARKARINAMA.GITHUB.IO</div>
+  </div>
+  <div class="post-body">
 <p><b>RRB NTPC Admit Card</b> official website par jaari hote hi yahan update kar diya jayega. Admit card bina pariksha kendra mein pravesh nahi milega, isliye samay par download karke print nikaal lein.</p>
 <h2>Admit Card Kab Aayega?</h2>
 <p>Pehle exam city ki jaankari, phir admit card official website par jaari hota hai. Pakki tithi official notification / official website par hi ghoshit hoti hai — jaari hote hi is page par jaankari update ho jayegi.</p>
@@ -947,24 +704,28 @@ header+.join-bar{display:none!important}.join-btn{box-shadow:0 4px 0 rgba(0,0,0,
 <p class="faq-q">Sawaal: Kya mobile mein admit card dikhana chalega?</p>
 <p>Jawaab: Aam taur par print kiya hua admit card hi maanga jata hai. Risk na lein, print zaroor le jayein.</p>
 <div class="warn-box">⚠️ <b>Scam se savdhaan:</b> Koi bhi sarkari yojana ya bharti ke naam par paise maange to turant samajh jayein ki woh dhokha hai. Aavedan hamesha sirf official website se karein, kisi dalal ko paisa na dein.</div>
-    </div>
-  </article>
-  <div class="more-posts">
-    <h2 class="section-title">Aur Jaankari</h2>
-    <div class="update-list"><a class="update-row" href="#ssc-gd-admit-card"><span class="u-bullet">&#9656;</span><span class="u-title">SSC GD Admit Card — डाउनलोड लिंक और जानकारी</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#cm-kamal-yojana"><span class="u-bullet">&#9656;</span><span class="u-title">CM Kamal Yojana 2026 — ₹20,000 की सहायता, आवेदन शुरू</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#pm-kisan-samman-nidhi"><span class="u-bullet">&#9656;</span><span class="u-title">PM Kisan Samman Nidhi — अगली किस्त की तारीख और स्टेटस</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#ayushman-card"><span class="u-bullet">&#9656;</span><span class="u-title">Ayushman Card — ₹5 लाख तक मुफ़्त इलाज, ऐसे बनवाएँ</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#ssc-gd-constable"><span class="u-bullet">&#9656;</span><span class="u-title">SSC GD Constable भर्ती — आवेदन, योग्यता और परीक्षा तिथि</span><span class="row-open">Kholo &#8599;</span></a></div>
+    
   </div>
+  <h2 class="section-head" style="border-radius:10px 10px 0 0">Aur Jaankari</h2>
+  <div class="update-list"><a class="update-row" href="#cm-kamal-yojana"><span class="u-title">CM Kamal Yojana 2026 — ₹20,000 की सहायता, आवेदन शुरू</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#pm-kisan-samman-nidhi"><span class="u-title">PM Kisan Samman Nidhi — अगली किस्त की तारीख और स्टेटस</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#ayushman-card"><span class="u-title">Ayushman Card — ₹5 लाख तक मुफ़्त इलाज, ऐसे बनवाएँ</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#ssc-gd-constable"><span class="u-title">SSC GD Constable भर्ती — आवेदन, योग्यता और परीक्षा तिथि</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#rrb-ntpc"><span class="u-title">RRB NTPC भर्ती — पद, योग्यता और अंतिम तिथि</span><span class="row-open">Kholo &#8599;</span></a></div>
   <a class="back-home back-home-bottom" href="#home">&#8592; Wapas Home</a>
 </div>
 </section>
 <section class="post-view" id="post-ssc-gd-result" hidden>
 <div class="post-wrap">
   <a class="back-home" href="#home">&#8592; Wapas Home</a>
-  <article class="post-card">
-    <span class="post-cat">Results</span>
-    <h1 class="post-title">SSC GD Result — स्कोरकार्ड डाउनलोड जानकारी</h1>
-    <div class="post-meta">📅 15 December 2026 &nbsp;|&nbsp; ✍️ Sarkari Nama &nbsp;|&nbsp; 🏷️ Results</div>
-    <div class="post-body">
-
+  <table class="info-table">
+    <tr><td class="info-label">Name of Post :</td><td class="post-title-cell">SSC GD Result — स्कोरकार्ड डाउनलोड जानकारी</td></tr>
+    <tr><td class="info-label">Post Date / Update :</td><td>15 December 2026</td></tr>
+    <tr><td class="info-label">Category :</td><td>Results</td></tr>
+  </table>
+  <div class="short-box">
+    <div class="short-org">Sarkari Nama</div>
+    <div class="short-title">SSC GD Result — स्कोरकार्ड डाउनलोड जानकारी</div>
+    <div class="short-sub">Short Details of Notification</div>
+    <div class="short-site">SARKARINAMA.GITHUB.IO</div>
+  </div>
+  <div class="post-body">
 <p><b>SSC GD Constable Result</b> official website par jaari hote hi yahan update kar diya jayega. Result ke saath aam taur par scorecard / marks aur agle charan ki jaankari bhi di jati hai.</p>
 <h2>Result Kab Aayega?</h2>
 <p>Pakki tithi official website par hi ghoshit hoti hai — jaari hote hi is page par jaankari update ho jayegi. Kisi afwaah wali tithi par bharosa na karein.</p>
@@ -991,24 +752,28 @@ header+.join-bar{display:none!important}.join-btn{box-shadow:0 4px 0 rgba(0,0,0,
 <p class="faq-q">Sawaal: Naam list mein nahi hai, kya karoon?</p>
 <p>Jawaab: Pehle apna scorecard dekhkar ank check karein. Koi gadbad lage to official website ke helpline par sampark karein.</p>
 <div class="warn-box">⚠️ <b>Scam se savdhaan:</b> Koi bhi sarkari yojana ya bharti ke naam par paise maange to turant samajh jayein ki woh dhokha hai. Aavedan hamesha sirf official website se karein, kisi dalal ko paisa na dein.</div>
-    </div>
-  </article>
-  <div class="more-posts">
-    <h2 class="section-title">Aur Jaankari</h2>
-    <div class="update-list"><a class="update-row" href="#rrb-ntpc-result"><span class="u-bullet">&#9656;</span><span class="u-title">RRB NTPC Result — मेरिट लिस्ट जानकारी</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#cm-kamal-yojana"><span class="u-bullet">&#9656;</span><span class="u-title">CM Kamal Yojana 2026 — ₹20,000 की सहायता, आवेदन शुरू</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#pm-kisan-samman-nidhi"><span class="u-bullet">&#9656;</span><span class="u-title">PM Kisan Samman Nidhi — अगली किस्त की तारीख और स्टेटस</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#ayushman-card"><span class="u-bullet">&#9656;</span><span class="u-title">Ayushman Card — ₹5 लाख तक मुफ़्त इलाज, ऐसे बनवाएँ</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#ssc-gd-constable"><span class="u-bullet">&#9656;</span><span class="u-title">SSC GD Constable भर्ती — आवेदन, योग्यता और परीक्षा तिथि</span><span class="row-open">Kholo &#8599;</span></a></div>
+    
   </div>
+  <h2 class="section-head" style="border-radius:10px 10px 0 0">Aur Jaankari</h2>
+  <div class="update-list"><a class="update-row" href="#cm-kamal-yojana"><span class="u-title">CM Kamal Yojana 2026 — ₹20,000 की सहायता, आवेदन शुरू</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#pm-kisan-samman-nidhi"><span class="u-title">PM Kisan Samman Nidhi — अगली किस्त की तारीख और स्टेटस</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#ayushman-card"><span class="u-title">Ayushman Card — ₹5 लाख तक मुफ़्त इलाज, ऐसे बनवाएँ</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#ssc-gd-constable"><span class="u-title">SSC GD Constable भर्ती — आवेदन, योग्यता और परीक्षा तिथि</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#rrb-ntpc"><span class="u-title">RRB NTPC भर्ती — पद, योग्यता और अंतिम तिथि</span><span class="row-open">Kholo &#8599;</span></a></div>
   <a class="back-home back-home-bottom" href="#home">&#8592; Wapas Home</a>
 </div>
 </section>
 <section class="post-view" id="post-rrb-ntpc-result" hidden>
 <div class="post-wrap">
   <a class="back-home" href="#home">&#8592; Wapas Home</a>
-  <article class="post-card">
-    <span class="post-cat">Results</span>
-    <h1 class="post-title">RRB NTPC Result — मेरिट लिस्ट जानकारी</h1>
-    <div class="post-meta">📅 15 December 2026 &nbsp;|&nbsp; ✍️ Sarkari Nama &nbsp;|&nbsp; 🏷️ Results</div>
-    <div class="post-body">
-
+  <table class="info-table">
+    <tr><td class="info-label">Name of Post :</td><td class="post-title-cell">RRB NTPC Result — मेरिट लिस्ट जानकारी</td></tr>
+    <tr><td class="info-label">Post Date / Update :</td><td>15 December 2026</td></tr>
+    <tr><td class="info-label">Category :</td><td>Results</td></tr>
+  </table>
+  <div class="short-box">
+    <div class="short-org">Sarkari Nama</div>
+    <div class="short-title">RRB NTPC Result — मेरिट लिस्ट जानकारी</div>
+    <div class="short-sub">Short Details of Notification</div>
+    <div class="short-site">SARKARINAMA.GITHUB.IO</div>
+  </div>
+  <div class="post-body">
 <p><b>RRB NTPC Result</b> official website par jaari hote hi yahan update kar diya jayega. Result ke saath aam taur par scorecard / marks aur agle charan ki jaankari bhi di jati hai.</p>
 <h2>Result Kab Aayega?</h2>
 <p>Pakki tithi official website par hi ghoshit hoti hai — jaari hote hi is page par jaankari update ho jayegi. Kisi afwaah wali tithi par bharosa na karein.</p>
@@ -1035,24 +800,28 @@ header+.join-bar{display:none!important}.join-btn{box-shadow:0 4px 0 rgba(0,0,0,
 <p class="faq-q">Sawaal: Naam list mein nahi hai, kya karoon?</p>
 <p>Jawaab: Pehle apna scorecard dekhkar ank check karein. Koi gadbad lage to official website ke helpline par sampark karein.</p>
 <div class="warn-box">⚠️ <b>Scam se savdhaan:</b> Koi bhi sarkari yojana ya bharti ke naam par paise maange to turant samajh jayein ki woh dhokha hai. Aavedan hamesha sirf official website se karein, kisi dalal ko paisa na dein.</div>
-    </div>
-  </article>
-  <div class="more-posts">
-    <h2 class="section-title">Aur Jaankari</h2>
-    <div class="update-list"><a class="update-row" href="#ssc-gd-result"><span class="u-bullet">&#9656;</span><span class="u-title">SSC GD Result — स्कोरकार्ड डाउनलोड जानकारी</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#cm-kamal-yojana"><span class="u-bullet">&#9656;</span><span class="u-title">CM Kamal Yojana 2026 — ₹20,000 की सहायता, आवेदन शुरू</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#pm-kisan-samman-nidhi"><span class="u-bullet">&#9656;</span><span class="u-title">PM Kisan Samman Nidhi — अगली किस्त की तारीख और स्टेटस</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#ayushman-card"><span class="u-bullet">&#9656;</span><span class="u-title">Ayushman Card — ₹5 लाख तक मुफ़्त इलाज, ऐसे बनवाएँ</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#ssc-gd-constable"><span class="u-bullet">&#9656;</span><span class="u-title">SSC GD Constable भर्ती — आवेदन, योग्यता और परीक्षा तिथि</span><span class="row-open">Kholo &#8599;</span></a></div>
+    
   </div>
+  <h2 class="section-head" style="border-radius:10px 10px 0 0">Aur Jaankari</h2>
+  <div class="update-list"><a class="update-row" href="#cm-kamal-yojana"><span class="u-title">CM Kamal Yojana 2026 — ₹20,000 की सहायता, आवेदन शुरू</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#pm-kisan-samman-nidhi"><span class="u-title">PM Kisan Samman Nidhi — अगली किस्त की तारीख और स्टेटस</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#ayushman-card"><span class="u-title">Ayushman Card — ₹5 लाख तक मुफ़्त इलाज, ऐसे बनवाएँ</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#ssc-gd-constable"><span class="u-title">SSC GD Constable भर्ती — आवेदन, योग्यता और परीक्षा तिथि</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#rrb-ntpc"><span class="u-title">RRB NTPC भर्ती — पद, योग्यता और अंतिम तिथि</span><span class="row-open">Kholo &#8599;</span></a></div>
   <a class="back-home back-home-bottom" href="#home">&#8592; Wapas Home</a>
 </div>
 </section>
 <section class="post-view" id="post-ssc-gd-answer-key" hidden>
 <div class="post-wrap">
   <a class="back-home" href="#home">&#8592; Wapas Home</a>
-  <article class="post-card">
-    <span class="post-cat">Answer Key</span>
-    <h1 class="post-title">SSC GD Answer Key — आपत्ति दर्ज करने की जानकारी</h1>
-    <div class="post-meta">📅 15 December 2026 &nbsp;|&nbsp; ✍️ Sarkari Nama &nbsp;|&nbsp; 🏷️ Answer Key</div>
-    <div class="post-body">
-
+  <table class="info-table">
+    <tr><td class="info-label">Name of Post :</td><td class="post-title-cell">SSC GD Answer Key — आपत्ति दर्ज करने की जानकारी</td></tr>
+    <tr><td class="info-label">Post Date / Update :</td><td>15 December 2026</td></tr>
+    <tr><td class="info-label">Category :</td><td>Answer Key</td></tr>
+  </table>
+  <div class="short-box">
+    <div class="short-org">Sarkari Nama</div>
+    <div class="short-title">SSC GD Answer Key — आपत्ति दर्ज करने की जानकारी</div>
+    <div class="short-sub">Short Details of Notification</div>
+    <div class="short-site">SARKARINAMA.GITHUB.IO</div>
+  </div>
+  <div class="post-body">
 <p><b>SSC GD Constable Answer Key</b> official website par jaari hote hi yahan update kar diya jayega. Answer key se aap apne jawaab milakar andaz laga sakte hain ki kitne ank aa sakte hain.</p>
 <h2>Answer Key Kab Aayegi?</h2>
 <p>Pariksha ke baad official website par answer key aur ummeedwar ki response sheet jaari ki jati hai. Pakki tithi official website par hi ghoshit hoti hai — jaari hote hi is page par jaankari update ho jayegi.</p>
@@ -1079,24 +848,28 @@ header+.join-bar{display:none!important}.join-btn{box-shadow:0 4px 0 rgba(0,0,0,
 <p class="faq-q">Sawaal: Final answer key kab aati hai?</p>
 <p>Jawaab: Aapattiyon ki jaanch ke baad final answer key aur result official website par jaari hota hai.</p>
 <div class="warn-box">⚠️ <b>Scam se savdhaan:</b> Koi bhi sarkari yojana ya bharti ke naam par paise maange to turant samajh jayein ki woh dhokha hai. Aavedan hamesha sirf official website se karein, kisi dalal ko paisa na dein.</div>
-    </div>
-  </article>
-  <div class="more-posts">
-    <h2 class="section-title">Aur Jaankari</h2>
-    <div class="update-list"><a class="update-row" href="#rrb-ntpc-answer-key"><span class="u-bullet">&#9656;</span><span class="u-title">RRB NTPC Answer Key — आपत्ति दर्ज करने की जानकारी</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#cm-kamal-yojana"><span class="u-bullet">&#9656;</span><span class="u-title">CM Kamal Yojana 2026 — ₹20,000 की सहायता, आवेदन शुरू</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#pm-kisan-samman-nidhi"><span class="u-bullet">&#9656;</span><span class="u-title">PM Kisan Samman Nidhi — अगली किस्त की तारीख और स्टेटस</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#ayushman-card"><span class="u-bullet">&#9656;</span><span class="u-title">Ayushman Card — ₹5 लाख तक मुफ़्त इलाज, ऐसे बनवाएँ</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#ssc-gd-constable"><span class="u-bullet">&#9656;</span><span class="u-title">SSC GD Constable भर्ती — आवेदन, योग्यता और परीक्षा तिथि</span><span class="row-open">Kholo &#8599;</span></a></div>
+    
   </div>
+  <h2 class="section-head" style="border-radius:10px 10px 0 0">Aur Jaankari</h2>
+  <div class="update-list"><a class="update-row" href="#cm-kamal-yojana"><span class="u-title">CM Kamal Yojana 2026 — ₹20,000 की सहायता, आवेदन शुरू</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#pm-kisan-samman-nidhi"><span class="u-title">PM Kisan Samman Nidhi — अगली किस्त की तारीख और स्टेटस</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#ayushman-card"><span class="u-title">Ayushman Card — ₹5 लाख तक मुफ़्त इलाज, ऐसे बनवाएँ</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#ssc-gd-constable"><span class="u-title">SSC GD Constable भर्ती — आवेदन, योग्यता और परीक्षा तिथि</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#rrb-ntpc"><span class="u-title">RRB NTPC भर्ती — पद, योग्यता और अंतिम तिथि</span><span class="row-open">Kholo &#8599;</span></a></div>
   <a class="back-home back-home-bottom" href="#home">&#8592; Wapas Home</a>
 </div>
 </section>
 <section class="post-view" id="post-rrb-ntpc-answer-key" hidden>
 <div class="post-wrap">
   <a class="back-home" href="#home">&#8592; Wapas Home</a>
-  <article class="post-card">
-    <span class="post-cat">Answer Key</span>
-    <h1 class="post-title">RRB NTPC Answer Key — आपत्ति दर्ज करने की जानकारी</h1>
-    <div class="post-meta">📅 15 December 2026 &nbsp;|&nbsp; ✍️ Sarkari Nama &nbsp;|&nbsp; 🏷️ Answer Key</div>
-    <div class="post-body">
-
+  <table class="info-table">
+    <tr><td class="info-label">Name of Post :</td><td class="post-title-cell">RRB NTPC Answer Key — आपत्ति दर्ज करने की जानकारी</td></tr>
+    <tr><td class="info-label">Post Date / Update :</td><td>15 December 2026</td></tr>
+    <tr><td class="info-label">Category :</td><td>Answer Key</td></tr>
+  </table>
+  <div class="short-box">
+    <div class="short-org">Sarkari Nama</div>
+    <div class="short-title">RRB NTPC Answer Key — आपत्ति दर्ज करने की जानकारी</div>
+    <div class="short-sub">Short Details of Notification</div>
+    <div class="short-site">SARKARINAMA.GITHUB.IO</div>
+  </div>
+  <div class="post-body">
 <p><b>RRB NTPC Answer Key</b> official website par jaari hote hi yahan update kar diya jayega. Answer key se aap apne jawaab milakar andaz laga sakte hain ki kitne ank aa sakte hain.</p>
 <h2>Answer Key Kab Aayegi?</h2>
 <p>Pariksha ke baad official website par answer key aur ummeedwar ki response sheet jaari ki jati hai. Pakki tithi official website par hi ghoshit hoti hai — jaari hote hi is page par jaankari update ho jayegi.</p>
@@ -1123,24 +896,28 @@ header+.join-bar{display:none!important}.join-btn{box-shadow:0 4px 0 rgba(0,0,0,
 <p class="faq-q">Sawaal: Final answer key kab aati hai?</p>
 <p>Jawaab: Aapattiyon ki jaanch ke baad final answer key aur result official website par jaari hota hai.</p>
 <div class="warn-box">⚠️ <b>Scam se savdhaan:</b> Koi bhi sarkari yojana ya bharti ke naam par paise maange to turant samajh jayein ki woh dhokha hai. Aavedan hamesha sirf official website se karein, kisi dalal ko paisa na dein.</div>
-    </div>
-  </article>
-  <div class="more-posts">
-    <h2 class="section-title">Aur Jaankari</h2>
-    <div class="update-list"><a class="update-row" href="#ssc-gd-answer-key"><span class="u-bullet">&#9656;</span><span class="u-title">SSC GD Answer Key — आपत्ति दर्ज करने की जानकारी</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#cm-kamal-yojana"><span class="u-bullet">&#9656;</span><span class="u-title">CM Kamal Yojana 2026 — ₹20,000 की सहायता, आवेदन शुरू</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#pm-kisan-samman-nidhi"><span class="u-bullet">&#9656;</span><span class="u-title">PM Kisan Samman Nidhi — अगली किस्त की तारीख और स्टेटस</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#ayushman-card"><span class="u-bullet">&#9656;</span><span class="u-title">Ayushman Card — ₹5 लाख तक मुफ़्त इलाज, ऐसे बनवाएँ</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#ssc-gd-constable"><span class="u-bullet">&#9656;</span><span class="u-title">SSC GD Constable भर्ती — आवेदन, योग्यता और परीक्षा तिथि</span><span class="row-open">Kholo &#8599;</span></a></div>
+    
   </div>
+  <h2 class="section-head" style="border-radius:10px 10px 0 0">Aur Jaankari</h2>
+  <div class="update-list"><a class="update-row" href="#cm-kamal-yojana"><span class="u-title">CM Kamal Yojana 2026 — ₹20,000 की सहायता, आवेदन शुरू</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#pm-kisan-samman-nidhi"><span class="u-title">PM Kisan Samman Nidhi — अगली किस्त की तारीख और स्टेटस</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#ayushman-card"><span class="u-title">Ayushman Card — ₹5 लाख तक मुफ़्त इलाज, ऐसे बनवाएँ</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#ssc-gd-constable"><span class="u-title">SSC GD Constable भर्ती — आवेदन, योग्यता और परीक्षा तिथि</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#rrb-ntpc"><span class="u-title">RRB NTPC भर्ती — पद, योग्यता और अंतिम तिथि</span><span class="row-open">Kholo &#8599;</span></a></div>
   <a class="back-home back-home-bottom" href="#home">&#8592; Wapas Home</a>
 </div>
 </section>
 <section class="post-view" id="post-ssc-gd-syllabus" hidden>
 <div class="post-wrap">
   <a class="back-home" href="#home">&#8592; Wapas Home</a>
-  <article class="post-card">
-    <span class="post-cat">Syllabus</span>
-    <h1 class="post-title">SSC GD Syllabus — विषयवार जानकारी</h1>
-    <div class="post-meta">📅 15 December 2026 &nbsp;|&nbsp; ✍️ Sarkari Nama &nbsp;|&nbsp; 🏷️ Syllabus</div>
-    <div class="post-body">
-
+  <table class="info-table">
+    <tr><td class="info-label">Name of Post :</td><td class="post-title-cell">SSC GD Syllabus — विषयवार जानकारी</td></tr>
+    <tr><td class="info-label">Post Date / Update :</td><td>15 December 2026</td></tr>
+    <tr><td class="info-label">Category :</td><td>Syllabus</td></tr>
+  </table>
+  <div class="short-box">
+    <div class="short-org">Sarkari Nama</div>
+    <div class="short-title">SSC GD Syllabus — विषयवार जानकारी</div>
+    <div class="short-sub">Short Details of Notification</div>
+    <div class="short-site">SARKARINAMA.GITHUB.IO</div>
+  </div>
+  <div class="post-body">
 <p><b>SSC GD Constable</b> pariksha ki taiyaari ke liye syllabus aur exam pattern samajhna sabse pehla kadam hai. Neeche aam jaankari di gayi hai — antim aur pakki jaankari hamesha <b>official notification</b> se hi verify karein, kyunki pattern mein badlaav ho sakta hai.</p>
 <h2>Exam Pattern (Aam Jaankari)</h2>
 <p>Computer Based Pariksha (CBT) mein aam taur par chaar hisse hote hain:</p>
@@ -1173,24 +950,28 @@ header+.join-bar{display:none!important}.join-btn{box-shadow:0 4px 0 rgba(0,0,0,
 <p class="faq-q">Sawaal: Pariksha Hindi mein de sakte hain?</p>
 <p>Jawaab: Aam taur par paper Hindi aur English dono mein hota hai. Pakki jaankari notification mein dekhein.</p>
 <div class="warn-box">⚠️ <b>Scam se savdhaan:</b> Koi bhi sarkari yojana ya bharti ke naam par paise maange to turant samajh jayein ki woh dhokha hai. Aavedan hamesha sirf official website se karein, kisi dalal ko paisa na dein.</div>
-    </div>
-  </article>
-  <div class="more-posts">
-    <h2 class="section-title">Aur Jaankari</h2>
-    <div class="update-list"><a class="update-row" href="#rrb-ntpc-syllabus"><span class="u-bullet">&#9656;</span><span class="u-title">RRB NTPC Syllabus — विषयवार जानकारी</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#cm-kamal-yojana"><span class="u-bullet">&#9656;</span><span class="u-title">CM Kamal Yojana 2026 — ₹20,000 की सहायता, आवेदन शुरू</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#pm-kisan-samman-nidhi"><span class="u-bullet">&#9656;</span><span class="u-title">PM Kisan Samman Nidhi — अगली किस्त की तारीख और स्टेटस</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#ayushman-card"><span class="u-bullet">&#9656;</span><span class="u-title">Ayushman Card — ₹5 लाख तक मुफ़्त इलाज, ऐसे बनवाएँ</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#ssc-gd-constable"><span class="u-bullet">&#9656;</span><span class="u-title">SSC GD Constable भर्ती — आवेदन, योग्यता और परीक्षा तिथि</span><span class="row-open">Kholo &#8599;</span></a></div>
+    
   </div>
+  <h2 class="section-head" style="border-radius:10px 10px 0 0">Aur Jaankari</h2>
+  <div class="update-list"><a class="update-row" href="#cm-kamal-yojana"><span class="u-title">CM Kamal Yojana 2026 — ₹20,000 की सहायता, आवेदन शुरू</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#pm-kisan-samman-nidhi"><span class="u-title">PM Kisan Samman Nidhi — अगली किस्त की तारीख और स्टेटस</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#ayushman-card"><span class="u-title">Ayushman Card — ₹5 लाख तक मुफ़्त इलाज, ऐसे बनवाएँ</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#ssc-gd-constable"><span class="u-title">SSC GD Constable भर्ती — आवेदन, योग्यता और परीक्षा तिथि</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#rrb-ntpc"><span class="u-title">RRB NTPC भर्ती — पद, योग्यता और अंतिम तिथि</span><span class="row-open">Kholo &#8599;</span></a></div>
   <a class="back-home back-home-bottom" href="#home">&#8592; Wapas Home</a>
 </div>
 </section>
 <section class="post-view" id="post-rrb-ntpc-syllabus" hidden>
 <div class="post-wrap">
   <a class="back-home" href="#home">&#8592; Wapas Home</a>
-  <article class="post-card">
-    <span class="post-cat">Syllabus</span>
-    <h1 class="post-title">RRB NTPC Syllabus — विषयवार जानकारी</h1>
-    <div class="post-meta">📅 15 December 2026 &nbsp;|&nbsp; ✍️ Sarkari Nama &nbsp;|&nbsp; 🏷️ Syllabus</div>
-    <div class="post-body">
-
+  <table class="info-table">
+    <tr><td class="info-label">Name of Post :</td><td class="post-title-cell">RRB NTPC Syllabus — विषयवार जानकारी</td></tr>
+    <tr><td class="info-label">Post Date / Update :</td><td>15 December 2026</td></tr>
+    <tr><td class="info-label">Category :</td><td>Syllabus</td></tr>
+  </table>
+  <div class="short-box">
+    <div class="short-org">Sarkari Nama</div>
+    <div class="short-title">RRB NTPC Syllabus — विषयवार जानकारी</div>
+    <div class="short-sub">Short Details of Notification</div>
+    <div class="short-site">SARKARINAMA.GITHUB.IO</div>
+  </div>
+  <div class="post-body">
 <p><b>RRB NTPC</b> pariksha ki taiyaari ke liye syllabus aur exam pattern samajhna sabse pehla kadam hai. Neeche aam jaankari di gayi hai — antim aur pakki jaankari hamesha <b>official notification</b> se hi verify karein, kyunki pattern mein badlaav ho sakta hai.</p>
 <h2>Exam Pattern (Aam Jaankari)</h2>
 <p>Chayan aam taur par Computer Based Test (CBT) ke charanon se hota hai, jismein mukhya vishay hote hain:</p>
@@ -1215,24 +996,28 @@ header+.join-bar{display:none!important}.join-btn{box-shadow:0 4px 0 rgba(0,0,0,
 <p class="faq-q">Sawaal: Pariksha Hindi mein de sakte hain?</p>
 <p>Jawaab: Aam taur par paper Hindi, English aur kshetriya bhashaon mein hota hai. Pakki jaankari notification mein dekhein.</p>
 <div class="warn-box">⚠️ <b>Scam se savdhaan:</b> Koi bhi sarkari yojana ya bharti ke naam par paise maange to turant samajh jayein ki woh dhokha hai. Aavedan hamesha sirf official website se karein, kisi dalal ko paisa na dein.</div>
-    </div>
-  </article>
-  <div class="more-posts">
-    <h2 class="section-title">Aur Jaankari</h2>
-    <div class="update-list"><a class="update-row" href="#ssc-gd-syllabus"><span class="u-bullet">&#9656;</span><span class="u-title">SSC GD Syllabus — विषयवार जानकारी</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#cm-kamal-yojana"><span class="u-bullet">&#9656;</span><span class="u-title">CM Kamal Yojana 2026 — ₹20,000 की सहायता, आवेदन शुरू</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#pm-kisan-samman-nidhi"><span class="u-bullet">&#9656;</span><span class="u-title">PM Kisan Samman Nidhi — अगली किस्त की तारीख और स्टेटस</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#ayushman-card"><span class="u-bullet">&#9656;</span><span class="u-title">Ayushman Card — ₹5 लाख तक मुफ़्त इलाज, ऐसे बनवाएँ</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#ssc-gd-constable"><span class="u-bullet">&#9656;</span><span class="u-title">SSC GD Constable भर्ती — आवेदन, योग्यता और परीक्षा तिथि</span><span class="row-open">Kholo &#8599;</span></a></div>
+    
   </div>
+  <h2 class="section-head" style="border-radius:10px 10px 0 0">Aur Jaankari</h2>
+  <div class="update-list"><a class="update-row" href="#cm-kamal-yojana"><span class="u-title">CM Kamal Yojana 2026 — ₹20,000 की सहायता, आवेदन शुरू</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#pm-kisan-samman-nidhi"><span class="u-title">PM Kisan Samman Nidhi — अगली किस्त की तारीख और स्टेटस</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#ayushman-card"><span class="u-title">Ayushman Card — ₹5 लाख तक मुफ़्त इलाज, ऐसे बनवाएँ</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#ssc-gd-constable"><span class="u-title">SSC GD Constable भर्ती — आवेदन, योग्यता और परीक्षा तिथि</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#rrb-ntpc"><span class="u-title">RRB NTPC भर्ती — पद, योग्यता और अंतिम तिथि</span><span class="row-open">Kholo &#8599;</span></a></div>
   <a class="back-home back-home-bottom" href="#home">&#8592; Wapas Home</a>
 </div>
 </section>
 <section class="post-view" id="post-ssc-gd-exam-date" hidden>
 <div class="post-wrap">
   <a class="back-home" href="#home">&#8592; Wapas Home</a>
-  <article class="post-card">
-    <span class="post-cat">Exam Date</span>
-    <h1 class="post-title">SSC GD परीक्षा तिथि — जानकारी</h1>
-    <div class="post-meta">📅 15 December 2026 &nbsp;|&nbsp; ✍️ Sarkari Nama &nbsp;|&nbsp; 🏷️ Exam Date</div>
-    <div class="post-body">
-
+  <table class="info-table">
+    <tr><td class="info-label">Name of Post :</td><td class="post-title-cell">SSC GD परीक्षा तिथि — जानकारी</td></tr>
+    <tr><td class="info-label">Post Date / Update :</td><td>15 December 2026</td></tr>
+    <tr><td class="info-label">Category :</td><td>Exam Date</td></tr>
+  </table>
+  <div class="short-box">
+    <div class="short-org">Sarkari Nama</div>
+    <div class="short-title">SSC GD परीक्षा तिथि — जानकारी</div>
+    <div class="short-sub">Short Details of Notification</div>
+    <div class="short-site">SARKARINAMA.GITHUB.IO</div>
+  </div>
+  <div class="post-body">
 <p><b>SSC GD Constable Pariksha Tithi</b> official website par ghoshit hote hi yahan update kar diya jayega. Pariksha ki tithi, shahar (exam city) aur admit card ki jaankari hamesha official website se hi verify karein.</p>
 <h2>Tithi Kab Ghoshit Hogi?</h2>
 <p>Pakki tithi official website / official notice mein hi ghoshit hoti hai — ghoshit hote hi is page par jaankari update ho jayegi. Kisi afwaah wali tithi par bharosa na karein.</p>
@@ -1250,24 +1035,28 @@ header+.join-bar{display:none!important}.join-btn{box-shadow:0 4px 0 rgba(0,0,0,
 <p class="faq-q">Sawaal: Tithi badal sakti hai kya?</p>
 <p>Jawaab: Kabhi-kabhi prashasanik karanon se tithi badal sakti hai. Isliye pariksha se pehle official website zaroor check karein.</p>
 <div class="warn-box">⚠️ <b>Scam se savdhaan:</b> Koi bhi sarkari yojana ya bharti ke naam par paise maange to turant samajh jayein ki woh dhokha hai. Aavedan hamesha sirf official website se karein, kisi dalal ko paisa na dein.</div>
-    </div>
-  </article>
-  <div class="more-posts">
-    <h2 class="section-title">Aur Jaankari</h2>
-    <div class="update-list"><a class="update-row" href="#rrb-ntpc-exam-date"><span class="u-bullet">&#9656;</span><span class="u-title">RRB NTPC परीक्षा तिथि — जानकारी</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#cm-kamal-yojana"><span class="u-bullet">&#9656;</span><span class="u-title">CM Kamal Yojana 2026 — ₹20,000 की सहायता, आवेदन शुरू</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#pm-kisan-samman-nidhi"><span class="u-bullet">&#9656;</span><span class="u-title">PM Kisan Samman Nidhi — अगली किस्त की तारीख और स्टेटस</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#ayushman-card"><span class="u-bullet">&#9656;</span><span class="u-title">Ayushman Card — ₹5 लाख तक मुफ़्त इलाज, ऐसे बनवाएँ</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#ssc-gd-constable"><span class="u-bullet">&#9656;</span><span class="u-title">SSC GD Constable भर्ती — आवेदन, योग्यता और परीक्षा तिथि</span><span class="row-open">Kholo &#8599;</span></a></div>
+    
   </div>
+  <h2 class="section-head" style="border-radius:10px 10px 0 0">Aur Jaankari</h2>
+  <div class="update-list"><a class="update-row" href="#cm-kamal-yojana"><span class="u-title">CM Kamal Yojana 2026 — ₹20,000 की सहायता, आवेदन शुरू</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#pm-kisan-samman-nidhi"><span class="u-title">PM Kisan Samman Nidhi — अगली किस्त की तारीख और स्टेटस</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#ayushman-card"><span class="u-title">Ayushman Card — ₹5 लाख तक मुफ़्त इलाज, ऐसे बनवाएँ</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#ssc-gd-constable"><span class="u-title">SSC GD Constable भर्ती — आवेदन, योग्यता और परीक्षा तिथि</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#rrb-ntpc"><span class="u-title">RRB NTPC भर्ती — पद, योग्यता और अंतिम तिथि</span><span class="row-open">Kholo &#8599;</span></a></div>
   <a class="back-home back-home-bottom" href="#home">&#8592; Wapas Home</a>
 </div>
 </section>
 <section class="post-view" id="post-rrb-ntpc-exam-date" hidden>
 <div class="post-wrap">
   <a class="back-home" href="#home">&#8592; Wapas Home</a>
-  <article class="post-card">
-    <span class="post-cat">Exam Date</span>
-    <h1 class="post-title">RRB NTPC परीक्षा तिथि — जानकारी</h1>
-    <div class="post-meta">📅 15 December 2026 &nbsp;|&nbsp; ✍️ Sarkari Nama &nbsp;|&nbsp; 🏷️ Exam Date</div>
-    <div class="post-body">
-
+  <table class="info-table">
+    <tr><td class="info-label">Name of Post :</td><td class="post-title-cell">RRB NTPC परीक्षा तिथि — जानकारी</td></tr>
+    <tr><td class="info-label">Post Date / Update :</td><td>15 December 2026</td></tr>
+    <tr><td class="info-label">Category :</td><td>Exam Date</td></tr>
+  </table>
+  <div class="short-box">
+    <div class="short-org">Sarkari Nama</div>
+    <div class="short-title">RRB NTPC परीक्षा तिथि — जानकारी</div>
+    <div class="short-sub">Short Details of Notification</div>
+    <div class="short-site">SARKARINAMA.GITHUB.IO</div>
+  </div>
+  <div class="post-body">
 <p><b>RRB NTPC Pariksha Tithi</b> official website par ghoshit hote hi yahan update kar diya jayega. Pariksha ki tithi, shahar (exam city) aur admit card ki jaankari hamesha official website se hi verify karein.</p>
 <h2>Tithi Kab Ghoshit Hogi?</h2>
 <p>Pakki tithi official website / official notice mein hi ghoshit hoti hai — ghoshit hote hi is page par jaankari update ho jayegi. Kisi afwaah wali tithi par bharosa na karein.</p>
@@ -1285,24 +1074,28 @@ header+.join-bar{display:none!important}.join-btn{box-shadow:0 4px 0 rgba(0,0,0,
 <p class="faq-q">Sawaal: Tithi badal sakti hai kya?</p>
 <p>Jawaab: Kabhi-kabhi prashasanik karanon se tithi badal sakti hai. Isliye pariksha se pehle official website zaroor check karein.</p>
 <div class="warn-box">⚠️ <b>Scam se savdhaan:</b> Koi bhi sarkari yojana ya bharti ke naam par paise maange to turant samajh jayein ki woh dhokha hai. Aavedan hamesha sirf official website se karein, kisi dalal ko paisa na dein.</div>
-    </div>
-  </article>
-  <div class="more-posts">
-    <h2 class="section-title">Aur Jaankari</h2>
-    <div class="update-list"><a class="update-row" href="#ssc-gd-exam-date"><span class="u-bullet">&#9656;</span><span class="u-title">SSC GD परीक्षा तिथि — जानकारी</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#cm-kamal-yojana"><span class="u-bullet">&#9656;</span><span class="u-title">CM Kamal Yojana 2026 — ₹20,000 की सहायता, आवेदन शुरू</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#pm-kisan-samman-nidhi"><span class="u-bullet">&#9656;</span><span class="u-title">PM Kisan Samman Nidhi — अगली किस्त की तारीख और स्टेटस</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#ayushman-card"><span class="u-bullet">&#9656;</span><span class="u-title">Ayushman Card — ₹5 लाख तक मुफ़्त इलाज, ऐसे बनवाएँ</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#ssc-gd-constable"><span class="u-bullet">&#9656;</span><span class="u-title">SSC GD Constable भर्ती — आवेदन, योग्यता और परीक्षा तिथि</span><span class="row-open">Kholo &#8599;</span></a></div>
+    
   </div>
+  <h2 class="section-head" style="border-radius:10px 10px 0 0">Aur Jaankari</h2>
+  <div class="update-list"><a class="update-row" href="#cm-kamal-yojana"><span class="u-title">CM Kamal Yojana 2026 — ₹20,000 की सहायता, आवेदन शुरू</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#pm-kisan-samman-nidhi"><span class="u-title">PM Kisan Samman Nidhi — अगली किस्त की तारीख और स्टेटस</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#ayushman-card"><span class="u-title">Ayushman Card — ₹5 लाख तक मुफ़्त इलाज, ऐसे बनवाएँ</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#ssc-gd-constable"><span class="u-title">SSC GD Constable भर्ती — आवेदन, योग्यता और परीक्षा तिथि</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#rrb-ntpc"><span class="u-title">RRB NTPC भर्ती — पद, योग्यता और अंतिम तिथि</span><span class="row-open">Kholo &#8599;</span></a></div>
   <a class="back-home back-home-bottom" href="#home">&#8592; Wapas Home</a>
 </div>
 </section>
 <section class="post-view" id="post-iti-admission" hidden>
 <div class="post-wrap">
   <a class="back-home" href="#home">&#8592; Wapas Home</a>
-  <article class="post-card">
-    <span class="post-cat">Admission</span>
-    <h1 class="post-title">ITI Admission — ऑनलाइन फॉर्म जानकारी</h1>
-    <div class="post-meta">📅 15 December 2026 &nbsp;|&nbsp; ✍️ Sarkari Nama &nbsp;|&nbsp; 🏷️ Admission</div>
-    <div class="post-body">
-
+  <table class="info-table">
+    <tr><td class="info-label">Name of Post :</td><td class="post-title-cell">ITI Admission — ऑनलाइन फॉर्म जानकारी</td></tr>
+    <tr><td class="info-label">Post Date / Update :</td><td>15 December 2026</td></tr>
+    <tr><td class="info-label">Category :</td><td>Admission</td></tr>
+  </table>
+  <div class="short-box">
+    <div class="short-org">Sarkari Nama</div>
+    <div class="short-title">ITI Admission — ऑनलाइन फॉर्म जानकारी</div>
+    <div class="short-sub">Short Details of Notification</div>
+    <div class="short-site">SARKARINAMA.GITHUB.IO</div>
+  </div>
+  <div class="post-body">
 <p><b>ITI Admission</b> ki jaankari official website par jaari hote hi yahan update kar diya jayega. ITI mein alag-alag trade (electrician, fitter, welder aadi) mein admission hota hai.</p>
 <h2>Admission Kab Shuru Hoga?</h2>
 <p>Pakki tithi aur form bharne ki antim tithi official website / official notice mein hi ghoshit hoti hai — jaari hote hi is page par jaankari update ho jayegi.</p>
@@ -1325,24 +1118,28 @@ header+.join-bar{display:none!important}.join-btn{box-shadow:0 4px 0 rgba(0,0,0,
 <p class="faq-q">Sawaal: Koi seat dilane ke naam par paisa maange to?</p>
 <p>Jawaab: Woh dhokha hai. Admission sirf official prakriya se hota hai, kisi ko paisa na dein.</p>
 <div class="warn-box">⚠️ <b>Scam se savdhaan:</b> Koi bhi sarkari yojana ya bharti ke naam par paise maange to turant samajh jayein ki woh dhokha hai. Aavedan hamesha sirf official website se karein, kisi dalal ko paisa na dein.</div>
-    </div>
-  </article>
-  <div class="more-posts">
-    <h2 class="section-title">Aur Jaankari</h2>
-    <div class="update-list"><a class="update-row" href="#polytechnic-admission"><span class="u-bullet">&#9656;</span><span class="u-title">Polytechnic Admission — काउंसलिंग जानकारी</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#cm-kamal-yojana"><span class="u-bullet">&#9656;</span><span class="u-title">CM Kamal Yojana 2026 — ₹20,000 की सहायता, आवेदन शुरू</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#pm-kisan-samman-nidhi"><span class="u-bullet">&#9656;</span><span class="u-title">PM Kisan Samman Nidhi — अगली किस्त की तारीख और स्टेटस</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#ayushman-card"><span class="u-bullet">&#9656;</span><span class="u-title">Ayushman Card — ₹5 लाख तक मुफ़्त इलाज, ऐसे बनवाएँ</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#ssc-gd-constable"><span class="u-bullet">&#9656;</span><span class="u-title">SSC GD Constable भर्ती — आवेदन, योग्यता और परीक्षा तिथि</span><span class="row-open">Kholo &#8599;</span></a></div>
+    
   </div>
+  <h2 class="section-head" style="border-radius:10px 10px 0 0">Aur Jaankari</h2>
+  <div class="update-list"><a class="update-row" href="#cm-kamal-yojana"><span class="u-title">CM Kamal Yojana 2026 — ₹20,000 की सहायता, आवेदन शुरू</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#pm-kisan-samman-nidhi"><span class="u-title">PM Kisan Samman Nidhi — अगली किस्त की तारीख और स्टेटस</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#ayushman-card"><span class="u-title">Ayushman Card — ₹5 लाख तक मुफ़्त इलाज, ऐसे बनवाएँ</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#ssc-gd-constable"><span class="u-title">SSC GD Constable भर्ती — आवेदन, योग्यता और परीक्षा तिथि</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#rrb-ntpc"><span class="u-title">RRB NTPC भर्ती — पद, योग्यता और अंतिम तिथि</span><span class="row-open">Kholo &#8599;</span></a></div>
   <a class="back-home back-home-bottom" href="#home">&#8592; Wapas Home</a>
 </div>
 </section>
 <section class="post-view" id="post-polytechnic-admission" hidden>
 <div class="post-wrap">
   <a class="back-home" href="#home">&#8592; Wapas Home</a>
-  <article class="post-card">
-    <span class="post-cat">Admission</span>
-    <h1 class="post-title">Polytechnic Admission — काउंसलिंग जानकारी</h1>
-    <div class="post-meta">📅 15 December 2026 &nbsp;|&nbsp; ✍️ Sarkari Nama &nbsp;|&nbsp; 🏷️ Admission</div>
-    <div class="post-body">
-
+  <table class="info-table">
+    <tr><td class="info-label">Name of Post :</td><td class="post-title-cell">Polytechnic Admission — काउंसलिंग जानकारी</td></tr>
+    <tr><td class="info-label">Post Date / Update :</td><td>15 December 2026</td></tr>
+    <tr><td class="info-label">Category :</td><td>Admission</td></tr>
+  </table>
+  <div class="short-box">
+    <div class="short-org">Sarkari Nama</div>
+    <div class="short-title">Polytechnic Admission — काउंसलिंग जानकारी</div>
+    <div class="short-sub">Short Details of Notification</div>
+    <div class="short-site">SARKARINAMA.GITHUB.IO</div>
+  </div>
+  <div class="post-body">
 <p><b>Polytechnic Admission</b> ki jaankari official website par jaari hote hi yahan update kar diya jayega. Polytechnic mein diploma course mein admission aam taur par pravesh pariksha / merit ke aadhar par hota hai.</p>
 <h2>Admission Kab Shuru Hoga?</h2>
 <p>Pakki tithi aur form bharne ki antim tithi official website / official notice mein hi ghoshit hoti hai — jaari hote hi is page par jaankari update ho jayegi.</p>
@@ -1365,37 +1162,22 @@ header+.join-bar{display:none!important}.join-btn{box-shadow:0 4px 0 rgba(0,0,0,
 <p class="faq-q">Sawaal: Koi seat dilane ke naam par paisa maange to?</p>
 <p>Jawaab: Woh dhokha hai. Admission sirf official prakriya se hota hai, kisi ko paisa na dein.</p>
 <div class="warn-box">⚠️ <b>Scam se savdhaan:</b> Koi bhi sarkari yojana ya bharti ke naam par paise maange to turant samajh jayein ki woh dhokha hai. Aavedan hamesha sirf official website se karein, kisi dalal ko paisa na dein.</div>
-    </div>
-  </article>
-  <div class="more-posts">
-    <h2 class="section-title">Aur Jaankari</h2>
-    <div class="update-list"><a class="update-row" href="#iti-admission"><span class="u-bullet">&#9656;</span><span class="u-title">ITI Admission — ऑनलाइन फॉर्म जानकारी</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#cm-kamal-yojana"><span class="u-bullet">&#9656;</span><span class="u-title">CM Kamal Yojana 2026 — ₹20,000 की सहायता, आवेदन शुरू</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#pm-kisan-samman-nidhi"><span class="u-bullet">&#9656;</span><span class="u-title">PM Kisan Samman Nidhi — अगली किस्त की तारीख और स्टेटस</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#ayushman-card"><span class="u-bullet">&#9656;</span><span class="u-title">Ayushman Card — ₹5 लाख तक मुफ़्त इलाज, ऐसे बनवाएँ</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#ssc-gd-constable"><span class="u-bullet">&#9656;</span><span class="u-title">SSC GD Constable भर्ती — आवेदन, योग्यता और परीक्षा तिथि</span><span class="row-open">Kholo &#8599;</span></a></div>
+    
   </div>
+  <h2 class="section-head" style="border-radius:10px 10px 0 0">Aur Jaankari</h2>
+  <div class="update-list"><a class="update-row" href="#cm-kamal-yojana"><span class="u-title">CM Kamal Yojana 2026 — ₹20,000 की सहायता, आवेदन शुरू</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#pm-kisan-samman-nidhi"><span class="u-title">PM Kisan Samman Nidhi — अगली किस्त की तारीख और स्टेटस</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#ayushman-card"><span class="u-title">Ayushman Card — ₹5 लाख तक मुफ़्त इलाज, ऐसे बनवाएँ</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#ssc-gd-constable"><span class="u-title">SSC GD Constable भर्ती — आवेदन, योग्यता और परीक्षा तिथि</span><span class="row-open">Kholo &#8599;</span></a><a class="update-row" href="#rrb-ntpc"><span class="u-title">RRB NTPC भर्ती — पद, योग्यता और अंतिम तिथि</span><span class="row-open">Kholo &#8599;</span></a></div>
   <a class="back-home back-home-bottom" href="#home">&#8592; Wapas Home</a>
 </div>
 </section>
-<section class="category-view" id="category-latest-jobs" hidden>
+
+<section class="category-view" id="category-results" hidden>
 <div class="post-wrap">
   <a class="back-home" href="#home">&#8592; Wapas Home</a>
-  <h2 class="section-title">💼 Latest Jobs</h2>
+  <h2 class="col-head cat-page-head" style="background:#c62828">Results</h2>
   <!-- DAILY POST: is category ki nayi post ka row yahan SABSE UPAR jodein, purane row rehne dein. -->
   <div class="update-list">
-<a class="update-row" href="#ssc-gd-constable"><span class="u-bullet">&#9656;</span><span class="u-title">SSC GD Constable भर्ती — आवेदन, योग्यता और परीक्षा तिथि<span class="u-date">📅 15 December 2026</span></span><span class="row-open">Kholo &#8599;</span></a>
-<a class="update-row" href="#rrb-ntpc"><span class="u-bullet">&#9656;</span><span class="u-title">RRB NTPC भर्ती — पद, योग्यता और अंतिम तिथि<span class="u-date">📅 15 December 2026</span></span><span class="row-open">Kholo &#8599;</span></a>
-  </div>
-  <a class="back-home back-home-bottom" href="#home">&#8592; Wapas Home</a>
-</div>
-</section>
-<section class="category-view" id="category-sarkari-yojana" hidden>
-<div class="post-wrap">
-  <a class="back-home" href="#home">&#8592; Wapas Home</a>
-  <h2 class="section-title">🏠 Sarkari Yojana</h2>
-  <!-- DAILY POST: is category ki nayi post ka row yahan SABSE UPAR jodein, purane row rehne dein. -->
-  <div class="update-list">
-<a class="update-row" href="#cm-kamal-yojana"><span class="u-bullet">&#9656;</span><span class="u-title">CM Kamal Yojana 2026 — ₹20,000 की सहायता, आवेदन शुरू<span class="u-date">📅 15 December 2026</span></span><span class="row-open">Kholo &#8599;</span></a>
-<a class="update-row" href="#pm-kisan-samman-nidhi"><span class="u-bullet">&#9656;</span><span class="u-title">PM Kisan Samman Nidhi — अगली किस्त की तारीख और स्टेटस<span class="u-date">📅 15 December 2026</span></span><span class="row-open">Kholo &#8599;</span></a>
-<a class="update-row" href="#ayushman-card"><span class="u-bullet">&#9656;</span><span class="u-title">Ayushman Card — ₹5 लाख तक मुफ़्त इलाज, ऐसे बनवाएँ<span class="u-date">📅 15 December 2026</span></span><span class="row-open">Kholo &#8599;</span></a>
-<a class="update-row" href="#ladli-behna-yojana"><span class="u-bullet">&#9656;</span><span class="u-title">Ladli Behna Yojana — हर महीने ₹1,250, पात्रता देखें<span class="u-date">📅 15 December 2026</span></span><span class="row-open">Kholo &#8599;</span></a>
+<a class="update-row" href="#ssc-gd-result"><span class="u-title">SSC GD Result — स्कोरकार्ड डाउनलोड जानकारी<span class="u-date">📅 15 December 2026</span></span><span class="row-open">Kholo &#8599;</span></a>
+<a class="update-row" href="#rrb-ntpc-result"><span class="u-title">RRB NTPC Result — मेरिट लिस्ट जानकारी<span class="u-date">📅 15 December 2026</span></span><span class="row-open">Kholo &#8599;</span></a>
   </div>
   <a class="back-home back-home-bottom" href="#home">&#8592; Wapas Home</a>
 </div>
@@ -1403,23 +1185,23 @@ header+.join-bar{display:none!important}.join-btn{box-shadow:0 4px 0 rgba(0,0,0,
 <section class="category-view" id="category-admit-card" hidden>
 <div class="post-wrap">
   <a class="back-home" href="#home">&#8592; Wapas Home</a>
-  <h2 class="section-title">🎫 Admit Card</h2>
+  <h2 class="col-head cat-page-head" style="background:#1565c0">Admit Card</h2>
   <!-- DAILY POST: is category ki nayi post ka row yahan SABSE UPAR jodein, purane row rehne dein. -->
   <div class="update-list">
-<a class="update-row" href="#ssc-gd-admit-card"><span class="u-bullet">&#9656;</span><span class="u-title">SSC GD Admit Card — डाउनलोड लिंक और जानकारी<span class="u-date">📅 15 December 2026</span></span><span class="row-open">Kholo &#8599;</span></a>
-<a class="update-row" href="#rrb-ntpc-admit-card"><span class="u-bullet">&#9656;</span><span class="u-title">RRB NTPC Admit Card — परीक्षा शहर और डाउनलोड जानकारी<span class="u-date">📅 15 December 2026</span></span><span class="row-open">Kholo &#8599;</span></a>
+<a class="update-row" href="#ssc-gd-admit-card"><span class="u-title">SSC GD Admit Card — डाउनलोड लिंक और जानकारी<span class="u-date">📅 15 December 2026</span></span><span class="row-open">Kholo &#8599;</span></a>
+<a class="update-row" href="#rrb-ntpc-admit-card"><span class="u-title">RRB NTPC Admit Card — परीक्षा शहर और डाउनलोड जानकारी<span class="u-date">📅 15 December 2026</span></span><span class="row-open">Kholo &#8599;</span></a>
   </div>
   <a class="back-home back-home-bottom" href="#home">&#8592; Wapas Home</a>
 </div>
 </section>
-<section class="category-view" id="category-results" hidden>
+<section class="category-view" id="category-latest-jobs" hidden>
 <div class="post-wrap">
   <a class="back-home" href="#home">&#8592; Wapas Home</a>
-  <h2 class="section-title">📊 Results</h2>
+  <h2 class="col-head cat-page-head" style="background:#2e7d32">Latest Jobs</h2>
   <!-- DAILY POST: is category ki nayi post ka row yahan SABSE UPAR jodein, purane row rehne dein. -->
   <div class="update-list">
-<a class="update-row" href="#ssc-gd-result"><span class="u-bullet">&#9656;</span><span class="u-title">SSC GD Result — स्कोरकार्ड डाउनलोड जानकारी<span class="u-date">📅 15 December 2026</span></span><span class="row-open">Kholo &#8599;</span></a>
-<a class="update-row" href="#rrb-ntpc-result"><span class="u-bullet">&#9656;</span><span class="u-title">RRB NTPC Result — मेरिट लिस्ट जानकारी<span class="u-date">📅 15 December 2026</span></span><span class="row-open">Kholo &#8599;</span></a>
+<a class="update-row" href="#ssc-gd-constable"><span class="u-title">SSC GD Constable भर्ती — आवेदन, योग्यता और परीक्षा तिथि<span class="u-date">📅 15 December 2026</span></span><span class="row-open">Kholo &#8599;</span></a>
+<a class="update-row" href="#rrb-ntpc"><span class="u-title">RRB NTPC भर्ती — पद, योग्यता और अंतिम तिथि<span class="u-date">📅 15 December 2026</span></span><span class="row-open">Kholo &#8599;</span></a>
   </div>
   <a class="back-home back-home-bottom" href="#home">&#8592; Wapas Home</a>
 </div>
@@ -1427,11 +1209,11 @@ header+.join-bar{display:none!important}.join-btn{box-shadow:0 4px 0 rgba(0,0,0,
 <section class="category-view" id="category-answer-key" hidden>
 <div class="post-wrap">
   <a class="back-home" href="#home">&#8592; Wapas Home</a>
-  <h2 class="section-title">🔑 Answer Key</h2>
+  <h2 class="col-head cat-page-head" style="background:#6a1b9a">Answer Key</h2>
   <!-- DAILY POST: is category ki nayi post ka row yahan SABSE UPAR jodein, purane row rehne dein. -->
   <div class="update-list">
-<a class="update-row" href="#ssc-gd-answer-key"><span class="u-bullet">&#9656;</span><span class="u-title">SSC GD Answer Key — आपत्ति दर्ज करने की जानकारी<span class="u-date">📅 15 December 2026</span></span><span class="row-open">Kholo &#8599;</span></a>
-<a class="update-row" href="#rrb-ntpc-answer-key"><span class="u-bullet">&#9656;</span><span class="u-title">RRB NTPC Answer Key — आपत्ति दर्ज करने की जानकारी<span class="u-date">📅 15 December 2026</span></span><span class="row-open">Kholo &#8599;</span></a>
+<a class="update-row" href="#ssc-gd-answer-key"><span class="u-title">SSC GD Answer Key — आपत्ति दर्ज करने की जानकारी<span class="u-date">📅 15 December 2026</span></span><span class="row-open">Kholo &#8599;</span></a>
+<a class="update-row" href="#rrb-ntpc-answer-key"><span class="u-title">RRB NTPC Answer Key — आपत्ति दर्ज करने की जानकारी<span class="u-date">📅 15 December 2026</span></span><span class="row-open">Kholo &#8599;</span></a>
   </div>
   <a class="back-home back-home-bottom" href="#home">&#8592; Wapas Home</a>
 </div>
@@ -1439,23 +1221,11 @@ header+.join-bar{display:none!important}.join-btn{box-shadow:0 4px 0 rgba(0,0,0,
 <section class="category-view" id="category-syllabus" hidden>
 <div class="post-wrap">
   <a class="back-home" href="#home">&#8592; Wapas Home</a>
-  <h2 class="section-title">📚 Syllabus</h2>
+  <h2 class="col-head cat-page-head" style="background:#ef6c00">Syllabus</h2>
   <!-- DAILY POST: is category ki nayi post ka row yahan SABSE UPAR jodein, purane row rehne dein. -->
   <div class="update-list">
-<a class="update-row" href="#ssc-gd-syllabus"><span class="u-bullet">&#9656;</span><span class="u-title">SSC GD Syllabus — विषयवार जानकारी<span class="u-date">📅 15 December 2026</span></span><span class="row-open">Kholo &#8599;</span></a>
-<a class="update-row" href="#rrb-ntpc-syllabus"><span class="u-bullet">&#9656;</span><span class="u-title">RRB NTPC Syllabus — विषयवार जानकारी<span class="u-date">📅 15 December 2026</span></span><span class="row-open">Kholo &#8599;</span></a>
-  </div>
-  <a class="back-home back-home-bottom" href="#home">&#8592; Wapas Home</a>
-</div>
-</section>
-<section class="category-view" id="category-exam-date" hidden>
-<div class="post-wrap">
-  <a class="back-home" href="#home">&#8592; Wapas Home</a>
-  <h2 class="section-title">📅 Exam Date</h2>
-  <!-- DAILY POST: is category ki nayi post ka row yahan SABSE UPAR jodein, purane row rehne dein. -->
-  <div class="update-list">
-<a class="update-row" href="#ssc-gd-exam-date"><span class="u-bullet">&#9656;</span><span class="u-title">SSC GD परीक्षा तिथि — जानकारी<span class="u-date">📅 15 December 2026</span></span><span class="row-open">Kholo &#8599;</span></a>
-<a class="update-row" href="#rrb-ntpc-exam-date"><span class="u-bullet">&#9656;</span><span class="u-title">RRB NTPC परीक्षा तिथि — जानकारी<span class="u-date">📅 15 December 2026</span></span><span class="row-open">Kholo &#8599;</span></a>
+<a class="update-row" href="#ssc-gd-syllabus"><span class="u-title">SSC GD Syllabus — विषयवार जानकारी<span class="u-date">📅 15 December 2026</span></span><span class="row-open">Kholo &#8599;</span></a>
+<a class="update-row" href="#rrb-ntpc-syllabus"><span class="u-title">RRB NTPC Syllabus — विषयवार जानकारी<span class="u-date">📅 15 December 2026</span></span><span class="row-open">Kholo &#8599;</span></a>
   </div>
   <a class="back-home back-home-bottom" href="#home">&#8592; Wapas Home</a>
 </div>
@@ -1463,62 +1233,55 @@ header+.join-bar{display:none!important}.join-btn{box-shadow:0 4px 0 rgba(0,0,0,
 <section class="category-view" id="category-admission" hidden>
 <div class="post-wrap">
   <a class="back-home" href="#home">&#8592; Wapas Home</a>
-  <h2 class="section-title">🎓 Admission</h2>
+  <h2 class="col-head cat-page-head" style="background:#00838f">Admission</h2>
   <!-- DAILY POST: is category ki nayi post ka row yahan SABSE UPAR jodein, purane row rehne dein. -->
   <div class="update-list">
-<a class="update-row" href="#iti-admission"><span class="u-bullet">&#9656;</span><span class="u-title">ITI Admission — ऑनलाइन फॉर्म जानकारी<span class="u-date">📅 15 December 2026</span></span><span class="row-open">Kholo &#8599;</span></a>
-<a class="update-row" href="#polytechnic-admission"><span class="u-bullet">&#9656;</span><span class="u-title">Polytechnic Admission — काउंसलिंग जानकारी<span class="u-date">📅 15 December 2026</span></span><span class="row-open">Kholo &#8599;</span></a>
+<a class="update-row" href="#iti-admission"><span class="u-title">ITI Admission — ऑनलाइन फॉर्म जानकारी<span class="u-date">📅 15 December 2026</span></span><span class="row-open">Kholo &#8599;</span></a>
+<a class="update-row" href="#polytechnic-admission"><span class="u-title">Polytechnic Admission — काउंसलिंग जानकारी<span class="u-date">📅 15 December 2026</span></span><span class="row-open">Kholo &#8599;</span></a>
   </div>
   <a class="back-home back-home-bottom" href="#home">&#8592; Wapas Home</a>
 </div>
 </section>
-<div class="join-bar">
-  <div class="container join-inner">
-    <span class="join-text">🔔 <b>Sarkari Nama</b> — job alerts sabse tez paayein!</span>
-    <a class="join-btn join-fb" href="https://www.facebook.com/SarkariNamaOfficial/" rel="noopener" target="_blank" aria-label="Facebook Follow"><svg viewBox="0 0 24 24"><path d="M13.5 21v-7h2.4l.4-3h-2.8V9.1c0-.9.3-1.5 1.6-1.5h1.3V4.9c-.3 0-1.1-.1-2.1-.1-2.1 0-3.6 1.3-3.6 3.7V11H8.2v3h2.5v7h2.8z"/></svg></a>
-    <a class="join-btn join-yt" href="https://www.youtube.com/@SarkariNama" rel="noopener" target="_blank" aria-label="YouTube Subscribe"><svg viewBox="0 0 24 24"><path d="M21.6 7.2c-.2-1.4-1.1-2.3-2.5-2.5C17.7 4.5 12 4.5 12 4.5s-5.7 0-7.1.2c-1.4.2-2.3 1.1-2.5 2.5C2.2 8.6 2.2 12 2.2 12s0 3.4.2 4.8c.2 1.4 1.1 2.3 2.5 2.5 1.4.2 7.1.2 7.1.2s5.7 0 7.1-.2c1.4-.2 2.3-1.1 2.5-2.5.2-1.4.2-4.8.2-4.8s0-3.4-.2-4.8zM10 15.2V8.8L15.5 12 10 15.2z"/></svg></a>
-    <a class="join-btn s3d-ig" href="https://www.instagram.com/sarkarinama/" rel="noopener" target="_blank" aria-label="Instagram Follow"><svg viewBox="0 0 24 24"><path d="M12 2.2c3.2 0 3.6 0 4.9.1 3.3.1 4.8 1.7 4.9 4.9.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 3.2-1.7 4.8-4.9 4.9-1.3.1-1.6.1-4.9.1-3.2 0-3.6 0-4.8-.1-3.3-.1-4.8-1.7-4.9-4.9-.1-1.3-.1-1.6-.1-4.8s0-3.6.1-4.8C2.4 4 4 2.4 7.2 2.3 8.4 2.2 8.8 2.2 12 2.2zM12 0C8.7 0 8.3 0 7.1.1 2.7.3.3 2.7.1 7.1 0 8.3 0 8.7 0 12s0 3.7.1 4.9c.2 4.4 2.6 6.8 7 7 1.2.1 1.6.1 4.9.1s3.7 0 4.9-.1c4.4-.2 6.8-2.6 7-7 .1-1.2.1-1.6.1-4.9s0-3.7-.1-4.9c-.2-4.4-2.6-6.8-7-7C15.7 0 15.3 0 12 0zm0 5.9A6.1 6.1 0 1 0 18.1 12 6.1 6.1 0 0 0 12 5.9zm0 10.1A4 4 0 1 1 16 12a4 4 0 0 1-4 4zm7.9-10.4a1.4 1.4 0 1 1-2.9 0 1.4 1.4 0 0 1 2.9 0z"/></svg></a>
+<section class="category-view" id="category-sarkari-yojana" hidden>
+<div class="post-wrap">
+  <a class="back-home" href="#home">&#8592; Wapas Home</a>
+  <h2 class="col-head cat-page-head" style="background:#ad1457">Sarkari Yojana</h2>
+  <!-- DAILY POST: is category ki nayi post ka row yahan SABSE UPAR jodein, purane row rehne dein. -->
+  <div class="update-list">
+<a class="update-row" href="#cm-kamal-yojana"><span class="u-title">CM Kamal Yojana 2026 — ₹20,000 की सहायता, आवेदन शुरू<span class="u-date">📅 15 December 2026</span></span><span class="row-open">Kholo &#8599;</span></a>
+<a class="update-row" href="#pm-kisan-samman-nidhi"><span class="u-title">PM Kisan Samman Nidhi — अगली किस्त की तारीख और स्टेटस<span class="u-date">📅 15 December 2026</span></span><span class="row-open">Kholo &#8599;</span></a>
+<a class="update-row" href="#ayushman-card"><span class="u-title">Ayushman Card — ₹5 लाख तक मुफ़्त इलाज, ऐसे बनवाएँ<span class="u-date">📅 15 December 2026</span></span><span class="row-open">Kholo &#8599;</span></a>
+<a class="update-row" href="#ladli-behna-yojana"><span class="u-title">Ladli Behna Yojana — हर महीने ₹1,250, पात्रता देखें<span class="u-date">📅 15 December 2026</span></span><span class="row-open">Kholo &#8599;</span></a>
   </div>
+  <a class="back-home back-home-bottom" href="#home">&#8592; Wapas Home</a>
 </div>
+</section>
+<section class="category-view" id="category-exam-date" hidden>
+<div class="post-wrap">
+  <a class="back-home" href="#home">&#8592; Wapas Home</a>
+  <h2 class="col-head cat-page-head" style="background:#4527a0">Exam Date</h2>
+  <!-- DAILY POST: is category ki nayi post ka row yahan SABSE UPAR jodein, purane row rehne dein. -->
+  <div class="update-list">
+<a class="update-row" href="#ssc-gd-exam-date"><span class="u-title">SSC GD परीक्षा तिथि — जानकारी<span class="u-date">📅 15 December 2026</span></span><span class="row-open">Kholo &#8599;</span></a>
+<a class="update-row" href="#rrb-ntpc-exam-date"><span class="u-title">RRB NTPC परीक्षा तिथि — जानकारी<span class="u-date">📅 15 December 2026</span></span><span class="row-open">Kholo &#8599;</span></a>
+  </div>
+  <a class="back-home back-home-bottom" href="#home">&#8592; Wapas Home</a>
+</div>
+</section>
 
-<footer class="site-footer">
-  <div class="footer-grid">
-    <div>
-      <h2>About</h2>
-      <p>Sarkari Nama — sarkari naukri, results, admit cards, answer keys aur syllabus ki latest updates. Sath mein sarkari yojanaon ki sahi jaankari.</p>
-      <p style="margin-top:10px;"><a href="https://www.facebook.com/SarkariNamaOfficial/" target="_blank" rel="noopener" style="color:#F59E0B;font-weight:700;">Facebook Page par jayein &#8594;</a></p>
-    </div>
-    <div>
-      <h2>Quick Links</h2>
-      <ul>
-        <li><a href="#category-latest-jobs">Latest Jobs</a></li>
-        <li><a href="#category-sarkari-yojana">Sarkari Yojana</a></li>
-        <li><a href="#category-admit-card">Admit Card</a></li>
-        <li><a href="#category-results">Results</a></li>
-        <li><a href="#tools">Useful Tools</a></li>
-      </ul>
-    </div>
-  </div>
-  <div class="footer-nav">
-    <a href="#home">Home</a>
-    <a href="#tools">About Us</a>
-    <a href="#tools">Contact</a>
-    <a href="#disclaimer">Privacy Policy</a>
-    <a href="#disclaimer">Disclaimer</a>
-  </div>
-  <div class="footer-social">
-    <h2>AROUND THE WEB</h2>
-    <div class="social-icons">
-      <a aria-label="Facebook" href="https://www.facebook.com/SarkariNamaOfficial/" rel="noopener" target="_blank"><svg viewBox="0 0 24 24"><path d="M13.5 21v-7h2.4l.4-3h-2.8V9.1c0-.9.3-1.5 1.6-1.5h1.3V4.9c-.3 0-1.1-.1-2.1-.1-2.1 0-3.6 1.3-3.6 3.7V11H8.2v3h2.5v7h2.8z"/></svg></a>
-      <a aria-label="YouTube" href="https://www.youtube.com/@SarkariNama" rel="noopener" target="_blank"><svg viewBox="0 0 24 24"><path d="M21.6 7.2c-.2-1.4-1.1-2.3-2.5-2.5C17.7 4.5 12 4.5 12 4.5s-5.7 0-7.1.2c-1.4.2-2.3 1.1-2.5 2.5C2.2 8.6 2.2 12 2.2 12s0 3.4.2 4.8c.2 1.4 1.1 2.3 2.5 2.5 1.4.2 7.1.2 7.1.2s5.7 0 7.1-.2c1.4-.2 2.3-1.1 2.5-2.5.2-1.4.2-4.8.2-4.8s0-3.4-.2-4.8zM10 15.2V8.8L15.5 12 10 15.2z"/></svg></a>
-      <a aria-label="Instagram" href="https://www.instagram.com/sarkarinama/" rel="noopener" target="_blank"><svg viewBox="0 0 24 24"><path d="M12 2.2c3.2 0 3.6 0 4.9.1 3.3.1 4.8 1.7 4.9 4.9.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 3.2-1.7 4.8-4.9 4.9-1.3.1-1.6.1-4.9.1-3.2 0-3.6 0-4.8-.1-3.3-.1-4.8-1.7-4.9-4.9-.1-1.3-.1-1.6-.1-4.8s0-3.6.1-4.8C2.4 4 4 2.4 7.2 2.3 8.4 2.2 8.8 2.2 12 2.2zM12 0C8.7 0 8.3 0 7.1.1 2.7.3.3 2.7.1 7.1 0 8.3 0 8.7 0 12s0 3.7.1 4.9c.2 4.4 2.6 6.8 7 7 1.2.1 1.6.1 4.9.1s3.7 0 4.9-.1c4.4-.2 6.8-2.6 7-7 .1-1.2.1-1.6.1-4.9s0-3.7-.1-4.9c-.2-4.4-2.6-6.8-7-7C15.7 0 15.3 0 12 0zm0 5.9A6.1 6.1 0 1 0 18.1 12 6.1 6.1 0 0 0 12 5.9zm0 10.1A4 4 0 1 1 16 12a4 4 0 0 1-4 4zm7.9-10.4a1.4 1.4 0 1 1-2.9 0 1.4 1.4 0 0 1 2.9 0z"/></svg></a>
-    </div>
-  </div>
-  <div class="footer-bottom">
-    &#169; <span id="year"></span> Sarkari Nama &#183; Hamesha official notification verify karein
-  </div>
-<div class="copyright" style="text-align:center;padding:12px;font-size:13px;color:#8fa0b3">&#169; 2026 Sarkari Nama | Sarva adhikaar surakshit | Nakal karna mana hai 🔐</div></footer>
 
+<footer class="site"><div class="wrap">
+  <div class="cols">
+    <div><h3>Sarkari Nama</h3><p>सरकारी नौकरी, रिज़ल्ट, एडमिट कार्ड, आंसर की, सिलेबस और सरकारी योजनाओं की सही जानकारी — roz, sabse pehle.</p></div>
+    <div><h3>Quick Links</h3><a href="#home">Home</a><a href="#category-results">Results</a><a href="#category-admit-card">Admit Card</a><a href="#category-latest-jobs">Latest Jobs</a><a href="#category-answer-key">Answer Key</a><a href="#category-syllabus">Syllabus</a><a href="#category-admission">Admission</a><a href="#category-sarkari-yojana">Sarkari Yojana</a><a href="#category-exam-date">Exam Date</a></div>
+    <div><h3>Follow Karein</h3>
+      <a href="https://www.facebook.com/SarkariNamaOfficial/" target="_blank" rel="noopener">Facebook</a>
+      <a href="https://www.youtube.com/@SarkariNama" target="_blank" rel="noopener">YouTube</a>
+      <a href="https://www.instagram.com/sarkarinama/" target="_blank" rel="noopener">Instagram</a></div>
+  </div>
+  <div class="copy">Copyright © <span id="year"></span> Sarkari Nama | Sarva adhikaar surakshit</div>
+</div></footer>
+<button id="toTop" aria-label="Upar jayein">↑</button>
 <script>
 (function(){
   var y=document.getElementById('year'); if(y) y.textContent=new Date().getFullYear();
@@ -1532,18 +1295,19 @@ header+.join-bar{display:none!important}.join-btn{box-shadow:0 4px 0 rgba(0,0,0,
     bar.style.width=(m>0?(h.scrollTop/m)*100:0)+'%';
     toTop.style.display=h.scrollTop>400?'block':'none';
   },{passive:true});
+  toTop.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
   var f=document.getElementById('siteSearch');
   if(f) f.addEventListener('submit',function(e){
     e.preventDefault();
+    if(location.hash && location.hash!=='#home') location.hash='#home';
     var q=f.q.value.trim().toLowerCase();
-    document.querySelectorAll('.update-row,.col-list li,.quick-job-box').forEach(function(el){
+    document.querySelectorAll('.update-row,.link-list li,.cat-box').forEach(function(el){
       el.style.display=(!q||el.textContent.toLowerCase().indexOf(q)>-1)?'':'none';
     });
-    document.getElementById('updateList').scrollIntoView({behavior:'smooth'});
+    document.getElementById('archiveList').scrollIntoView({behavior:'smooth'});
   });
 })();
 </script>
-
 <script>
 (function(){
   /* DAILY POST: nayi post ka slug POSTS mein aur title TITLES mein jodein.
